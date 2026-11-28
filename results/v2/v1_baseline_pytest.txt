@@ -1,0 +1,3 @@
+PASSED tests/test_env.py::test_pytorch_cuda
+PASSED tests/test_benchmark.py::test_inference_benchmark_quick
+33 passed in 39.93s
