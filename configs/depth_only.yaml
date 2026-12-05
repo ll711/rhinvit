@@ -1,0 +1,3 @@
+_base_: base.yaml
+name: B_depth_only           # Model B: Z = E_patch + E_depth (pretrained 2D pos-embed removed)
+model: {pe_mode: depth}

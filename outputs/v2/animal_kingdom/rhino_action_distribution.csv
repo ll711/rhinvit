@@ -1,0 +1,10 @@
+action,label_id,category,train,test,total
+Walking,133,Movement,9,10,19
+Attending,2,Sensing,7,4,11
+Attacking,1,Aggressive,3,4,7
+Chasing,14,Aggressive,5,2,7
+Moving,78,Movement,0,3,3
+Running,100,Movement,1,1,2
+Fleeing,51,Defensive,1,0,1
+Sleeping,109,Resting,1,0,1
+Eating,40,Feeding,0,1,1

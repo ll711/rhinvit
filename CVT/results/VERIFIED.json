@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "issues": [],
+  "stage_exits": {
+    "video_sustained": "0",
+    "video_sequences": "0",
+    "accuracy": "0",
+    "image_main": "0",
+    "module_latency": "0",
+    "image_batch": "0",
+    "accuracy_resolutions": "0"
+  },
+  "train_updates": {
+    "A": 384,
+    "B": 384,
+    "C": 384,
+    "D": 384,
+    "E": 384
+  },
+  "successful_configs": 138,
+  "attempted_configs": 156,
+  "planned_configs": 156,
+  "formal_measurements": 106200,
+  "video_runs": 50,
+  "sustained_seconds": 610.0093790880001,
+  "species_confusion_matrices": 16
+}

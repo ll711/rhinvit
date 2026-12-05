@@ -1,0 +1,22 @@
+{
+ "created": "2026-11-27T23:58:12",
+ "built_on": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "models": [
+  "Baseline",
+  "A_CvT",
+  "B_CvT_DepthInput",
+  "C_CvT_DepthAttn"
+ ],
+ "recommended": "A_CvT",
+ "n_files": 89,
+ "bytes": 563631541,
+ "rtx5080_selftest_pass": true,
+ "weights_sha256": {
+  "Baseline": "bb0c26a371916f806a19930ec1488908bad61670ecbaa69999cb66369bdea91e",
+  "A_CvT": "f525f06e0586d1fc97724f80722e55aafaaa349554e14ee6e79961d21057213e",
+  "B_CvT_DepthInput": "5527dac64dd7fbb7a0a01a90aac48049b762b9c78ef5cc58413c172ff663d8bb",
+  "C_CvT_DepthAttn": "86ad1b9f797a99bb305e4eefe01dc961de47500a23bba986f6a436bf7864e952"
+ },
+ "source_study": "experiments/v3_cvt_depth_comparison (RhinoViT V3-CvT-D.py)",
+ "entry": "rhinovit_v3_cvt_4060.py"
+}

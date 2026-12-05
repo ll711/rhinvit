@@ -1,0 +1,14 @@
+{
+  "wb/file/train-val": 0,
+  "wb/file/train-test": 0,
+  "wb/file/val-test": 0,
+  "wb/video/train-val": 0,
+  "wb/video/train-test": 0,
+  "wb/video/val-test": 0,
+  "ap/file/train-val": 0,
+  "ap/file/train-test": 0,
+  "ap/file/val-test": 0,
+  "ap/image_id/train-val": 0,
+  "ap/image_id/train-test": 0,
+  "ap/image_id/val-test": 0
+}

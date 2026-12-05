@@ -1,0 +1,53 @@
+{
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "frames": 16,
+ "models": {
+  "Baseline": {
+   "reference_detections": 44,
+   "new_detections_above_threshold": 44,
+   "matched_fraction": 1.0,
+   "species_agreement": 1.0,
+   "mean_abs_score_diff": 0.00045289573344317347,
+   "max_abs_score_diff": 0.007127314805984497,
+   "mean_iou": 0.9998425191098993,
+   "pass": true
+  },
+  "A_CvT": {
+   "reference_detections": 64,
+   "new_detections_above_threshold": 64,
+   "matched_fraction": 1.0,
+   "species_agreement": 1.0,
+   "mean_abs_score_diff": 0.00025558657944202423,
+   "max_abs_score_diff": 0.0019378364086151123,
+   "mean_iou": 0.999819103628397,
+   "pass": true
+  },
+  "B_CvT_DepthInput": {
+   "reference_detections": 56,
+   "new_detections_above_threshold": 56,
+   "matched_fraction": 1.0,
+   "species_agreement": 1.0,
+   "mean_abs_score_diff": 0.00018734591347830637,
+   "max_abs_score_diff": 0.0011798739433288574,
+   "mean_iou": 0.9997518467051643,
+   "pass": true
+  },
+  "C_CvT_DepthAttn": {
+   "reference_detections": 55,
+   "new_detections_above_threshold": 55,
+   "matched_fraction": 1.0,
+   "species_agreement": 1.0,
+   "mean_abs_score_diff": 0.001037519628351385,
+   "max_abs_score_diff": 0.008951067924499512,
+   "mean_iou": 0.9997624548998746,
+   "pass": true
+  }
+ },
+ "depth_anything_v2": {
+  "mean_abs_diff_levels": 0.0,
+  "max_abs_diff_levels": 0,
+  "fraction_pixels_diff_gt2": 0.0,
+  "pass": true
+ },
+ "pass": true
+}

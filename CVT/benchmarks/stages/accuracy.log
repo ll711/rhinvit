@@ -1,0 +1,16 @@
+D accuracy: wb 2766 full test images
+D accuracy: ap 1997 full test images
+E accuracy: wb 2766 full test images
+E accuracy: ap 1997 full test images
+A accuracy: wb 2766 full test images
+A accuracy: ap 1997 full test images
+B accuracy: wb 2766 full test images
+B accuracy: ap 1997 full test images
+C accuracy: wb 2766 full test images
+C accuracy: ap 1997 full test images
+SingleConv accuracy: wb 2766 full test images
+SingleConv accuracy: ap 1997 full test images
+V3 accuracy: wb 2766 full test images
+V3 accuracy: ap 1997 full test images
+CvT accuracy: wb 2766 full test images
+CvT accuracy: ap 1997 full test images

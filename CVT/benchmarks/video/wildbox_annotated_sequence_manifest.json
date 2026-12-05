@@ -1,0 +1,1752 @@
+[
+  {
+    "frame": 0,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003420.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 1,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003450.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 2,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003480.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 3,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003510.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 4,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003540.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 5,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003570.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 6,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003600.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 7,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003630.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 8,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003660.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 9,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003690.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 10,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003720.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 11,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003750.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 12,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003780.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 13,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003810.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 14,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003840.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 15,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003870.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 16,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003900.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 17,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003930.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 18,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003960.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 19,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_003990.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 20,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004020.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 21,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004050.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 22,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004080.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 23,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004110.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 24,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004140.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 25,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004170.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 26,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004200.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 27,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004230.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 28,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004260.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 29,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004290.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 30,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004320.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 31,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004350.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 32,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004380.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 33,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004410.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 34,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004440.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 35,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004470.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 36,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004500.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 37,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004530.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 38,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004560.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 39,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004590.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 40,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004620.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 41,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004650.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 42,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004680.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 43,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004710.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 44,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004740.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 45,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004770.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 46,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004800.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 47,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004830.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 48,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004860.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 49,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004890.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 50,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004920.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 51,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004950.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 52,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004980.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 53,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005010.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 54,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005040.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 55,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005070.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 56,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005100.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 57,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005130.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 58,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005160.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 59,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005190.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 60,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005220.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 61,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005250.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 62,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005280.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 63,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005310.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 64,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005340.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 65,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005370.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 66,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005400.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 67,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005430.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 68,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005460.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 69,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005490.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 70,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005520.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 71,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005550.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 72,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005580.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 73,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005610.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 74,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005640.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 75,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005670.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 76,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005700.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 77,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005730.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 78,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005760.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 79,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005790.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 80,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_005820.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 81,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_005850.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 82,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_005880.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 83,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_005910.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 84,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_005940.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 85,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_005970.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 86,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_006000.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 87,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_006030.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 88,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_006060.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 89,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_006090.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 90,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_006120.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 91,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg3/frame_006150.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 92,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008698.jpg",
+    "reference_animal_count": 1
+  },
+  {
+    "frame": 93,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008728.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 94,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008758.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 95,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008788.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 96,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008818.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 97,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008848.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 98,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008878.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 99,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008908.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 100,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008938.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 101,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008968.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 102,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_008998.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 103,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009028.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 104,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009058.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 105,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009088.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 106,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009118.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 107,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009148.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 108,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009178.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 109,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009208.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 110,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009238.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 111,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009268.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 112,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009298.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 113,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009328.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 114,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009358.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 115,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009388.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 116,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009418.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 117,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009448.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 118,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009478.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 119,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009508.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 120,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009538.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 121,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009568.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 122,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009598.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 123,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009628.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 124,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009658.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 125,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009688.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 126,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009718.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 127,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009748.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 128,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009778.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 129,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009808.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 130,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009838.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 131,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009868.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 132,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_009898.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 133,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_009928.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 134,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_009958.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 135,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_009988.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 136,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010018.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 137,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010048.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 138,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010078.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 139,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010108.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 140,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010138.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 141,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010168.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 142,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010198.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 143,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010228.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 144,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010258.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 145,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010288.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 146,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010318.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 147,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010348.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 148,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010378.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 149,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010408.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 150,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010438.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 151,
+    "file": "wildbox/rhin1/DJI_20250304161638_0001_D/seg5/frame_010468.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 152,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000001.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 153,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000031.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 154,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000061.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 155,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000091.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 156,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000121.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 157,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000151.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 158,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000181.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 159,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000211.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 160,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000241.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 161,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000271.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 162,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000301.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 163,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000331.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 164,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000361.jpg",
+    "reference_animal_count": 1
+  },
+  {
+    "frame": 165,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000391.jpg",
+    "reference_animal_count": 1
+  },
+  {
+    "frame": 166,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000421.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 167,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000451.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 168,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000481.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 169,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000511.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 170,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000541.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 171,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000703.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 172,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000733.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 173,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000763.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 174,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000793.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 175,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000823.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 176,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000853.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 177,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000883.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 178,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000913.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 179,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000943.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 180,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000973.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 181,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_001003.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 182,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_001033.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 183,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_001063.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 184,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_001093.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 185,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_001123.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 186,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_001153.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 187,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_001183.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 188,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001201.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 189,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001231.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 190,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001261.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 191,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001291.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 192,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001321.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 193,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001351.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 194,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001381.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 195,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001411.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 196,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001441.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 197,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001471.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 198,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001501.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 199,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001531.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 200,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001561.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 201,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001591.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 202,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001621.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 203,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001651.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 204,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001681.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 205,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001711.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 206,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001741.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 207,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001771.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 208,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001801.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 209,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001831.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 210,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001861.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 211,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001891.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 212,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001921.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 213,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001951.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 214,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_001981.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 215,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002011.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 216,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002041.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 217,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002071.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 218,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002101.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 219,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002131.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 220,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002161.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 221,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002191.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 222,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002221.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 223,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002251.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 224,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002281.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 225,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002311.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 226,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002341.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 227,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002371.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 228,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002401.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 229,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002431.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 230,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002461.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 231,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002491.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 232,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002521.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 233,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002551.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 234,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002581.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 235,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002611.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 236,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002641.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 237,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002671.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 238,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002701.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 239,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002731.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 240,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002761.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 241,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002791.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 242,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002821.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 243,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002851.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 244,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002881.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 245,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002911.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 246,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002941.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 247,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002971.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 248,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003001.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 249,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003031.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 250,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003061.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 251,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003091.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 252,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003121.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 253,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003151.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 254,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003181.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 255,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003211.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 256,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003241.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 257,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003271.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 258,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003301.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 259,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003331.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 260,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003361.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 261,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003391.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 262,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003421.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 263,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003451.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 264,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003481.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 265,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003511.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 266,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003541.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 267,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_003571.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 268,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003601.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 269,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003631.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 270,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003661.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 271,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003691.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 272,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003721.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 273,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003751.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 274,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003781.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 275,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003811.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 276,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003841.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 277,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003871.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 278,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003901.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 279,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003931.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 280,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003961.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 281,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003991.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 282,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004021.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 283,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004051.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 284,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004081.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 285,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004111.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 286,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004141.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 287,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004171.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 288,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004201.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 289,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004231.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 290,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004261.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 291,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004291.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 292,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004321.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 293,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004351.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 294,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004381.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 295,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004411.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 296,
+    "file": "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_004441.jpg",
+    "reference_animal_count": 3
+  },
+  {
+    "frame": 297,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000001.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 298,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000031.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 299,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000061.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 300,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000091.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 301,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000121.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 302,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000151.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 303,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000181.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 304,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000211.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 305,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000241.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 306,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000271.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 307,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000301.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 308,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000331.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 309,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000361.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 310,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000391.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 311,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000421.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 312,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000451.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 313,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000481.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 314,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000511.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 315,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000541.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 316,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000571.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 317,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000601.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 318,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000631.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 319,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000661.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 320,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000691.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 321,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000721.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 322,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000751.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 323,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000781.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 324,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000811.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 325,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000841.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 326,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000871.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 327,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002340.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 328,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002370.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 329,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002400.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 330,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002430.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 331,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002460.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 332,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002490.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 333,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002520.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 334,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002550.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 335,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002580.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 336,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002610.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 337,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002640.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 338,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002670.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 339,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002700.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 340,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002730.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 341,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002760.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 342,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002790.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 343,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002820.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 344,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002850.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 345,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002880.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 346,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002910.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 347,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002940.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 348,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002970.jpg",
+    "reference_animal_count": 2
+  },
+  {
+    "frame": 349,
+    "file": "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_003000.jpg",
+    "reference_animal_count": 2
+  }
+]

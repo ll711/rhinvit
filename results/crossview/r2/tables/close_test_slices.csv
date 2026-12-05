@@ -1,0 +1,871 @@
+exp,slice,n,pred_rhino_rate,correct_coarse,pred_background_rate,fine_correct
+r2_A_s123,other_animal_0-64,16,0.0,1.0,,
+r2_A_s123,other_animal_64-128,169,0.0,0.9881656804733728,,
+r2_A_s123,rhino_128-256,9,1.0,1.0,,
+r2_A_s123,other_animal_128-256,511,0.0019569471624266144,0.9902152641878669,,
+r2_A_s123,rhino_256-inf,48,0.9791666666666666,0.9791666666666666,,
+r2_A_s123,other_animal_256-inf,1906,0.0,1.0,,
+r2_A_s123,species:Gorilla,25,0.0,,0.0,1.0
+r2_A_s123,species:alouatta,13,0.0,,0.0,1.0
+r2_A_s123,species:antelope,75,0.0,,0.0,0.9466666666666667
+r2_A_s123,species:argali sheep,20,0.0,,0.0,1.0
+r2_A_s123,species:background,396,0.0,,0.9747474747474747,0.9772727272727273
+r2_A_s123,species:beaver,37,0.0,,0.02702702702702703,0.972972972972973
+r2_A_s123,species:bison,67,0.014925373134328358,,0.0,0.9850746268656716
+r2_A_s123,species:black bear,10,0.0,,0.0,1.0
+r2_A_s123,species:bobcat,43,0.0,,0.0,1.0
+r2_A_s123,species:brown bear,46,0.0,,0.0,1.0
+r2_A_s123,species:buffalo,74,0.0,,0.0,0.972972972972973
+r2_A_s123,species:cat,85,0.0,,0.0,1.0
+r2_A_s123,species:cheetah,44,0.0,,0.0,1.0
+r2_A_s123,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_A_s123,species:cow,64,0.0,,0.0,0.84375
+r2_A_s123,species:deer,97,0.0,,0.041237113402061855,0.7835051546391752
+r2_A_s123,species:dog,225,0.0,,0.0,1.0
+r2_A_s123,species:elephant,64,0.0,,0.0,0.96875
+r2_A_s123,species:fox,43,0.0,,0.0,1.0
+r2_A_s123,species:giraffe,72,0.0,,0.0,1.0
+r2_A_s123,species:gorilla,49,0.0,,0.0,1.0
+r2_A_s123,species:hamster,48,0.0,,0.0,1.0
+r2_A_s123,species:hippo,63,0.0,,0.0,0.9682539682539683
+r2_A_s123,species:horse,59,0.0,,0.0,0.8813559322033898
+r2_A_s123,species:jaguar,54,0.0,,0.0,1.0
+r2_A_s123,species:king cheetah,6,0.0,,0.0,0.8333333333333334
+r2_A_s123,species:leopard,41,0.0,,0.0,1.0
+r2_A_s123,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_A_s123,species:marmot,24,0.0,,0.0,1.0
+r2_A_s123,species:monkey,42,0.0,,0.0,1.0
+r2_A_s123,species:moose,46,0.0,,0.0,1.0
+r2_A_s123,species:mouse,42,0.0,,0.0,1.0
+r2_A_s123,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_A_s123,species:otter,52,0.0,,0.0,0.9807692307692307
+r2_A_s123,species:panda,47,0.0,,0.0,1.0
+r2_A_s123,species:panther,30,0.0,,0.0,1.0
+r2_A_s123,species:pig,66,0.0,,0.0,0.9848484848484849
+r2_A_s123,species:polar bear,45,0.0,,0.0,1.0
+r2_A_s123,species:rabbit,41,0.0,,0.0,1.0
+r2_A_s123,species:raccoon,45,0.0,,0.0,1.0
+r2_A_s123,species:rat,48,0.0,,0.0,1.0
+r2_A_s123,species:rhino,57,0.9824561403508771,,0.0,0.9824561403508771
+r2_A_s123,species:sheep,97,0.0,,0.0,0.979381443298969
+r2_A_s123,species:skunk,39,0.0,,0.0,1.0
+r2_A_s123,species:snow leopard,20,0.0,,0.0,1.0
+r2_A_s123,species:spider monkey,63,0.0,,0.0,1.0
+r2_A_s123,species:squirrel,41,0.0,,0.0,1.0
+r2_A_s123,species:tiger,43,0.0,,0.0,1.0
+r2_A_s123,species:uakari,19,0.0,,0.0,1.0
+r2_A_s123,species:weasel,57,0.0,,0.0,1.0
+r2_A_s123,species:wolf,54,0.0,,0.0,1.0
+r2_A_s123,species:zebra,79,0.0,,0.0,1.0
+r2_A_s2026,other_animal_0-64,16,0.0,1.0,,
+r2_A_s2026,other_animal_64-128,169,0.0,1.0,,
+r2_A_s2026,rhino_128-256,9,0.8888888888888888,0.8888888888888888,,
+r2_A_s2026,other_animal_128-256,511,0.0019569471624266144,0.9843444227005871,,
+r2_A_s2026,rhino_256-inf,48,0.9166666666666666,0.9166666666666666,,
+r2_A_s2026,other_animal_256-inf,1906,0.0,0.9994753410283316,,
+r2_A_s2026,species:Gorilla,25,0.0,,0.0,1.0
+r2_A_s2026,species:alouatta,13,0.0,,0.0,1.0
+r2_A_s2026,species:antelope,75,0.0,,0.0,0.8933333333333333
+r2_A_s2026,species:argali sheep,20,0.0,,0.0,0.9
+r2_A_s2026,species:background,396,0.0,,0.9823232323232324,0.9823232323232324
+r2_A_s2026,species:beaver,37,0.0,,0.08108108108108109,0.918918918918919
+r2_A_s2026,species:bison,67,0.014925373134328358,,0.0,0.9701492537313433
+r2_A_s2026,species:black bear,10,0.0,,0.0,1.0
+r2_A_s2026,species:bobcat,43,0.0,,0.0,1.0
+r2_A_s2026,species:brown bear,46,0.0,,0.0,1.0
+r2_A_s2026,species:buffalo,74,0.0,,0.0,0.9459459459459459
+r2_A_s2026,species:cat,85,0.0,,0.0,1.0
+r2_A_s2026,species:cheetah,44,0.0,,0.0,1.0
+r2_A_s2026,species:chimpanzee,55,0.0,,0.0,0.9636363636363636
+r2_A_s2026,species:cow,64,0.0,,0.0,0.9375
+r2_A_s2026,species:deer,97,0.0,,0.030927835051546393,0.5876288659793815
+r2_A_s2026,species:dog,225,0.0,,0.0,0.9911111111111112
+r2_A_s2026,species:elephant,64,0.0,,0.015625,0.9375
+r2_A_s2026,species:fox,43,0.0,,0.0,1.0
+r2_A_s2026,species:giraffe,72,0.0,,0.0,1.0
+r2_A_s2026,species:gorilla,49,0.0,,0.0,1.0
+r2_A_s2026,species:hamster,48,0.0,,0.0,1.0
+r2_A_s2026,species:hippo,63,0.0,,0.0,0.9841269841269841
+r2_A_s2026,species:horse,59,0.0,,0.0,0.9322033898305084
+r2_A_s2026,species:jaguar,54,0.0,,0.0,1.0
+r2_A_s2026,species:king cheetah,6,0.0,,0.0,1.0
+r2_A_s2026,species:leopard,41,0.0,,0.0,1.0
+r2_A_s2026,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_A_s2026,species:marmot,24,0.0,,0.0,1.0
+r2_A_s2026,species:monkey,42,0.0,,0.0,1.0
+r2_A_s2026,species:moose,46,0.0,,0.0,0.9565217391304348
+r2_A_s2026,species:mouse,42,0.0,,0.0,1.0
+r2_A_s2026,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_A_s2026,species:otter,52,0.0,,0.0,1.0
+r2_A_s2026,species:panda,47,0.0,,0.0,1.0
+r2_A_s2026,species:panther,30,0.0,,0.0,1.0
+r2_A_s2026,species:pig,66,0.0,,0.0,1.0
+r2_A_s2026,species:polar bear,45,0.0,,0.0,1.0
+r2_A_s2026,species:rabbit,41,0.0,,0.0,1.0
+r2_A_s2026,species:raccoon,45,0.0,,0.0,1.0
+r2_A_s2026,species:rat,48,0.0,,0.0,1.0
+r2_A_s2026,species:rhino,57,0.9122807017543859,,0.0,0.9824561403508771
+r2_A_s2026,species:sheep,97,0.0,,0.0,0.979381443298969
+r2_A_s2026,species:skunk,39,0.0,,0.0,1.0
+r2_A_s2026,species:snow leopard,20,0.0,,0.0,1.0
+r2_A_s2026,species:spider monkey,63,0.0,,0.0,1.0
+r2_A_s2026,species:squirrel,41,0.0,,0.0,1.0
+r2_A_s2026,species:tiger,43,0.0,,0.0,1.0
+r2_A_s2026,species:uakari,19,0.0,,0.0,1.0
+r2_A_s2026,species:weasel,57,0.0,,0.0,0.9824561403508771
+r2_A_s2026,species:wolf,54,0.0,,0.0,1.0
+r2_A_s2026,species:zebra,79,0.0,,0.0,1.0
+r2_A_s42,other_animal_0-64,16,0.0,1.0,,
+r2_A_s42,other_animal_64-128,169,0.0,0.9881656804733728,,
+r2_A_s42,rhino_128-256,9,1.0,1.0,,
+r2_A_s42,other_animal_128-256,511,0.0019569471624266144,0.9902152641878669,,
+r2_A_s42,rhino_256-inf,48,0.9375,0.9375,,
+r2_A_s42,other_animal_256-inf,1906,0.0,0.9994753410283316,,
+r2_A_s42,species:Gorilla,25,0.0,,0.0,1.0
+r2_A_s42,species:alouatta,13,0.0,,0.0,1.0
+r2_A_s42,species:antelope,75,0.0,,0.0,0.9466666666666667
+r2_A_s42,species:argali sheep,20,0.0,,0.0,1.0
+r2_A_s42,species:background,396,0.0,,0.9722222222222222,0.9747474747474747
+r2_A_s42,species:beaver,37,0.0,,0.08108108108108109,0.918918918918919
+r2_A_s42,species:bison,67,0.014925373134328358,,0.0,0.9850746268656716
+r2_A_s42,species:black bear,10,0.0,,0.0,1.0
+r2_A_s42,species:bobcat,43,0.0,,0.0,1.0
+r2_A_s42,species:brown bear,46,0.0,,0.0,1.0
+r2_A_s42,species:buffalo,74,0.0,,0.0,0.9459459459459459
+r2_A_s42,species:cat,85,0.0,,0.0,1.0
+r2_A_s42,species:cheetah,44,0.0,,0.0,1.0
+r2_A_s42,species:chimpanzee,55,0.0,,0.0,1.0
+r2_A_s42,species:cow,64,0.0,,0.0,0.9375
+r2_A_s42,species:deer,97,0.0,,0.020618556701030927,0.7628865979381443
+r2_A_s42,species:dog,225,0.0,,0.0,0.9955555555555555
+r2_A_s42,species:elephant,64,0.0,,0.0,0.96875
+r2_A_s42,species:fox,43,0.0,,0.0,1.0
+r2_A_s42,species:giraffe,72,0.0,,0.0,1.0
+r2_A_s42,species:gorilla,49,0.0,,0.0,1.0
+r2_A_s42,species:hamster,48,0.0,,0.0,1.0
+r2_A_s42,species:hippo,63,0.0,,0.0,0.9841269841269841
+r2_A_s42,species:horse,59,0.0,,0.0,0.8813559322033898
+r2_A_s42,species:jaguar,54,0.0,,0.0,1.0
+r2_A_s42,species:king cheetah,6,0.0,,0.0,1.0
+r2_A_s42,species:leopard,41,0.0,,0.0,1.0
+r2_A_s42,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_A_s42,species:marmot,24,0.0,,0.0,1.0
+r2_A_s42,species:monkey,42,0.0,,0.0,1.0
+r2_A_s42,species:moose,46,0.0,,0.0,1.0
+r2_A_s42,species:mouse,42,0.0,,0.0,1.0
+r2_A_s42,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_A_s42,species:otter,52,0.0,,0.0,0.9615384615384616
+r2_A_s42,species:panda,47,0.0,,0.0,1.0
+r2_A_s42,species:panther,30,0.0,,0.0,1.0
+r2_A_s42,species:pig,66,0.0,,0.0,0.9848484848484849
+r2_A_s42,species:polar bear,45,0.0,,0.0,1.0
+r2_A_s42,species:rabbit,41,0.0,,0.0,1.0
+r2_A_s42,species:raccoon,45,0.0,,0.0,1.0
+r2_A_s42,species:rat,48,0.0,,0.0,1.0
+r2_A_s42,species:rhino,57,0.9473684210526315,,0.0,0.9824561403508771
+r2_A_s42,species:sheep,97,0.0,,0.010309278350515464,0.979381443298969
+r2_A_s42,species:skunk,39,0.0,,0.0,1.0
+r2_A_s42,species:snow leopard,20,0.0,,0.0,1.0
+r2_A_s42,species:spider monkey,63,0.0,,0.0,1.0
+r2_A_s42,species:squirrel,41,0.0,,0.0,1.0
+r2_A_s42,species:tiger,43,0.0,,0.0,1.0
+r2_A_s42,species:uakari,19,0.0,,0.0,1.0
+r2_A_s42,species:weasel,57,0.0,,0.0,0.9824561403508771
+r2_A_s42,species:wolf,54,0.0,,0.0,1.0
+r2_A_s42,species:zebra,79,0.0,,0.0,1.0
+r2_B_s123,other_animal_0-64,16,0.0,1.0,,
+r2_B_s123,other_animal_64-128,169,0.0,0.9940828402366864,,
+r2_B_s123,rhino_128-256,9,0.8888888888888888,0.8888888888888888,,
+r2_B_s123,other_animal_128-256,511,0.0019569471624266144,0.9921722113502935,,
+r2_B_s123,rhino_256-inf,48,0.9583333333333334,0.9583333333333334,,
+r2_B_s123,other_animal_256-inf,1906,0.0,0.9989506820566632,,
+r2_B_s123,species:Gorilla,25,0.0,,0.0,1.0
+r2_B_s123,species:alouatta,13,0.0,,0.0,1.0
+r2_B_s123,species:antelope,75,0.0,,0.013333333333333334,0.9466666666666667
+r2_B_s123,species:argali sheep,20,0.0,,0.0,1.0
+r2_B_s123,species:background,396,0.0,,0.9696969696969697,0.9747474747474747
+r2_B_s123,species:beaver,37,0.0,,0.02702702702702703,0.972972972972973
+r2_B_s123,species:bison,67,0.014925373134328358,,0.0,0.9850746268656716
+r2_B_s123,species:black bear,10,0.0,,0.0,1.0
+r2_B_s123,species:bobcat,43,0.0,,0.0,1.0
+r2_B_s123,species:brown bear,46,0.0,,0.0,0.9782608695652174
+r2_B_s123,species:buffalo,74,0.0,,0.013513513513513514,0.9594594594594594
+r2_B_s123,species:cat,85,0.0,,0.0,1.0
+r2_B_s123,species:cheetah,44,0.0,,0.0,1.0
+r2_B_s123,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_B_s123,species:cow,64,0.0,,0.0,0.875
+r2_B_s123,species:deer,97,0.0,,0.020618556701030927,0.7525773195876289
+r2_B_s123,species:dog,225,0.0,,0.0,0.9955555555555555
+r2_B_s123,species:elephant,64,0.0,,0.0,0.984375
+r2_B_s123,species:fox,43,0.0,,0.0,1.0
+r2_B_s123,species:giraffe,72,0.0,,0.0,1.0
+r2_B_s123,species:gorilla,49,0.0,,0.0,1.0
+r2_B_s123,species:hamster,48,0.0,,0.0,1.0
+r2_B_s123,species:hippo,63,0.0,,0.0,0.9523809523809523
+r2_B_s123,species:horse,59,0.0,,0.0,0.847457627118644
+r2_B_s123,species:jaguar,54,0.0,,0.0,1.0
+r2_B_s123,species:king cheetah,6,0.0,,0.0,1.0
+r2_B_s123,species:leopard,41,0.0,,0.0,1.0
+r2_B_s123,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_B_s123,species:marmot,24,0.0,,0.0,1.0
+r2_B_s123,species:monkey,42,0.0,,0.0,1.0
+r2_B_s123,species:moose,46,0.0,,0.0,0.9782608695652174
+r2_B_s123,species:mouse,42,0.0,,0.0,1.0
+r2_B_s123,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_B_s123,species:otter,52,0.0,,0.0,0.9807692307692307
+r2_B_s123,species:panda,47,0.0,,0.0,1.0
+r2_B_s123,species:panther,30,0.0,,0.0,1.0
+r2_B_s123,species:pig,66,0.0,,0.0,0.9848484848484849
+r2_B_s123,species:polar bear,45,0.0,,0.0,1.0
+r2_B_s123,species:rabbit,41,0.0,,0.0,1.0
+r2_B_s123,species:raccoon,45,0.0,,0.0,1.0
+r2_B_s123,species:rat,48,0.0,,0.0,1.0
+r2_B_s123,species:rhino,57,0.9473684210526315,,0.0,0.9824561403508771
+r2_B_s123,species:sheep,97,0.0,,0.0,0.9896907216494846
+r2_B_s123,species:skunk,39,0.0,,0.0,1.0
+r2_B_s123,species:snow leopard,20,0.0,,0.0,1.0
+r2_B_s123,species:spider monkey,63,0.0,,0.0,1.0
+r2_B_s123,species:squirrel,41,0.0,,0.0,1.0
+r2_B_s123,species:tiger,43,0.0,,0.0,1.0
+r2_B_s123,species:uakari,19,0.0,,0.0,1.0
+r2_B_s123,species:weasel,57,0.0,,0.0,1.0
+r2_B_s123,species:wolf,54,0.0,,0.0,1.0
+r2_B_s123,species:zebra,79,0.0,,0.0,1.0
+r2_B_s2026,other_animal_0-64,16,0.0,1.0,,
+r2_B_s2026,other_animal_64-128,169,0.0,0.9881656804733728,,
+r2_B_s2026,rhino_128-256,9,1.0,1.0,,
+r2_B_s2026,other_animal_128-256,511,0.0019569471624266144,0.9863013698630136,,
+r2_B_s2026,rhino_256-inf,48,0.9583333333333334,0.9583333333333334,,
+r2_B_s2026,other_animal_256-inf,1906,0.0,1.0,,
+r2_B_s2026,species:Gorilla,25,0.0,,0.0,1.0
+r2_B_s2026,species:alouatta,13,0.0,,0.0,1.0
+r2_B_s2026,species:antelope,75,0.0,,0.0,0.8666666666666667
+r2_B_s2026,species:argali sheep,20,0.0,,0.0,1.0
+r2_B_s2026,species:background,396,0.0,,0.9797979797979798,0.9823232323232324
+r2_B_s2026,species:beaver,37,0.0,,0.05405405405405406,0.918918918918919
+r2_B_s2026,species:bison,67,0.014925373134328358,,0.0,0.9850746268656716
+r2_B_s2026,species:black bear,10,0.0,,0.0,1.0
+r2_B_s2026,species:bobcat,43,0.0,,0.0,1.0
+r2_B_s2026,species:brown bear,46,0.0,,0.0,1.0
+r2_B_s2026,species:buffalo,74,0.0,,0.0,0.9459459459459459
+r2_B_s2026,species:cat,85,0.0,,0.0,1.0
+r2_B_s2026,species:cheetah,44,0.0,,0.0,1.0
+r2_B_s2026,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_B_s2026,species:cow,64,0.0,,0.0,0.859375
+r2_B_s2026,species:deer,97,0.0,,0.030927835051546393,0.8041237113402062
+r2_B_s2026,species:dog,225,0.0,,0.0,1.0
+r2_B_s2026,species:elephant,64,0.0,,0.015625,0.9375
+r2_B_s2026,species:fox,43,0.0,,0.0,1.0
+r2_B_s2026,species:giraffe,72,0.0,,0.0,1.0
+r2_B_s2026,species:gorilla,49,0.0,,0.0,1.0
+r2_B_s2026,species:hamster,48,0.0,,0.0,1.0
+r2_B_s2026,species:hippo,63,0.0,,0.0,1.0
+r2_B_s2026,species:horse,59,0.0,,0.0,0.847457627118644
+r2_B_s2026,species:jaguar,54,0.0,,0.0,1.0
+r2_B_s2026,species:king cheetah,6,0.0,,0.0,1.0
+r2_B_s2026,species:leopard,41,0.0,,0.0,1.0
+r2_B_s2026,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_B_s2026,species:marmot,24,0.0,,0.0,1.0
+r2_B_s2026,species:monkey,42,0.0,,0.0,1.0
+r2_B_s2026,species:moose,46,0.0,,0.0,1.0
+r2_B_s2026,species:mouse,42,0.0,,0.0,1.0
+r2_B_s2026,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_B_s2026,species:otter,52,0.0,,0.0,0.9807692307692307
+r2_B_s2026,species:panda,47,0.0,,0.0,1.0
+r2_B_s2026,species:panther,30,0.0,,0.0,1.0
+r2_B_s2026,species:pig,66,0.0,,0.0,0.9696969696969697
+r2_B_s2026,species:polar bear,45,0.0,,0.0,1.0
+r2_B_s2026,species:rabbit,41,0.0,,0.0,1.0
+r2_B_s2026,species:raccoon,45,0.0,,0.0,1.0
+r2_B_s2026,species:rat,48,0.0,,0.0,1.0
+r2_B_s2026,species:rhino,57,0.9649122807017544,,0.0,0.9649122807017544
+r2_B_s2026,species:sheep,97,0.0,,0.010309278350515464,0.9896907216494846
+r2_B_s2026,species:skunk,39,0.0,,0.0,1.0
+r2_B_s2026,species:snow leopard,20,0.0,,0.0,1.0
+r2_B_s2026,species:spider monkey,63,0.0,,0.0,1.0
+r2_B_s2026,species:squirrel,41,0.0,,0.0,1.0
+r2_B_s2026,species:tiger,43,0.0,,0.0,1.0
+r2_B_s2026,species:uakari,19,0.0,,0.0,1.0
+r2_B_s2026,species:weasel,57,0.0,,0.0,0.9824561403508771
+r2_B_s2026,species:wolf,54,0.0,,0.0,1.0
+r2_B_s2026,species:zebra,79,0.0,,0.0,1.0
+r2_B_s42,other_animal_0-64,16,0.0,1.0,,
+r2_B_s42,other_animal_64-128,169,0.0,0.9940828402366864,,
+r2_B_s42,rhino_128-256,9,1.0,1.0,,
+r2_B_s42,other_animal_128-256,511,0.0019569471624266144,0.9941291585127201,,
+r2_B_s42,rhino_256-inf,48,0.9583333333333334,0.9583333333333334,,
+r2_B_s42,other_animal_256-inf,1906,0.0,0.9994753410283316,,
+r2_B_s42,species:Gorilla,25,0.0,,0.0,1.0
+r2_B_s42,species:alouatta,13,0.0,,0.0,1.0
+r2_B_s42,species:antelope,75,0.0,,0.0,0.9066666666666666
+r2_B_s42,species:argali sheep,20,0.0,,0.0,1.0
+r2_B_s42,species:background,396,0.0,,0.9772727272727273,0.9797979797979798
+r2_B_s42,species:beaver,37,0.0,,0.05405405405405406,0.9459459459459459
+r2_B_s42,species:bison,67,0.014925373134328358,,0.0,0.9850746268656716
+r2_B_s42,species:black bear,10,0.0,,0.0,1.0
+r2_B_s42,species:bobcat,43,0.0,,0.0,1.0
+r2_B_s42,species:brown bear,46,0.0,,0.0,0.9782608695652174
+r2_B_s42,species:buffalo,74,0.0,,0.013513513513513514,0.9459459459459459
+r2_B_s42,species:cat,85,0.0,,0.0,1.0
+r2_B_s42,species:cheetah,44,0.0,,0.0,1.0
+r2_B_s42,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_B_s42,species:cow,64,0.0,,0.0,0.90625
+r2_B_s42,species:deer,97,0.0,,0.0,0.8350515463917526
+r2_B_s42,species:dog,225,0.0,,0.0,0.9955555555555555
+r2_B_s42,species:elephant,64,0.0,,0.0,0.984375
+r2_B_s42,species:fox,43,0.0,,0.0,1.0
+r2_B_s42,species:giraffe,72,0.0,,0.0,1.0
+r2_B_s42,species:gorilla,49,0.0,,0.0,1.0
+r2_B_s42,species:hamster,48,0.0,,0.0,1.0
+r2_B_s42,species:hippo,63,0.0,,0.0,1.0
+r2_B_s42,species:horse,59,0.0,,0.0,0.8983050847457628
+r2_B_s42,species:jaguar,54,0.0,,0.0,1.0
+r2_B_s42,species:king cheetah,6,0.0,,0.0,1.0
+r2_B_s42,species:leopard,41,0.0,,0.0,1.0
+r2_B_s42,species:lion,54,0.0,,0.0,1.0
+r2_B_s42,species:marmot,24,0.0,,0.0,1.0
+r2_B_s42,species:monkey,42,0.0,,0.0,1.0
+r2_B_s42,species:moose,46,0.0,,0.0,0.9782608695652174
+r2_B_s42,species:mouse,42,0.0,,0.0,1.0
+r2_B_s42,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_B_s42,species:otter,52,0.0,,0.0,0.9615384615384616
+r2_B_s42,species:panda,47,0.0,,0.0,1.0
+r2_B_s42,species:panther,30,0.0,,0.0,1.0
+r2_B_s42,species:pig,66,0.0,,0.0,0.9848484848484849
+r2_B_s42,species:polar bear,45,0.0,,0.0,1.0
+r2_B_s42,species:rabbit,41,0.0,,0.0,1.0
+r2_B_s42,species:raccoon,45,0.0,,0.0,1.0
+r2_B_s42,species:rat,48,0.0,,0.0,1.0
+r2_B_s42,species:rhino,57,0.9649122807017544,,0.0,0.9824561403508771
+r2_B_s42,species:sheep,97,0.0,,0.010309278350515464,0.979381443298969
+r2_B_s42,species:skunk,39,0.0,,0.0,1.0
+r2_B_s42,species:snow leopard,20,0.0,,0.0,1.0
+r2_B_s42,species:spider monkey,63,0.0,,0.0,1.0
+r2_B_s42,species:squirrel,41,0.0,,0.0,1.0
+r2_B_s42,species:tiger,43,0.0,,0.0,1.0
+r2_B_s42,species:uakari,19,0.0,,0.0,1.0
+r2_B_s42,species:weasel,57,0.0,,0.0,1.0
+r2_B_s42,species:wolf,54,0.0,,0.0,1.0
+r2_B_s42,species:zebra,79,0.0,,0.0,1.0
+r2_C_s123,other_animal_0-64,16,0.0,1.0,,
+r2_C_s123,other_animal_64-128,169,0.0,0.9704142011834319,,
+r2_C_s123,rhino_128-256,9,1.0,1.0,,
+r2_C_s123,other_animal_128-256,511,0.0019569471624266144,0.9823874755381604,,
+r2_C_s123,rhino_256-inf,48,0.9791666666666666,0.9791666666666666,,
+r2_C_s123,other_animal_256-inf,1906,0.0,0.9994753410283316,,
+r2_C_s123,species:Gorilla,25,0.0,,0.0,1.0
+r2_C_s123,species:alouatta,13,0.0,,0.0,1.0
+r2_C_s123,species:antelope,75,0.0,,0.0,0.9066666666666666
+r2_C_s123,species:argali sheep,20,0.0,,0.0,1.0
+r2_C_s123,species:background,396,0.0,,0.9747474747474747,0.9797979797979798
+r2_C_s123,species:beaver,37,0.0,,0.05405405405405406,0.918918918918919
+r2_C_s123,species:bison,67,0.014925373134328358,,0.0,0.9701492537313433
+r2_C_s123,species:black bear,10,0.0,,0.0,1.0
+r2_C_s123,species:bobcat,43,0.0,,0.0,1.0
+r2_C_s123,species:brown bear,46,0.0,,0.0,1.0
+r2_C_s123,species:buffalo,74,0.0,,0.0,0.972972972972973
+r2_C_s123,species:cat,85,0.0,,0.0,1.0
+r2_C_s123,species:cheetah,44,0.0,,0.0,1.0
+r2_C_s123,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_C_s123,species:cow,64,0.0,,0.0,0.875
+r2_C_s123,species:deer,97,0.0,,0.1134020618556701,0.6082474226804123
+r2_C_s123,species:dog,225,0.0,,0.0,0.9955555555555555
+r2_C_s123,species:elephant,64,0.0,,0.0,0.984375
+r2_C_s123,species:fox,43,0.0,,0.0,1.0
+r2_C_s123,species:giraffe,72,0.0,,0.0,1.0
+r2_C_s123,species:gorilla,49,0.0,,0.0,1.0
+r2_C_s123,species:hamster,48,0.0,,0.0,1.0
+r2_C_s123,species:hippo,63,0.0,,0.0,0.9365079365079365
+r2_C_s123,species:horse,59,0.0,,0.0,0.847457627118644
+r2_C_s123,species:jaguar,54,0.0,,0.0,0.9629629629629629
+r2_C_s123,species:king cheetah,6,0.0,,0.0,0.8333333333333334
+r2_C_s123,species:leopard,41,0.0,,0.0,1.0
+r2_C_s123,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_C_s123,species:marmot,24,0.0,,0.0,1.0
+r2_C_s123,species:monkey,42,0.0,,0.0,1.0
+r2_C_s123,species:moose,46,0.0,,0.0,0.9782608695652174
+r2_C_s123,species:mouse,42,0.0,,0.0,1.0
+r2_C_s123,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_C_s123,species:otter,52,0.0,,0.0,0.9038461538461539
+r2_C_s123,species:panda,47,0.0,,0.0,1.0
+r2_C_s123,species:panther,30,0.0,,0.0,1.0
+r2_C_s123,species:pig,66,0.0,,0.0,0.9696969696969697
+r2_C_s123,species:polar bear,45,0.0,,0.0,1.0
+r2_C_s123,species:rabbit,41,0.0,,0.0,1.0
+r2_C_s123,species:raccoon,45,0.0,,0.0,1.0
+r2_C_s123,species:rat,48,0.0,,0.0,1.0
+r2_C_s123,species:rhino,57,0.9824561403508771,,0.0,0.9824561403508771
+r2_C_s123,species:sheep,97,0.0,,0.0,0.9896907216494846
+r2_C_s123,species:skunk,39,0.0,,0.0,1.0
+r2_C_s123,species:snow leopard,20,0.0,,0.0,1.0
+r2_C_s123,species:spider monkey,63,0.0,,0.0,1.0
+r2_C_s123,species:squirrel,41,0.0,,0.0,1.0
+r2_C_s123,species:tiger,43,0.0,,0.0,1.0
+r2_C_s123,species:uakari,19,0.0,,0.0,1.0
+r2_C_s123,species:weasel,57,0.0,,0.0,1.0
+r2_C_s123,species:wolf,54,0.0,,0.0,1.0
+r2_C_s123,species:zebra,79,0.0,,0.0,1.0
+r2_C_s2026,other_animal_0-64,16,0.0,1.0,,
+r2_C_s2026,other_animal_64-128,169,0.0,0.9881656804733728,,
+r2_C_s2026,rhino_128-256,9,1.0,1.0,,
+r2_C_s2026,other_animal_128-256,511,0.0019569471624266144,0.9902152641878669,,
+r2_C_s2026,rhino_256-inf,48,0.9583333333333334,0.9583333333333334,,
+r2_C_s2026,other_animal_256-inf,1906,0.0,0.9994753410283316,,
+r2_C_s2026,species:Gorilla,25,0.0,,0.0,1.0
+r2_C_s2026,species:alouatta,13,0.0,,0.0,1.0
+r2_C_s2026,species:antelope,75,0.0,,0.0,0.88
+r2_C_s2026,species:argali sheep,20,0.0,,0.0,1.0
+r2_C_s2026,species:background,396,0.0,,0.9772727272727273,0.9772727272727273
+r2_C_s2026,species:beaver,37,0.0,,0.05405405405405406,0.9459459459459459
+r2_C_s2026,species:bison,67,0.014925373134328358,,0.0,0.9701492537313433
+r2_C_s2026,species:black bear,10,0.0,,0.0,1.0
+r2_C_s2026,species:bobcat,43,0.0,,0.0,1.0
+r2_C_s2026,species:brown bear,46,0.0,,0.0,1.0
+r2_C_s2026,species:buffalo,74,0.0,,0.0,0.9594594594594594
+r2_C_s2026,species:cat,85,0.0,,0.0,1.0
+r2_C_s2026,species:cheetah,44,0.0,,0.0,1.0
+r2_C_s2026,species:chimpanzee,55,0.0,,0.0,1.0
+r2_C_s2026,species:cow,64,0.0,,0.0,0.859375
+r2_C_s2026,species:deer,97,0.0,,0.041237113402061855,0.6701030927835051
+r2_C_s2026,species:dog,225,0.0,,0.0,0.9955555555555555
+r2_C_s2026,species:elephant,64,0.0,,0.0,0.984375
+r2_C_s2026,species:fox,43,0.0,,0.0,1.0
+r2_C_s2026,species:giraffe,72,0.0,,0.0,1.0
+r2_C_s2026,species:gorilla,49,0.0,,0.0,1.0
+r2_C_s2026,species:hamster,48,0.0,,0.0,1.0
+r2_C_s2026,species:hippo,63,0.0,,0.0,0.9365079365079365
+r2_C_s2026,species:horse,59,0.0,,0.0,0.8983050847457628
+r2_C_s2026,species:jaguar,54,0.0,,0.0,1.0
+r2_C_s2026,species:king cheetah,6,0.0,,0.0,1.0
+r2_C_s2026,species:leopard,41,0.0,,0.0,1.0
+r2_C_s2026,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_C_s2026,species:marmot,24,0.0,,0.0,1.0
+r2_C_s2026,species:monkey,42,0.0,,0.0,1.0
+r2_C_s2026,species:moose,46,0.0,,0.0,1.0
+r2_C_s2026,species:mouse,42,0.0,,0.0,1.0
+r2_C_s2026,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_C_s2026,species:otter,52,0.0,,0.0,1.0
+r2_C_s2026,species:panda,47,0.0,,0.0,1.0
+r2_C_s2026,species:panther,30,0.0,,0.0,1.0
+r2_C_s2026,species:pig,66,0.0,,0.0,0.9848484848484849
+r2_C_s2026,species:polar bear,45,0.0,,0.0,1.0
+r2_C_s2026,species:rabbit,41,0.0,,0.0,1.0
+r2_C_s2026,species:raccoon,45,0.0,,0.0,1.0
+r2_C_s2026,species:rat,48,0.0,,0.0,1.0
+r2_C_s2026,species:rhino,57,0.9649122807017544,,0.0,0.9824561403508771
+r2_C_s2026,species:sheep,97,0.0,,0.0,0.9896907216494846
+r2_C_s2026,species:skunk,39,0.0,,0.0,1.0
+r2_C_s2026,species:snow leopard,20,0.0,,0.0,1.0
+r2_C_s2026,species:spider monkey,63,0.0,,0.0,1.0
+r2_C_s2026,species:squirrel,41,0.0,,0.0,1.0
+r2_C_s2026,species:tiger,43,0.0,,0.0,1.0
+r2_C_s2026,species:uakari,19,0.0,,0.0,1.0
+r2_C_s2026,species:weasel,57,0.0,,0.0,1.0
+r2_C_s2026,species:wolf,54,0.0,,0.0,1.0
+r2_C_s2026,species:zebra,79,0.0,,0.0,1.0
+r2_C_s42,other_animal_0-64,16,0.0,1.0,,
+r2_C_s42,other_animal_64-128,169,0.0,0.9940828402366864,,
+r2_C_s42,rhino_128-256,9,1.0,1.0,,
+r2_C_s42,other_animal_128-256,511,0.0019569471624266144,0.9863013698630136,,
+r2_C_s42,rhino_256-inf,48,0.9791666666666666,0.9791666666666666,,
+r2_C_s42,other_animal_256-inf,1906,0.0,1.0,,
+r2_C_s42,species:Gorilla,25,0.0,,0.0,1.0
+r2_C_s42,species:alouatta,13,0.0,,0.0,1.0
+r2_C_s42,species:antelope,75,0.0,,0.0,0.9466666666666667
+r2_C_s42,species:argali sheep,20,0.0,,0.0,1.0
+r2_C_s42,species:background,396,0.0,,0.9696969696969697,0.9722222222222222
+r2_C_s42,species:beaver,37,0.0,,0.05405405405405406,0.918918918918919
+r2_C_s42,species:bison,67,0.014925373134328358,,0.0,0.9402985074626866
+r2_C_s42,species:black bear,10,0.0,,0.0,1.0
+r2_C_s42,species:bobcat,43,0.0,,0.0,0.9767441860465116
+r2_C_s42,species:brown bear,46,0.0,,0.0,1.0
+r2_C_s42,species:buffalo,74,0.0,,0.0,0.9864864864864865
+r2_C_s42,species:cat,85,0.0,,0.0,1.0
+r2_C_s42,species:cheetah,44,0.0,,0.0,1.0
+r2_C_s42,species:chimpanzee,55,0.0,,0.0,1.0
+r2_C_s42,species:cow,64,0.0,,0.0,0.90625
+r2_C_s42,species:deer,97,0.0,,0.041237113402061855,0.7422680412371134
+r2_C_s42,species:dog,225,0.0,,0.0,0.9955555555555555
+r2_C_s42,species:elephant,64,0.0,,0.0,0.984375
+r2_C_s42,species:fox,43,0.0,,0.0,1.0
+r2_C_s42,species:giraffe,72,0.0,,0.0,0.9861111111111112
+r2_C_s42,species:gorilla,49,0.0,,0.0,1.0
+r2_C_s42,species:hamster,48,0.0,,0.0,1.0
+r2_C_s42,species:hippo,63,0.0,,0.0,0.9841269841269841
+r2_C_s42,species:horse,59,0.0,,0.0,0.8983050847457628
+r2_C_s42,species:jaguar,54,0.0,,0.0,1.0
+r2_C_s42,species:king cheetah,6,0.0,,0.0,0.8333333333333334
+r2_C_s42,species:leopard,41,0.0,,0.0,1.0
+r2_C_s42,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_C_s42,species:marmot,24,0.0,,0.0,1.0
+r2_C_s42,species:monkey,42,0.0,,0.0,1.0
+r2_C_s42,species:moose,46,0.0,,0.0,1.0
+r2_C_s42,species:mouse,42,0.0,,0.0,1.0
+r2_C_s42,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_C_s42,species:otter,52,0.0,,0.0,0.9615384615384616
+r2_C_s42,species:panda,47,0.0,,0.0,1.0
+r2_C_s42,species:panther,30,0.0,,0.0,1.0
+r2_C_s42,species:pig,66,0.0,,0.0,0.9848484848484849
+r2_C_s42,species:polar bear,45,0.0,,0.0,1.0
+r2_C_s42,species:rabbit,41,0.0,,0.0,1.0
+r2_C_s42,species:raccoon,45,0.0,,0.0,1.0
+r2_C_s42,species:rat,48,0.0,,0.0,1.0
+r2_C_s42,species:rhino,57,0.9824561403508771,,0.0,0.9824561403508771
+r2_C_s42,species:sheep,97,0.0,,0.0,0.979381443298969
+r2_C_s42,species:skunk,39,0.0,,0.0,1.0
+r2_C_s42,species:snow leopard,20,0.0,,0.0,1.0
+r2_C_s42,species:spider monkey,63,0.0,,0.0,1.0
+r2_C_s42,species:squirrel,41,0.0,,0.0,1.0
+r2_C_s42,species:tiger,43,0.0,,0.0,1.0
+r2_C_s42,species:uakari,19,0.0,,0.0,1.0
+r2_C_s42,species:weasel,57,0.0,,0.0,1.0
+r2_C_s42,species:wolf,54,0.0,,0.0,1.0
+r2_C_s42,species:zebra,79,0.0,,0.0,1.0
+r2_D_s123,other_animal_0-64,16,0.0,1.0,,
+r2_D_s123,other_animal_64-128,169,0.0,0.9881656804733728,,
+r2_D_s123,rhino_128-256,9,1.0,1.0,,
+r2_D_s123,other_animal_128-256,511,0.0019569471624266144,0.9902152641878669,,
+r2_D_s123,rhino_256-inf,48,0.9791666666666666,0.9791666666666666,,
+r2_D_s123,other_animal_256-inf,1906,0.0,1.0,,
+r2_D_s123,species:Gorilla,25,0.0,,0.0,1.0
+r2_D_s123,species:alouatta,13,0.0,,0.0,1.0
+r2_D_s123,species:antelope,75,0.0,,0.0,0.92
+r2_D_s123,species:argali sheep,20,0.0,,0.0,1.0
+r2_D_s123,species:background,396,0.0,,0.9671717171717171,0.9772727272727273
+r2_D_s123,species:beaver,37,0.0,,0.02702702702702703,0.972972972972973
+r2_D_s123,species:bison,67,0.014925373134328358,,0.0,0.9701492537313433
+r2_D_s123,species:black bear,10,0.0,,0.0,1.0
+r2_D_s123,species:bobcat,43,0.0,,0.0,1.0
+r2_D_s123,species:brown bear,46,0.0,,0.0,1.0
+r2_D_s123,species:buffalo,74,0.0,,0.0,0.972972972972973
+r2_D_s123,species:cat,85,0.0,,0.0,1.0
+r2_D_s123,species:cheetah,44,0.0,,0.0,1.0
+r2_D_s123,species:chimpanzee,55,0.0,,0.0,1.0
+r2_D_s123,species:cow,64,0.0,,0.0,0.890625
+r2_D_s123,species:deer,97,0.0,,0.041237113402061855,0.7010309278350515
+r2_D_s123,species:dog,225,0.0,,0.0,0.9955555555555555
+r2_D_s123,species:elephant,64,0.0,,0.0,0.984375
+r2_D_s123,species:fox,43,0.0,,0.0,1.0
+r2_D_s123,species:giraffe,72,0.0,,0.0,1.0
+r2_D_s123,species:gorilla,49,0.0,,0.0,1.0
+r2_D_s123,species:hamster,48,0.0,,0.0,1.0
+r2_D_s123,species:hippo,63,0.0,,0.0,0.9523809523809523
+r2_D_s123,species:horse,59,0.0,,0.0,0.8813559322033898
+r2_D_s123,species:jaguar,54,0.0,,0.0,1.0
+r2_D_s123,species:king cheetah,6,0.0,,0.0,1.0
+r2_D_s123,species:leopard,41,0.0,,0.0,1.0
+r2_D_s123,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_D_s123,species:marmot,24,0.0,,0.0,1.0
+r2_D_s123,species:monkey,42,0.0,,0.0,1.0
+r2_D_s123,species:moose,46,0.0,,0.0,0.9782608695652174
+r2_D_s123,species:mouse,42,0.0,,0.0,1.0
+r2_D_s123,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_D_s123,species:otter,52,0.0,,0.0,1.0
+r2_D_s123,species:panda,47,0.0,,0.0,1.0
+r2_D_s123,species:panther,30,0.0,,0.0,1.0
+r2_D_s123,species:pig,66,0.0,,0.0,0.9848484848484849
+r2_D_s123,species:polar bear,45,0.0,,0.0,1.0
+r2_D_s123,species:rabbit,41,0.0,,0.0,1.0
+r2_D_s123,species:raccoon,45,0.0,,0.0,1.0
+r2_D_s123,species:rat,48,0.0,,0.0,1.0
+r2_D_s123,species:rhino,57,0.9824561403508771,,0.0,1.0
+r2_D_s123,species:sheep,97,0.0,,0.0,0.9690721649484536
+r2_D_s123,species:skunk,39,0.0,,0.0,1.0
+r2_D_s123,species:snow leopard,20,0.0,,0.0,1.0
+r2_D_s123,species:spider monkey,63,0.0,,0.0,1.0
+r2_D_s123,species:squirrel,41,0.0,,0.0,1.0
+r2_D_s123,species:tiger,43,0.0,,0.0,1.0
+r2_D_s123,species:uakari,19,0.0,,0.0,1.0
+r2_D_s123,species:weasel,57,0.0,,0.0,1.0
+r2_D_s123,species:wolf,54,0.0,,0.0,1.0
+r2_D_s123,species:zebra,79,0.0,,0.0,1.0
+r2_D_s2026,other_animal_0-64,16,0.0,1.0,,
+r2_D_s2026,other_animal_64-128,169,0.0,0.9881656804733728,,
+r2_D_s2026,rhino_128-256,9,1.0,1.0,,
+r2_D_s2026,other_animal_128-256,511,0.0019569471624266144,0.9902152641878669,,
+r2_D_s2026,rhino_256-inf,48,0.9583333333333334,0.9583333333333334,,
+r2_D_s2026,other_animal_256-inf,1906,0.0,1.0,,
+r2_D_s2026,species:Gorilla,25,0.0,,0.0,1.0
+r2_D_s2026,species:alouatta,13,0.0,,0.0,1.0
+r2_D_s2026,species:antelope,75,0.0,,0.0,0.8533333333333334
+r2_D_s2026,species:argali sheep,20,0.0,,0.0,1.0
+r2_D_s2026,species:background,396,0.0,,0.9772727272727273,0.9797979797979798
+r2_D_s2026,species:beaver,37,0.0,,0.02702702702702703,0.9459459459459459
+r2_D_s2026,species:bison,67,0.014925373134328358,,0.0,0.9701492537313433
+r2_D_s2026,species:black bear,10,0.0,,0.0,1.0
+r2_D_s2026,species:bobcat,43,0.0,,0.0,1.0
+r2_D_s2026,species:brown bear,46,0.0,,0.0,1.0
+r2_D_s2026,species:buffalo,74,0.0,,0.0,0.9594594594594594
+r2_D_s2026,species:cat,85,0.0,,0.0,1.0
+r2_D_s2026,species:cheetah,44,0.0,,0.0,1.0
+r2_D_s2026,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_D_s2026,species:cow,64,0.0,,0.0,0.859375
+r2_D_s2026,species:deer,97,0.0,,0.030927835051546393,0.7731958762886598
+r2_D_s2026,species:dog,225,0.0,,0.0,1.0
+r2_D_s2026,species:elephant,64,0.0,,0.0,0.953125
+r2_D_s2026,species:fox,43,0.0,,0.0,1.0
+r2_D_s2026,species:giraffe,72,0.0,,0.0,0.9861111111111112
+r2_D_s2026,species:gorilla,49,0.0,,0.0,1.0
+r2_D_s2026,species:hamster,48,0.0,,0.0,1.0
+r2_D_s2026,species:hippo,63,0.0,,0.0,1.0
+r2_D_s2026,species:horse,59,0.0,,0.0,0.8813559322033898
+r2_D_s2026,species:jaguar,54,0.0,,0.0,1.0
+r2_D_s2026,species:king cheetah,6,0.0,,0.0,1.0
+r2_D_s2026,species:leopard,41,0.0,,0.0,1.0
+r2_D_s2026,species:lion,54,0.0,,0.018518518518518517,0.9814814814814815
+r2_D_s2026,species:marmot,24,0.0,,0.0,1.0
+r2_D_s2026,species:monkey,42,0.0,,0.0,1.0
+r2_D_s2026,species:moose,46,0.0,,0.0,1.0
+r2_D_s2026,species:mouse,42,0.0,,0.0,1.0
+r2_D_s2026,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_D_s2026,species:otter,52,0.0,,0.0,0.9615384615384616
+r2_D_s2026,species:panda,47,0.0,,0.0,1.0
+r2_D_s2026,species:panther,30,0.0,,0.0,1.0
+r2_D_s2026,species:pig,66,0.0,,0.0,1.0
+r2_D_s2026,species:polar bear,45,0.0,,0.0,0.9777777777777777
+r2_D_s2026,species:rabbit,41,0.0,,0.0,1.0
+r2_D_s2026,species:raccoon,45,0.0,,0.0,1.0
+r2_D_s2026,species:rat,48,0.0,,0.0,1.0
+r2_D_s2026,species:rhino,57,0.9649122807017544,,0.0,0.9824561403508771
+r2_D_s2026,species:sheep,97,0.0,,0.010309278350515464,0.979381443298969
+r2_D_s2026,species:skunk,39,0.0,,0.0,1.0
+r2_D_s2026,species:snow leopard,20,0.0,,0.0,1.0
+r2_D_s2026,species:spider monkey,63,0.0,,0.0,1.0
+r2_D_s2026,species:squirrel,41,0.0,,0.0,1.0
+r2_D_s2026,species:tiger,43,0.0,,0.0,1.0
+r2_D_s2026,species:uakari,19,0.0,,0.0,1.0
+r2_D_s2026,species:weasel,57,0.0,,0.0,1.0
+r2_D_s2026,species:wolf,54,0.0,,0.0,1.0
+r2_D_s2026,species:zebra,79,0.0,,0.0,1.0
+r2_D_s42,other_animal_0-64,16,0.0,1.0,,
+r2_D_s42,other_animal_64-128,169,0.0,1.0,,
+r2_D_s42,rhino_128-256,9,1.0,1.0,,
+r2_D_s42,other_animal_128-256,511,0.0019569471624266144,0.9960861056751468,,
+r2_D_s42,rhino_256-inf,48,0.9791666666666666,0.9791666666666666,,
+r2_D_s42,other_animal_256-inf,1906,0.0,1.0,,
+r2_D_s42,species:Gorilla,25,0.0,,0.0,1.0
+r2_D_s42,species:alouatta,13,0.0,,0.0,1.0
+r2_D_s42,species:antelope,75,0.0,,0.0,0.92
+r2_D_s42,species:argali sheep,20,0.0,,0.0,0.95
+r2_D_s42,species:background,396,0.0,,0.9696969696969697,0.9747474747474747
+r2_D_s42,species:beaver,37,0.0,,0.02702702702702703,0.918918918918919
+r2_D_s42,species:bison,67,0.014925373134328358,,0.0,0.9701492537313433
+r2_D_s42,species:black bear,10,0.0,,0.0,1.0
+r2_D_s42,species:bobcat,43,0.0,,0.0,1.0
+r2_D_s42,species:brown bear,46,0.0,,0.0,0.9782608695652174
+r2_D_s42,species:buffalo,74,0.0,,0.0,0.972972972972973
+r2_D_s42,species:cat,85,0.0,,0.0,1.0
+r2_D_s42,species:cheetah,44,0.0,,0.0,1.0
+r2_D_s42,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_D_s42,species:cow,64,0.0,,0.0,0.90625
+r2_D_s42,species:deer,97,0.0,,0.0,0.8762886597938144
+r2_D_s42,species:dog,225,0.0,,0.0,0.9955555555555555
+r2_D_s42,species:elephant,64,0.0,,0.0,0.984375
+r2_D_s42,species:fox,43,0.0,,0.0,1.0
+r2_D_s42,species:giraffe,72,0.0,,0.0,1.0
+r2_D_s42,species:gorilla,49,0.0,,0.0,1.0
+r2_D_s42,species:hamster,48,0.0,,0.0,1.0
+r2_D_s42,species:hippo,63,0.0,,0.0,0.9841269841269841
+r2_D_s42,species:horse,59,0.0,,0.0,0.8983050847457628
+r2_D_s42,species:jaguar,54,0.0,,0.0,1.0
+r2_D_s42,species:king cheetah,6,0.0,,0.0,0.8333333333333334
+r2_D_s42,species:leopard,41,0.0,,0.0,1.0
+r2_D_s42,species:lion,54,0.0,,0.0,1.0
+r2_D_s42,species:marmot,24,0.0,,0.0,1.0
+r2_D_s42,species:monkey,42,0.0,,0.0,1.0
+r2_D_s42,species:moose,46,0.0,,0.0,1.0
+r2_D_s42,species:mouse,42,0.0,,0.0,1.0
+r2_D_s42,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_D_s42,species:otter,52,0.0,,0.0,0.9423076923076923
+r2_D_s42,species:panda,47,0.0,,0.0,1.0
+r2_D_s42,species:panther,30,0.0,,0.0,1.0
+r2_D_s42,species:pig,66,0.0,,0.0,0.9848484848484849
+r2_D_s42,species:polar bear,45,0.0,,0.0,1.0
+r2_D_s42,species:rabbit,41,0.0,,0.0,1.0
+r2_D_s42,species:raccoon,45,0.0,,0.0,1.0
+r2_D_s42,species:rat,48,0.0,,0.0,1.0
+r2_D_s42,species:rhino,57,0.9824561403508771,,0.0,0.9824561403508771
+r2_D_s42,species:sheep,97,0.0,,0.0,0.9690721649484536
+r2_D_s42,species:skunk,39,0.0,,0.0,1.0
+r2_D_s42,species:snow leopard,20,0.0,,0.0,1.0
+r2_D_s42,species:spider monkey,63,0.0,,0.0,1.0
+r2_D_s42,species:squirrel,41,0.0,,0.0,1.0
+r2_D_s42,species:tiger,43,0.0,,0.0,1.0
+r2_D_s42,species:uakari,19,0.0,,0.0,1.0
+r2_D_s42,species:weasel,57,0.0,,0.0,1.0
+r2_D_s42,species:wolf,54,0.0,,0.0,1.0
+r2_D_s42,species:zebra,79,0.0,,0.0,1.0
+r2_E_s123,other_animal_0-64,16,0.0,1.0,,
+r2_E_s123,other_animal_64-128,169,0.0,1.0,,
+r2_E_s123,rhino_128-256,9,1.0,1.0,,
+r2_E_s123,other_animal_128-256,511,0.0019569471624266144,0.9980430528375733,,
+r2_E_s123,rhino_256-inf,48,0.9791666666666666,0.9791666666666666,,
+r2_E_s123,other_animal_256-inf,1906,0.001049317943336831,0.9989506820566632,,
+r2_E_s123,species:Gorilla,25,0.0,,0.0,1.0
+r2_E_s123,species:alouatta,13,0.0,,0.0,1.0
+r2_E_s123,species:antelope,75,0.0,,0.0,0.9733333333333334
+r2_E_s123,species:argali sheep,20,0.0,,0.0,0.95
+r2_E_s123,species:background,396,0.0,,0.9545454545454546,0.9671717171717171
+r2_E_s123,species:beaver,37,0.0,,0.0,0.8648648648648649
+r2_E_s123,species:bison,67,0.014925373134328358,,0.0,0.9104477611940298
+r2_E_s123,species:black bear,10,0.0,,0.0,0.9
+r2_E_s123,species:bobcat,43,0.0,,0.0,1.0
+r2_E_s123,species:brown bear,46,0.0,,0.0,1.0
+r2_E_s123,species:buffalo,74,0.0,,0.0,0.9864864864864865
+r2_E_s123,species:cat,85,0.0,,0.0,1.0
+r2_E_s123,species:cheetah,44,0.0,,0.0,1.0
+r2_E_s123,species:chimpanzee,55,0.0,,0.0,0.9636363636363636
+r2_E_s123,species:cow,64,0.0,,0.0,0.890625
+r2_E_s123,species:deer,97,0.0,,0.0,0.32989690721649484
+r2_E_s123,species:dog,225,0.0,,0.0,0.9777777777777777
+r2_E_s123,species:elephant,64,0.0,,0.0,0.984375
+r2_E_s123,species:fox,43,0.0,,0.0,1.0
+r2_E_s123,species:giraffe,72,0.0,,0.0,1.0
+r2_E_s123,species:gorilla,49,0.0,,0.0,1.0
+r2_E_s123,species:hamster,48,0.0,,0.0,1.0
+r2_E_s123,species:hippo,63,0.0,,0.0,1.0
+r2_E_s123,species:horse,59,0.0,,0.0,0.9152542372881356
+r2_E_s123,species:jaguar,54,0.0,,0.0,0.9814814814814815
+r2_E_s123,species:king cheetah,6,0.0,,0.0,0.8333333333333334
+r2_E_s123,species:leopard,41,0.0,,0.0,1.0
+r2_E_s123,species:lion,54,0.0,,0.0,1.0
+r2_E_s123,species:marmot,24,0.0,,0.0,1.0
+r2_E_s123,species:monkey,42,0.0,,0.0,1.0
+r2_E_s123,species:moose,46,0.0,,0.0,0.9130434782608695
+r2_E_s123,species:mouse,42,0.0,,0.0,1.0
+r2_E_s123,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_E_s123,species:otter,52,0.0,,0.0,0.9423076923076923
+r2_E_s123,species:panda,47,0.0,,0.0,1.0
+r2_E_s123,species:panther,30,0.0,,0.0,0.9333333333333333
+r2_E_s123,species:pig,66,0.030303030303030304,,0.0,0.8939393939393939
+r2_E_s123,species:polar bear,45,0.0,,0.0,0.9555555555555556
+r2_E_s123,species:rabbit,41,0.0,,0.0,1.0
+r2_E_s123,species:raccoon,45,0.0,,0.0,1.0
+r2_E_s123,species:rat,48,0.0,,0.0,1.0
+r2_E_s123,species:rhino,57,0.9824561403508771,,0.0,0.9824561403508771
+r2_E_s123,species:sheep,97,0.0,,0.0,0.9381443298969072
+r2_E_s123,species:skunk,39,0.0,,0.0,1.0
+r2_E_s123,species:snow leopard,20,0.0,,0.0,1.0
+r2_E_s123,species:spider monkey,63,0.0,,0.0,1.0
+r2_E_s123,species:squirrel,41,0.0,,0.0,1.0
+r2_E_s123,species:tiger,43,0.0,,0.0,0.9767441860465116
+r2_E_s123,species:uakari,19,0.0,,0.0,1.0
+r2_E_s123,species:weasel,57,0.0,,0.0,0.9824561403508771
+r2_E_s123,species:wolf,54,0.0,,0.0,1.0
+r2_E_s123,species:zebra,79,0.0,,0.0,1.0
+r2_E_s2026,other_animal_0-64,16,0.0,1.0,,
+r2_E_s2026,other_animal_64-128,169,0.0,1.0,,
+r2_E_s2026,rhino_128-256,9,1.0,1.0,,
+r2_E_s2026,other_animal_128-256,511,0.0019569471624266144,0.9941291585127201,,
+r2_E_s2026,rhino_256-inf,48,0.9791666666666666,0.9791666666666666,,
+r2_E_s2026,other_animal_256-inf,1906,0.0,1.0,,
+r2_E_s2026,species:Gorilla,25,0.0,,0.0,1.0
+r2_E_s2026,species:alouatta,13,0.0,,0.0,1.0
+r2_E_s2026,species:antelope,75,0.0,,0.0,0.9733333333333334
+r2_E_s2026,species:argali sheep,20,0.0,,0.0,0.8
+r2_E_s2026,species:background,396,0.0,,0.9570707070707071,0.9696969696969697
+r2_E_s2026,species:beaver,37,0.0,,0.05405405405405406,0.7837837837837838
+r2_E_s2026,species:bison,67,0.014925373134328358,,0.0,0.9402985074626866
+r2_E_s2026,species:black bear,10,0.0,,0.0,1.0
+r2_E_s2026,species:bobcat,43,0.0,,0.0,1.0
+r2_E_s2026,species:brown bear,46,0.0,,0.0,0.9782608695652174
+r2_E_s2026,species:buffalo,74,0.0,,0.0,0.972972972972973
+r2_E_s2026,species:cat,85,0.0,,0.0,1.0
+r2_E_s2026,species:cheetah,44,0.0,,0.0,0.9772727272727273
+r2_E_s2026,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_E_s2026,species:cow,64,0.0,,0.0,0.90625
+r2_E_s2026,species:deer,97,0.0,,0.0,0.29896907216494845
+r2_E_s2026,species:dog,225,0.0,,0.0,0.9777777777777777
+r2_E_s2026,species:elephant,64,0.0,,0.0,1.0
+r2_E_s2026,species:fox,43,0.0,,0.0,1.0
+r2_E_s2026,species:giraffe,72,0.0,,0.0,1.0
+r2_E_s2026,species:gorilla,49,0.0,,0.0,1.0
+r2_E_s2026,species:hamster,48,0.0,,0.0,1.0
+r2_E_s2026,species:hippo,63,0.0,,0.0,1.0
+r2_E_s2026,species:horse,59,0.0,,0.0,0.9322033898305084
+r2_E_s2026,species:jaguar,54,0.0,,0.0,0.9814814814814815
+r2_E_s2026,species:king cheetah,6,0.0,,0.0,0.6666666666666666
+r2_E_s2026,species:leopard,41,0.0,,0.0,1.0
+r2_E_s2026,species:lion,54,0.0,,0.0,1.0
+r2_E_s2026,species:marmot,24,0.0,,0.0,1.0
+r2_E_s2026,species:monkey,42,0.0,,0.0,1.0
+r2_E_s2026,species:moose,46,0.0,,0.0,0.8913043478260869
+r2_E_s2026,species:mouse,42,0.0,,0.0,1.0
+r2_E_s2026,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_E_s2026,species:otter,52,0.0,,0.0,0.8653846153846154
+r2_E_s2026,species:panda,47,0.0,,0.0,1.0
+r2_E_s2026,species:panther,30,0.0,,0.0,1.0
+r2_E_s2026,species:pig,66,0.0,,0.0,0.8939393939393939
+r2_E_s2026,species:polar bear,45,0.0,,0.0,0.9555555555555556
+r2_E_s2026,species:rabbit,41,0.0,,0.0,1.0
+r2_E_s2026,species:raccoon,45,0.0,,0.0,1.0
+r2_E_s2026,species:rat,48,0.0,,0.0,1.0
+r2_E_s2026,species:rhino,57,0.9824561403508771,,0.0,1.0
+r2_E_s2026,species:sheep,97,0.0,,0.0,0.8865979381443299
+r2_E_s2026,species:skunk,39,0.0,,0.0,1.0
+r2_E_s2026,species:snow leopard,20,0.0,,0.0,1.0
+r2_E_s2026,species:spider monkey,63,0.0,,0.0,1.0
+r2_E_s2026,species:squirrel,41,0.0,,0.0,1.0
+r2_E_s2026,species:tiger,43,0.0,,0.0,1.0
+r2_E_s2026,species:uakari,19,0.0,,0.0,1.0
+r2_E_s2026,species:weasel,57,0.0,,0.0,0.9824561403508771
+r2_E_s2026,species:wolf,54,0.0,,0.0,1.0
+r2_E_s2026,species:zebra,79,0.0,,0.0,1.0
+r2_E_s42,other_animal_0-64,16,0.0,1.0,,
+r2_E_s42,other_animal_64-128,169,0.0,1.0,,
+r2_E_s42,rhino_128-256,9,0.8888888888888888,0.8888888888888888,,
+r2_E_s42,other_animal_128-256,511,0.0019569471624266144,0.9960861056751468,,
+r2_E_s42,rhino_256-inf,48,0.9583333333333334,0.9583333333333334,,
+r2_E_s42,other_animal_256-inf,1906,0.0005246589716684155,0.9994753410283316,,
+r2_E_s42,species:Gorilla,25,0.0,,0.0,1.0
+r2_E_s42,species:alouatta,13,0.0,,0.0,1.0
+r2_E_s42,species:antelope,75,0.0,,0.0,0.9733333333333334
+r2_E_s42,species:argali sheep,20,0.0,,0.0,0.85
+r2_E_s42,species:background,396,0.0,,0.946969696969697,0.9570707070707071
+r2_E_s42,species:beaver,37,0.0,,0.02702702702702703,0.8648648648648649
+r2_E_s42,species:bison,67,0.014925373134328358,,0.0,0.9402985074626866
+r2_E_s42,species:black bear,10,0.0,,0.0,0.8
+r2_E_s42,species:bobcat,43,0.0,,0.0,1.0
+r2_E_s42,species:brown bear,46,0.0,,0.0,1.0
+r2_E_s42,species:buffalo,74,0.0,,0.0,0.9594594594594594
+r2_E_s42,species:cat,85,0.0,,0.0,1.0
+r2_E_s42,species:cheetah,44,0.0,,0.0,0.9772727272727273
+r2_E_s42,species:chimpanzee,55,0.0,,0.0,0.9818181818181818
+r2_E_s42,species:cow,64,0.0,,0.0,0.921875
+r2_E_s42,species:deer,97,0.0,,0.0,0.30927835051546393
+r2_E_s42,species:dog,225,0.0,,0.0,0.96
+r2_E_s42,species:elephant,64,0.0,,0.0,0.984375
+r2_E_s42,species:fox,43,0.0,,0.0,1.0
+r2_E_s42,species:giraffe,72,0.0,,0.0,1.0
+r2_E_s42,species:gorilla,49,0.0,,0.0,1.0
+r2_E_s42,species:hamster,48,0.0,,0.0,1.0
+r2_E_s42,species:hippo,63,0.0,,0.0,0.9682539682539683
+r2_E_s42,species:horse,59,0.0,,0.0,0.9661016949152542
+r2_E_s42,species:jaguar,54,0.0,,0.0,0.9814814814814815
+r2_E_s42,species:king cheetah,6,0.0,,0.0,0.8333333333333334
+r2_E_s42,species:leopard,41,0.0,,0.0,1.0
+r2_E_s42,species:lion,54,0.0,,0.0,1.0
+r2_E_s42,species:marmot,24,0.0,,0.0,1.0
+r2_E_s42,species:monkey,42,0.0,,0.0,1.0
+r2_E_s42,species:moose,46,0.0,,0.0,0.9347826086956522
+r2_E_s42,species:mouse,42,0.0,,0.0,1.0
+r2_E_s42,species:noisy night monkey,29,0.0,,0.0,1.0
+r2_E_s42,species:otter,52,0.0,,0.0,0.9615384615384616
+r2_E_s42,species:panda,47,0.0,,0.0,1.0
+r2_E_s42,species:panther,30,0.0,,0.0,1.0
+r2_E_s42,species:pig,66,0.015151515151515152,,0.0,0.9545454545454546
+r2_E_s42,species:polar bear,45,0.0,,0.0,0.9777777777777777
+r2_E_s42,species:rabbit,41,0.0,,0.0,1.0
+r2_E_s42,species:raccoon,45,0.0,,0.0,1.0
+r2_E_s42,species:rat,48,0.0,,0.0,1.0
+r2_E_s42,species:rhino,57,0.9473684210526315,,0.0,1.0
+r2_E_s42,species:sheep,97,0.0,,0.0,0.9381443298969072
+r2_E_s42,species:skunk,39,0.0,,0.0,1.0
+r2_E_s42,species:snow leopard,20,0.0,,0.0,1.0
+r2_E_s42,species:spider monkey,63,0.0,,0.0,1.0
+r2_E_s42,species:squirrel,41,0.0,,0.0,1.0
+r2_E_s42,species:tiger,43,0.0,,0.0,0.9767441860465116
+r2_E_s42,species:uakari,19,0.0,,0.0,1.0
+r2_E_s42,species:weasel,57,0.0,,0.0,1.0
+r2_E_s42,species:wolf,54,0.0,,0.0,1.0
+r2_E_s42,species:zebra,79,0.0,,0.0,1.0

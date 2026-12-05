@@ -1,0 +1,372 @@
+{
+ "started": "2026-11-27T13:05:13",
+ "checks": {
+  "depth_attention": {
+   "hf_equivalence": {
+    "rel_err_tokens": 1.919730129884556e-05,
+    "rel_err_cls": 4.025406724394998e-06,
+    "max_abs": 0.0444183349609375,
+    "pass": true
+   },
+   "lambda0_equivalence": {
+    "rel_err": 1.3065777238807641e-05,
+    "max_abs": 0.03094482421875,
+    "pass": true
+   },
+   "bias_active": {
+    "rel_change_vs_plain": 0.14400599896907806,
+    "pass": true
+   },
+   "constant_depth_equivalence": {
+    "rel_err": 1.3039441000728402e-05,
+    "pass": true
+   },
+   "invalid_depth_equivalence": {
+    "rel_err": 1.3065777238807641e-05,
+    "pass": true
+   },
+   "gradients": {
+    "0.0": {
+     "lam": {
+      "norm": 141.5121969357133,
+      "finite": true,
+      "n_nonzero_layers": 13
+     },
+     ".a": {
+      "norm": 0.0,
+      "finite": true,
+      "n_nonzero_layers": 0
+     },
+     ".b": {
+      "norm": 0.0,
+      "finite": true,
+      "n_nonzero_layers": 0
+     },
+     "log_omega": {
+      "norm": 0.0,
+      "finite": true,
+      "n_nonzero_layers": 0
+     }
+    },
+    "0.5": {
+     "lam": {
+      "norm": 151.42022116482258,
+      "finite": true,
+      "n_nonzero_layers": 13
+     },
+     ".a": {
+      "norm": 179.32092955708504,
+      "finite": true,
+      "n_nonzero_layers": 13
+     },
+     ".b": {
+      "norm": 34.30060485005379,
+      "finite": true,
+      "n_nonzero_layers": 13
+     },
+     "log_omega": {
+      "norm": 67.65931844711304,
+      "finite": true,
+      "n_nonzero_layers": 13
+     }
+    },
+    "pass": true
+   },
+   "alignment": {
+    "max_abs_err_vs_loop": [
+     9.934107458864361e-08,
+     3.973642970223068e-08,
+     5.2981906528692946e-08
+    ],
+    "grids": [
+     {
+      "depth_grid": [
+       16,
+       24
+      ],
+      "token_grid": [
+       16,
+       24
+      ],
+      "key_depth_grid": [
+       8,
+       12
+      ],
+      "key_token_grid": [
+       8,
+       12
+      ]
+     },
+     {
+      "depth_grid": [
+       8,
+       12
+      ],
+      "token_grid": [
+       8,
+       12
+      ],
+      "key_depth_grid": [
+       4,
+       6
+      ],
+      "key_token_grid": [
+       4,
+       6
+      ]
+     },
+     {
+      "depth_grid": [
+       4,
+       6
+      ],
+      "token_grid": [
+       4,
+       6
+      ],
+      "key_depth_grid": [
+       2,
+       3
+      ],
+      "key_token_grid": [
+       2,
+       3
+      ]
+     }
+    ],
+    "pass": true
+   },
+   "precision": {
+    "fp16": {
+     "rel_err_vs_fp32": 0.0008783898665569723,
+     "finite": true
+    },
+    "bf16": {
+     "rel_err_vs_fp32": 0.006424708291888237,
+     "finite": true
+    },
+    "fp32_finite": true,
+    "pass": true
+   },
+   "backends": {
+    "flash_plain": true,
+    "flash_depth_aug": true,
+    "efficient_plain": true,
+    "efficient_depth_aug": true,
+    "pass_": true
+   },
+   "memory_stage1_MB": {
+    "plain": 4.59033203125,
+    "depth_aug": 18.18896484375,
+    "materialised_bias_would_need_MB": 508.0078125,
+    "extra_MB": 13.5986328125,
+    "pass_": true
+   },
+   "pass": true
+  },
+  "forward_backward": {
+   "Baseline": {
+    "loss": {
+     "dense_obj": 1.0196338891983032,
+     "dense_giou": 0.9713180661201477,
+     "obj": 3.2297401428222656,
+     "bbox_l1": 2.400536298751831,
+     "giou": 2.8975813388824463,
+     "cls": 2.5628607273101807,
+     "pose": 0.0,
+     "total": 29.78245735168457
+    },
+    "loss_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 2,
+     "amp_scale_used": 16384.0
+    },
+    "grads_finite": true,
+    "params": {
+     "backbone": 21665664,
+     "neck": 2315328,
+     "dense": 1192712,
+     "decoder": 3889167,
+     "region_proj": 98688,
+     "species": 10380,
+     "total": 29171939
+    },
+    "reused_modules": [
+     "backbone <- timm vit_small_patch16_224.dino (150 tensors; the initialisation source of RhinoViT V1)"
+    ],
+    "peak_MB_bs2": 3109.91455078125,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "A_CvT": {
+    "loss": {
+     "dense_obj": 1.0676748752593994,
+     "dense_giou": 0.9636985063552856,
+     "obj": 3.287797451019287,
+     "bbox_l1": 2.221175193786621,
+     "giou": 3.707548141479492,
+     "cls": 2.330125093460083,
+     "pose": 0.0,
+     "total": 30.42176628112793
+    },
+    "loss_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 1,
+     "amp_scale_used": 32768.0
+    },
+    "grads_finite": true,
+    "params": {
+     "backbone": 19611712,
+     "neck": 2315328,
+     "dense": 1192712,
+     "decoder": 3889167,
+     "region_proj": 98688,
+     "species": 10380,
+     "total": 27117987
+    },
+    "reused_modules": [
+     "backbone <- microsoft/cvt-13 (ImageNet-1k, transformers CvtModel encoder, 455 tensors)"
+    ],
+    "peak_MB_bs2": 4244.2958984375,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "B_CvT_DepthInput": {
+    "loss": {
+     "dense_obj": 1.0684601068496704,
+     "dense_giou": 0.9725797176361084,
+     "obj": 3.415404796600342,
+     "bbox_l1": 2.4180891513824463,
+     "giou": 3.380610942840576,
+     "cls": 2.6040799617767334,
+     "pose": 0.0,
+     "total": 31.3001766204834
+    },
+    "loss_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 1,
+     "amp_scale_used": 32768.0
+    },
+    "grads_finite": true,
+    "params": {
+     "backbone": 19611712,
+     "neck": 2315328,
+     "dense": 1192712,
+     "decoder": 3889167,
+     "region_proj": 98688,
+     "species": 10380,
+     "depth_input": 194179,
+     "total": 27312166
+    },
+    "reused_modules": [
+     "backbone <- microsoft/cvt-13 (ImageNet-1k, transformers CvtModel encoder, 455 tensors)"
+    ],
+    "peak_MB_bs2": 4410.732421875,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "C_CvT_DepthAttn": {
+    "loss": {
+     "dense_obj": 1.0732671022415161,
+     "dense_giou": 0.9628416895866394,
+     "obj": 3.5379176139831543,
+     "bbox_l1": 1.8713617324829102,
+     "giou": 3.576308250427246,
+     "cls": 2.303738594055176,
+     "pose": 0.0,
+     "total": 28.887950897216797
+    },
+    "loss_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 3,
+     "amp_scale_used": 8192.0
+    },
+    "grads_finite": true,
+    "params": {
+     "backbone": 19611712,
+     "neck": 2315328,
+     "dense": 1192712,
+     "decoder": 3889167,
+     "region_proj": 98688,
+     "species": 10380,
+     "depth_attn": 1189,
+     "total": 27119176
+    },
+    "reused_modules": [
+     "backbone <- microsoft/cvt-13 (ImageNet-1k, transformers CvtModel encoder, 455 tensors)"
+    ],
+    "peak_MB_bs2": 4605.51611328125,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   }
+  },
+  "overfit": {
+   "Baseline": {
+    "train_AP50": 0.9936698587891577,
+    "train_AP50:95": 0.7514944230394667,
+    "pass": true,
+    "img_per_s_epochs_2plus": 17.05087373602299,
+    "gpu_peak_alloc_MB_bs8": 5224.9990234375,
+    "checkpoint_MB": {
+     "best.pth": 111.36981868743896,
+     "last.pth": 334.13852405548096
+    }
+   },
+   "A_CvT": {
+    "train_AP50": 0.9787053132794196,
+    "train_AP50:95": 0.706157797196853,
+    "pass": true,
+    "img_per_s_epochs_2plus": 15.153122523542672,
+    "gpu_peak_alloc_MB_bs8": 7099.12109375,
+    "checkpoint_MB": {
+     "best.pth": 103.75825691223145,
+     "last.pth": 310.98469638824463
+    }
+   },
+   "B_CvT_DepthInput": {
+    "train_AP50": 0.98259393247017,
+    "train_AP50:95": 0.6736527158716796,
+    "pass": true,
+    "img_per_s_epochs_2plus": 14.313707107943918,
+    "gpu_peak_alloc_MB_bs8": 7332.4541015625,
+    "checkpoint_MB": {
+     "best.pth": 104.50192737579346,
+     "last.pth": 313.21624851226807
+    }
+   },
+   "C_CvT_DepthAttn": {
+    "train_AP50": 1.0,
+    "train_AP50:95": 0.7322317550732614,
+    "pass": true,
+    "img_per_s_epochs_2plus": 13.36995938359924,
+    "gpu_peak_alloc_MB_bs8": 7630.1513671875,
+    "checkpoint_MB": {
+     "best.pth": 103.77644157409668,
+     "last.pth": 311.0493326187134
+    }
+   }
+  }
+ },
+ "pass": true,
+ "finished": "2026-11-27T13:27:52"
+}

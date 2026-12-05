@@ -1,0 +1,61 @@
+{
+  "definitions": {
+    "head_xy": "AP-10K left eye, right eye and nose coordinates with visibility masks",
+    "nose_below_neck": "AP-10K geometric proxy, nose more than 5% of box height below neck",
+    "body_xy": "14 AP-10K neck, tail-root and limb coordinates with visibility masks",
+    "context_rgb": "Mean RGB on source-valid crop pixels outside the reference box",
+    "appearance_rgb": "Mean RGB inside the central 60% of the reference-box sides"
+  },
+  "target_scope": "AP-10K geometry is annotated. RGB descriptors and head lowering are derived observations. AP-10K supplies no segmentation, feeding behaviour, material or habitat labels.",
+  "animal_kingdom_audit": "Local public metadata contains 0 rhinoceros Eating train clips and 1 test clip. No local clip media is present.",
+  "splits": {
+    "train": {
+      "annotation_sha256": "d4d7e0f0d2db63bc175568faa434b5108b3e160e300020a72ce0108cd7faef96",
+      "rhino_instances": 179,
+      "valid_scalar_targets": {
+        "head_xy": 700,
+        "body_xy": 3324,
+        "nose_below_neck": 152,
+        "context_rgb": 537,
+        "appearance_rgb": 537
+      },
+      "head_lowering_class_counts": {
+        "1": 151,
+        "0": 1
+      }
+    },
+    "val": {
+      "annotation_sha256": "54fd15a6ebbda9d6cfa3a53310d52e66352753c46ea2a87a8d601afb8021d967",
+      "rhino_instances": 26,
+      "valid_scalar_targets": {
+        "head_xy": 106,
+        "body_xy": 546,
+        "nose_below_neck": 25,
+        "context_rgb": 78,
+        "appearance_rgb": 78
+      },
+      "head_lowering_class_counts": {
+        "1": 25
+      }
+    },
+    "test": {
+      "annotation_sha256": "9924a43095f91296c04d5c5c81fa487af3ae94db17631479e1520d2d16e20ad4",
+      "rhino_instances": 57,
+      "valid_scalar_targets": {
+        "head_xy": 212,
+        "body_xy": 1172,
+        "nose_below_neck": 50,
+        "context_rgb": 171,
+        "appearance_rgb": 171
+      },
+      "head_lowering_class_counts": {
+        "1": 50
+      }
+    }
+  },
+  "ap_rhino_image_id_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

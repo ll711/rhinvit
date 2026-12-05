@@ -1,0 +1,23 @@
+{
+ "model": "E_s123",
+ "unknown_threshold": 0.571017861366272,
+ "detector": "OWLv2 base patch16 ensemble, query 'a photo of an animal'",
+ "operating_threshold": 0.2,
+ "pose_drawn": true,
+ "keypoint_draw_threshold": 0.3,
+ "behaviour": "not predicted - no human-reviewed behaviour labels exist, behaviour head untrained",
+ "videos": [
+  {
+   "segment": "zebr1/DJI_20230607092100_0001_V/seg1",
+   "frames": 200
+  },
+  {
+   "segment": "gaze1/DJI_20240624151828_0003_V/seg1",
+   "frames": 200
+  },
+  {
+   "segment": "gira2/DJI_20250128082221_0004_V/seg1",
+   "frames": 110
+  }
+ ]
+}

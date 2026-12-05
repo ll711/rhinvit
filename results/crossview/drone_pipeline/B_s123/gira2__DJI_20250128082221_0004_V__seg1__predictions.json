@@ -1,0 +1,2532 @@
+[
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 0,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000001.jpg",
+"time_s": 0.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+747.0,
+271.0,
+95.0,
+520.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8721,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 1,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000004.jpg",
+"time_s": 0.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+748.0,
+266.0,
+97.0,
+526.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8836,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 2,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000007.jpg",
+"time_s": 0.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+749.0,
+260.0,
+98.0,
+531.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8536,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 3,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000010.jpg",
+"time_s": 0.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+750.0,
+256.0,
+98.0,
+532.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8293,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 4,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000013.jpg",
+"time_s": 0.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+750.0,
+252.0,
+97.0,
+525.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8497,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 5,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000016.jpg",
+"time_s": 0.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+743.0,
+237.0,
+101.0,
+534.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.845,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 6,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000019.jpg",
+"time_s": 0.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+732.0,
+215.0,
+107.0,
+560.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8906,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 7,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000022.jpg",
+"time_s": 0.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+721.0,
+197.0,
+114.0,
+591.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8542,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 8,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000025.jpg",
+"time_s": 0.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+707.0,
+179.0,
+121.0,
+621.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8607,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 9,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000028.jpg",
+"time_s": 0.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+696.0,
+159.0,
+124.0,
+656.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8271,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 10,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000031.jpg",
+"time_s": 1.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+684.0,
+138.0,
+131.0,
+692.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8518,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 11,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000034.jpg",
+"time_s": 1.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+673.0,
+116.0,
+137.0,
+729.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8161,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 12,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000037.jpg",
+"time_s": 1.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+661.0,
+89.0,
+143.0,
+773.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8149,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 13,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000040.jpg",
+"time_s": 1.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+664.0,
+83.0,
+144.0,
+774.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8541,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 14,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000043.jpg",
+"time_s": 1.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+665.0,
+76.0,
+144.0,
+773.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Giraffe",
+"confidence": 0.8126,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 15,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000046.jpg",
+"time_s": 1.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+666.0,
+71.0,
+144.0,
+761.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Giraffe",
+"confidence": 0.7683,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 16,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000049.jpg",
+"time_s": 1.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+666.0,
+69.0,
+145.0,
+743.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8655,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 17,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000052.jpg",
+"time_s": 1.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+666.0,
+82.0,
+146.0,
+745.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.877,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 18,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000055.jpg",
+"time_s": 1.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+663.0,
+109.0,
+150.0,
+747.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8849,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 19,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000058.jpg",
+"time_s": 1.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+657.0,
+146.0,
+155.0,
+749.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8834,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 20,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000061.jpg",
+"time_s": 2.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+650.0,
+190.0,
+159.0,
+749.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8888,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 21,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000064.jpg",
+"time_s": 2.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+642.0,
+232.0,
+165.0,
+754.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8857,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 22,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000067.jpg",
+"time_s": 2.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+634.0,
+273.0,
+165.0,
+760.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8876,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 23,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000070.jpg",
+"time_s": 2.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+626.0,
+304.0,
+167.0,
+766.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8807,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 24,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000073.jpg",
+"time_s": 2.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+622.0,
+325.0,
+168.0,
+754.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8773,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 25,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000076.jpg",
+"time_s": 2.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+622.0,
+336.0,
+164.0,
+743.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8631,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 26,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000079.jpg",
+"time_s": 2.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+616.0,
+336.0,
+168.0,
+743.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8641,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 27,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000082.jpg",
+"time_s": 2.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+613.0,
+332.0,
+169.0,
+747.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.818,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 28,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000085.jpg",
+"time_s": 2.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+608.0,
+333.0,
+168.0,
+746.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8533,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 29,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000088.jpg",
+"time_s": 2.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+608.0,
+332.0,
+166.0,
+747.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8655,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 30,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000091.jpg",
+"time_s": 3.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+610.0,
+333.0,
+164.0,
+746.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8218,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 31,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000094.jpg",
+"time_s": 3.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+616.0,
+329.0,
+162.0,
+750.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8449,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 32,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000097.jpg",
+"time_s": 3.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+624.0,
+321.0,
+162.0,
+758.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8501,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 33,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000100.jpg",
+"time_s": 3.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+635.0,
+311.0,
+164.0,
+762.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8624,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 34,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000103.jpg",
+"time_s": 3.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+654.0,
+301.0,
+166.0,
+757.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8556,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 35,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000106.jpg",
+"time_s": 3.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+676.0,
+292.0,
+165.0,
+744.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8916,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 36,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000109.jpg",
+"time_s": 3.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+691.0,
+286.0,
+174.0,
+728.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8961,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 37,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000112.jpg",
+"time_s": 3.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+711.0,
+282.0,
+179.0,
+718.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.9072,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 38,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000115.jpg",
+"time_s": 3.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+729.0,
+279.0,
+184.0,
+718.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8979,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 39,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000118.jpg",
+"time_s": 3.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+751.0,
+279.0,
+192.0,
+714.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.9108,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 40,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000121.jpg",
+"time_s": 4.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+774.0,
+276.0,
+188.0,
+713.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8948,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 41,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000124.jpg",
+"time_s": 4.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+793.0,
+267.0,
+191.0,
+719.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.9009,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 42,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000127.jpg",
+"time_s": 4.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+804.0,
+260.0,
+207.0,
+731.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8846,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 43,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000130.jpg",
+"time_s": 4.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+819.0,
+250.0,
+196.0,
+732.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8861,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 44,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000133.jpg",
+"time_s": 4.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+833.0,
+239.0,
+192.0,
+729.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8812,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 45,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000136.jpg",
+"time_s": 4.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+838.0,
+229.0,
+196.0,
+729.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8562,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 46,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000139.jpg",
+"time_s": 4.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+844.0,
+224.0,
+199.0,
+718.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8693,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 47,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000142.jpg",
+"time_s": 4.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+845.0,
+220.0,
+197.0,
+711.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8769,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 48,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000145.jpg",
+"time_s": 4.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+846.0,
+219.0,
+192.0,
+707.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8766,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 49,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000148.jpg",
+"time_s": 4.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+845.0,
+219.0,
+187.0,
+709.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8618,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 50,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000151.jpg",
+"time_s": 5.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+848.0,
+218.0,
+179.0,
+708.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8669,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 51,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000154.jpg",
+"time_s": 5.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+850.0,
+214.0,
+174.0,
+713.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8649,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 52,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000157.jpg",
+"time_s": 5.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+850.0,
+204.0,
+170.0,
+724.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8505,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 53,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000160.jpg",
+"time_s": 5.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+847.0,
+187.0,
+170.0,
+727.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8637,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 54,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000163.jpg",
+"time_s": 5.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+847.0,
+160.0,
+169.0,
+721.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8662,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 55,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000166.jpg",
+"time_s": 5.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+849.0,
+125.0,
+164.0,
+712.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8544,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 56,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000169.jpg",
+"time_s": 5.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+846.0,
+89.0,
+164.0,
+701.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8647,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 57,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000172.jpg",
+"time_s": 5.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+844.0,
+62.0,
+168.0,
+689.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8831,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 58,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000175.jpg",
+"time_s": 5.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+841.0,
+55.0,
+181.0,
+688.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8743,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 59,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000178.jpg",
+"time_s": 5.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+835.0,
+65.0,
+195.0,
+685.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8981,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 60,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000181.jpg",
+"time_s": 6.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+829.0,
+86.0,
+173.0,
+689.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8955,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 61,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000184.jpg",
+"time_s": 6.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+825.0,
+110.0,
+165.0,
+699.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.883,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 62,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000187.jpg",
+"time_s": 6.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+821.0,
+133.0,
+166.0,
+707.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8751,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 63,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000190.jpg",
+"time_s": 6.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+817.0,
+159.0,
+158.0,
+709.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8917,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 64,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000193.jpg",
+"time_s": 6.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+819.0,
+184.0,
+159.0,
+712.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8781,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 65,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000196.jpg",
+"time_s": 6.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+801.0,
+210.0,
+171.0,
+702.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8942,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 66,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000199.jpg",
+"time_s": 6.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+807.0,
+242.0,
+152.0,
+693.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8727,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 67,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000202.jpg",
+"time_s": 6.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+809.0,
+276.0,
+146.0,
+691.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8617,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 68,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000205.jpg",
+"time_s": 6.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+805.0,
+311.0,
+146.0,
+695.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8717,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 69,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000208.jpg",
+"time_s": 6.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+797.0,
+347.0,
+149.0,
+697.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8752,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 70,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000211.jpg",
+"time_s": 7.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+801.0,
+383.0,
+140.0,
+696.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8834,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 71,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000214.jpg",
+"time_s": 7.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+801.0,
+420.0,
+140.0,
+659.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.9048,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 72,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000217.jpg",
+"time_s": 7.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+800.0,
+451.0,
+138.0,
+628.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.9107,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 73,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000220.jpg",
+"time_s": 7.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+800.0,
+474.0,
+141.0,
+605.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.9112,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 74,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000223.jpg",
+"time_s": 7.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+802.0,
+480.0,
+141.0,
+599.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.9099,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 75,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000226.jpg",
+"time_s": 7.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+804.0,
+478.0,
+139.0,
+601.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.915,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 76,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000229.jpg",
+"time_s": 7.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+804.0,
+464.0,
+140.0,
+615.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.913,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 77,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000232.jpg",
+"time_s": 7.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+807.0,
+446.0,
+140.0,
+633.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8975,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 78,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000235.jpg",
+"time_s": 7.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+808.0,
+431.0,
+156.0,
+648.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8942,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 79,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000238.jpg",
+"time_s": 7.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+807.0,
+412.0,
+151.0,
+664.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8969,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 80,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000241.jpg",
+"time_s": 8.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+807.0,
+392.0,
+134.0,
+670.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8678,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 81,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000244.jpg",
+"time_s": 8.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+806.0,
+370.0,
+132.0,
+676.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8707,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 82,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000247.jpg",
+"time_s": 8.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+802.0,
+345.0,
+129.0,
+681.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8589,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 83,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000250.jpg",
+"time_s": 8.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+800.0,
+315.0,
+129.0,
+684.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8479,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 84,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000253.jpg",
+"time_s": 8.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+795.0,
+287.0,
+130.0,
+688.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8811,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 85,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000256.jpg",
+"time_s": 8.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+790.0,
+263.0,
+134.0,
+686.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8558,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 86,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000259.jpg",
+"time_s": 8.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+786.0,
+255.0,
+137.0,
+681.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8485,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 87,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000262.jpg",
+"time_s": 8.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+785.0,
+257.0,
+138.0,
+684.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8465,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 88,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000265.jpg",
+"time_s": 8.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+781.0,
+267.0,
+137.0,
+682.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8682,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 89,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000268.jpg",
+"time_s": 8.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+780.0,
+281.0,
+133.0,
+679.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8725,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 90,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000271.jpg",
+"time_s": 9.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+780.0,
+292.0,
+131.0,
+681.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8577,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 91,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000274.jpg",
+"time_s": 9.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+780.0,
+300.0,
+130.0,
+683.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8781,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 92,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000277.jpg",
+"time_s": 9.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+782.0,
+306.0,
+127.0,
+686.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8722,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 93,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000280.jpg",
+"time_s": 9.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+758.0,
+309.0,
+152.0,
+691.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.873,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 94,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000283.jpg",
+"time_s": 9.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+729.0,
+316.0,
+184.0,
+685.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8859,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 95,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000286.jpg",
+"time_s": 9.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+695.0,
+323.0,
+219.0,
+667.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.873,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 96,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000289.jpg",
+"time_s": 9.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+660.0,
+328.0,
+255.0,
+646.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8753,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 97,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000292.jpg",
+"time_s": 9.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+722.0,
+337.0,
+193.0,
+645.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8651,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 98,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000295.jpg",
+"time_s": 9.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+769.0,
+347.0,
+145.0,
+643.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8762,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 99,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000298.jpg",
+"time_s": 9.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+753.0,
+361.0,
+161.0,
+639.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8846,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 100,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000301.jpg",
+"time_s": 10.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+736.0,
+372.0,
+176.0,
+638.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8867,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 101,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000304.jpg",
+"time_s": 10.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+732.0,
+380.0,
+180.0,
+635.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8792,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 102,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000307.jpg",
+"time_s": 10.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+782.0,
+384.0,
+133.0,
+649.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8587,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 103,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000310.jpg",
+"time_s": 10.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+783.0,
+388.0,
+135.0,
+652.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8385,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 104,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000313.jpg",
+"time_s": 10.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+783.0,
+390.0,
+158.0,
+653.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8466,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 105,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000316.jpg",
+"time_s": 10.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+783.0,
+393.0,
+170.0,
+649.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8162,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 106,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000319.jpg",
+"time_s": 10.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+784.0,
+399.0,
+175.0,
+636.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8792,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 107,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000322.jpg",
+"time_s": 10.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+786.0,
+412.0,
+183.0,
+636.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8852,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 108,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000325.jpg",
+"time_s": 10.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+787.0,
+426.0,
+205.0,
+634.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.8874,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+},
+{
+"segment": "gira2/DJI_20250128082221_0004_V/seg1",
+"frame_index": 109,
+"file": "gira2/DJI_20250128082221_0004_V/seg1/frame_000328.jpg",
+"time_s": 10.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+792.0,
+440.0,
+200.0,
+632.0
+],
+"detector_score": null,
+"species": "Giraffe",
+"top1_species": "Giraffe",
+"confidence": 0.884,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Giraffe"
+]
+}
+]

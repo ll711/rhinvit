@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "trial_ms": [],
+  "warmup_per_repeat": 50,
+  "repeats": 3,
+  "measurements_per_repeat": 300,
+  "allocated_mib": 130.5830078125,
+  "reserved_mib": 152.0,
+  "process_rss_mib": 2492.96484375,
+  "gflops_covered": 19.081061758,
+  "gmacs_covered": 9.540530879,
+  "sdpa_kernels": [
+    "aten::_scaled_dot_product_efficient_attention",
+    "aten::_scaled_dot_product_flash_attention"
+  ],
+  "definition": "Profiler-counted convolution and matmul FLOPs plus fused attention QK and AV products. Scalar operations and unsupported profiler operators are excluded.",
+  "model": "V3",
+  "mode": "gpu_detection",
+  "height": 224,
+  "width": 224,
+  "precision": "bf16",
+  "batch": 1,
+  "params": 29171939,
+  "encoder_params": 21665664,
+  "trainable_params": 29171939,
+  "start_unix": 1796475458.1730008,
+  "end_unix": 1796475472.0064392,
+  "checkpoint_sha256": "85ad313a2d99bcc2cf3d60f8bc8344f99018e668a73b2c1c16a1aa5bbec1e3f9"
+}

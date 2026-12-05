@@ -1,0 +1,12 @@
+actual_species,Rhinoceros,Elephant,Hippopotamus,Buffalo,Zebra,Giraffe,Antelope,Horse,Cattle,Other Animal,Unknown,Missed
+Rhinoceros,425,0,0,0,14,0,0,0,0,22,358,1105
+Elephant,0,41,0,0,12,0,0,0,0,0,513,2858
+Hippopotamus,0,0,0,0,0,0,0,0,0,0,0,0
+Buffalo,0,0,0,0,0,0,0,0,0,0,0,0
+Zebra,0,0,0,0,424,0,0,0,0,0,122,2668
+Giraffe,0,0,0,0,0,0,0,0,0,0,0,22
+Antelope,0,0,0,0,45,341,0,0,0,0,278,2554
+Horse,0,0,0,0,0,0,0,0,0,0,0,0
+Cattle,0,0,0,0,0,0,0,0,0,0,0,0
+Other Animal,0,0,0,0,0,0,0,0,0,0,0,0
+Background,85,2,0,0,648,647,0,0,0,201,1291,0

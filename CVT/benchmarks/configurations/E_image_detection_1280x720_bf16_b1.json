@@ -1,0 +1,25 @@
+{
+  "status": "runtime_budget",
+  "trial_ms": [
+    930.7898039996871,
+    928.5039380001763,
+    922.0708269995157
+  ],
+  "projected_one_repeat_s": 324.9763783000617,
+  "allocated_mib": 539.23193359375,
+  "reserved_mib": 722.0,
+  "error": "Exact input exceeded the predeclared high-resolution per-config runtime cap",
+  "model": "E",
+  "mode": "image_detection",
+  "height": 720,
+  "width": 1280,
+  "precision": "bf16",
+  "batch": 1,
+  "params": 10296094,
+  "encoder_params": 162986,
+  "trainable_params": 10296094,
+  "start_unix": 1796477281.9339805,
+  "spatial_tokens": 230400,
+  "end_unix": 1796477286.5669622,
+  "checkpoint_sha256": "55701eb53656731158cf8b2976393db9807eb6c7fcc3555a32817286556124f6"
+}

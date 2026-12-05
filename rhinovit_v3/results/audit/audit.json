@@ -1,0 +1,544 @@
+{
+ "created": "2026-11-26T18:05:25",
+ "manifest_index": {
+  "created": "2026-11-26T18:05:06",
+  "sets": {
+   "wb_train": {
+    "n_images": 15760,
+    "n_boxes": 50295
+   },
+   "wb_val": {
+    "n_images": 693,
+    "n_boxes": 1748
+   },
+   "wb_test": {
+    "n_images": 2766,
+    "n_boxes": 11802
+   },
+   "ap_train": {
+    "n_images": 7023,
+    "n_boxes": 9122
+   },
+   "ap_val": {
+    "n_images": 995,
+    "n_boxes": 1272
+   },
+   "ap_test": {
+    "n_images": 1997,
+    "n_boxes": 2634
+   }
+  },
+  "wildbox_frames_outside_da_split_not_used": {
+   "WildBox_train.json": 26727
+  },
+  "wb_full_val_frames": 3461,
+  "wb_full_test_frames": 13810,
+  "rules": {
+   "wildbox": "DA split by flight day (datasets/manifests_crossview/da_split.json); val/test evaluated on every 5th annotated frame per segment",
+   "ap10k": "official split 1",
+   "labels": "RhinoViT fine classes (src/crossview/labels.py)"
+  }
+ },
+ "sets": {
+  "wb_train": {
+   "images": 15760,
+   "boxes": 50295,
+   "images_without_boxes": 0,
+   "boxes_per_image_mean": 3.191307106598985,
+   "boxes_per_image_max": 12,
+   "by_label": {
+    "Elephant": 4784,
+    "Giraffe": 2433,
+    "Rhinoceros": 31064,
+    "Zebra": 12014
+   },
+   "by_species_raw": {
+    "elephant": 4784,
+    "giraffe": 2433,
+    "plains_zebra": 12014,
+    "rhino": 31064
+   },
+   "sqrt_area_px_p10_p50_p90": [
+    81.1,
+    161.5,
+    378.5
+   ],
+   "fraction_sqrt_area_lt_32px": 0.003280644199224575,
+   "image_sizes": [
+    "1920x1080"
+   ],
+   "missing_files": 0,
+   "missing_examples": [],
+   "videos": [
+    "DJI_20240118140338_0007_V",
+    "DJI_20240626142859_0001_V",
+    "DJI_20240626143248_0002_V",
+    "DJI_20240626143443_0003_V",
+    "DJI_20250217155025_0002_D",
+    "DJI_20250218113812_0013_D",
+    "DJI_20250218123544_0017_D",
+    "DJI_20250218175311_0031_D",
+    "DJI_20250218175613_0032_D",
+    "DJI_20250218175916_0033_D",
+    "DJI_20250218180030_0034_D",
+    "DJI_20250802085130_0007_V",
+    "DJI_20250802085520_0008_V"
+   ],
+   "truncation_bins": {
+    "0": 1.0,
+    "(0,0.3]": 0.0,
+    ">0.3": 0.0
+   },
+   "visibility_values": [
+    "1.0"
+   ],
+   "keypoints": "none (WildBox has no keypoint labels)"
+  },
+  "wb_val": {
+   "images": 693,
+   "boxes": 1748,
+   "images_without_boxes": 0,
+   "boxes_per_image_mean": 2.5223665223665224,
+   "boxes_per_image_max": 12,
+   "by_label": {
+    "Elephant": 36,
+    "Giraffe": 174,
+    "Rhinoceros": 1069,
+    "Zebra": 469
+   },
+   "by_species_raw": {
+    "elephant": 36,
+    "giraffe": 174,
+    "plains_zebra": 469,
+    "rhino": 1069
+   },
+   "sqrt_area_px_p10_p50_p90": [
+    117.0,
+    191.9,
+    348.5
+   ],
+   "fraction_sqrt_area_lt_32px": 0.0,
+   "image_sizes": [
+    "1920x1080"
+   ],
+   "missing_files": 0,
+   "missing_examples": [],
+   "videos": [
+    "DJI_20240118140539_0008_V",
+    "DJI_20240626143832_0004_V",
+    "DJI_20250225095936_0004_D",
+    "DJI_20250225100239_0005_D",
+    "DJI_20250225165243_0018_D",
+    "DJI_20250802084740_0006_V"
+   ],
+   "truncation_bins": {
+    "0": 1.0,
+    "(0,0.3]": 0.0,
+    ">0.3": 0.0
+   },
+   "visibility_values": [
+    "1.0"
+   ],
+   "keypoints": "none (WildBox has no keypoint labels)"
+  },
+  "wb_test": {
+   "images": 2766,
+   "boxes": 11802,
+   "images_without_boxes": 0,
+   "boxes_per_image_mean": 4.266811279826464,
+   "boxes_per_image_max": 13,
+   "by_label": {
+    "Antelope": 3218,
+    "Elephant": 3424,
+    "Giraffe": 22,
+    "Rhinoceros": 1924,
+    "Zebra": 3214
+   },
+   "by_species_raw": {
+    "elephant": 3424,
+    "gazelle": 3218,
+    "giraffe": 22,
+    "grevys_zebra": 690,
+    "plains_zebra": 2524,
+    "rhino": 1924
+   },
+   "sqrt_area_px_p10_p50_p90": [
+    70.4,
+    165.9,
+    310.4
+   ],
+   "fraction_sqrt_area_lt_32px": 0.008812065751567531,
+   "image_sizes": [
+    "1920x1080"
+   ],
+   "missing_files": 0,
+   "missing_examples": [],
+   "videos": [
+    "DJI_0143",
+    "DJI_20230607092100_0001_V",
+    "DJI_20240119151048_0001_V",
+    "DJI_20240624151828_0003_V",
+    "DJI_20250128082221_0004_V",
+    "DJI_20250224155903_0001_D",
+    "DJI_20250228114837_0003_D",
+    "DJI_20250303174548_0001_D",
+    "DJI_20250304161638_0001_D",
+    "DJI_20250304161940_0002_D",
+    "DJI_20250304162356_0004_D",
+    "DJI_20250305152334_0023_D",
+    "DJI_20250305152636_0024_D",
+    "DJI_20250312171212_0026_D",
+    "DJI_20250802120510_0002_V",
+    "DJI_20250802125512_0006_V",
+    "DJI_20260227083814_0001_V",
+    "DJI_20260227084135_0002_V"
+   ],
+   "truncation_bins": {
+    "0": 1.0,
+    "(0,0.3]": 0.0,
+    ">0.3": 0.0
+   },
+   "visibility_values": [
+    "1.0"
+   ],
+   "keypoints": "none (WildBox has no keypoint labels)"
+  },
+  "ap_train": {
+   "images": 7023,
+   "boxes": 9122,
+   "images_without_boxes": 0,
+   "boxes_per_image_mean": 1.2988751245906307,
+   "boxes_per_image_max": 13,
+   "by_label": {
+    "Antelope": 298,
+    "Buffalo": 208,
+    "Cattle": 228,
+    "Elephant": 193,
+    "Giraffe": 210,
+    "Hippopotamus": 233,
+    "Horse": 187,
+    "Other Animal": 7091,
+    "Rhinoceros": 179,
+    "Zebra": 295
+   },
+   "by_species_raw": {
+    "alouatta": 51,
+    "antelope": 298,
+    "argali sheep": 110,
+    "beaver": 141,
+    "bison": 268,
+    "black bear": 39,
+    "bobcat": 151,
+    "brown bear": 171,
+    "buffalo": 208,
+    "cat": 307,
+    "cheetah": 148,
+    "chimpanzee": 183,
+    "cow": 228,
+    "deer": 206,
+    "dog": 794,
+    "elephant": 193,
+    "fox": 157,
+    "giraffe": 210,
+    "gorilla": 162,
+    "hamster": 159,
+    "hippo": 233,
+    "horse": 187,
+    "jaguar": 187,
+    "king cheetah": 22,
+    "leopard": 142,
+    "lion": 177,
+    "marmot": 84,
+    "monkey": 161,
+    "moose": 175,
+    "mouse": 148,
+    "noisy night monkey": 101,
+    "otter": 167,
+    "panda": 164,
+    "panther": 106,
+    "pig": 216,
+    "polar bear": 156,
+    "rabbit": 153,
+    "raccoon": 153,
+    "rat": 175,
+    "rhino": 179,
+    "sheep": 355,
+    "skunk": 155,
+    "snow leopard": 73,
+    "spider monkey": 241,
+    "squirrel": 142,
+    "tiger": 144,
+    "uakari": 69,
+    "weasel": 199,
+    "wolf": 179,
+    "zebra": 295
+   },
+   "sqrt_area_px_p10_p50_p90": [
+    151.0,
+    401.0,
+    745.6
+   ],
+   "fraction_sqrt_area_lt_32px": 0.00010962508221881167,
+   "image_sizes": [
+    "1000x1000",
+    "1000x530",
+    "1000x562",
+    "1000x565",
+    "1000x579",
+    "1000x600"
+   ],
+   "missing_files": 0,
+   "missing_examples": [],
+   "boxes_with_keypoints": 9122
+  },
+  "ap_val": {
+   "images": 995,
+   "boxes": 1272,
+   "images_without_boxes": 0,
+   "boxes_per_image_mean": 1.278391959798995,
+   "boxes_per_image_max": 8,
+   "by_label": {
+    "Antelope": 35,
+    "Buffalo": 25,
+    "Cattle": 31,
+    "Elephant": 36,
+    "Giraffe": 31,
+    "Hippopotamus": 29,
+    "Horse": 30,
+    "Other Animal": 993,
+    "Rhinoceros": 26,
+    "Zebra": 36
+   },
+   "by_species_raw": {
+    "alouatta": 6,
+    "antelope": 35,
+    "argali sheep": 10,
+    "beaver": 19,
+    "bison": 34,
+    "black bear": 5,
+    "bobcat": 23,
+    "brown bear": 26,
+    "buffalo": 25,
+    "cat": 42,
+    "cheetah": 20,
+    "chimpanzee": 24,
+    "cow": 31,
+    "deer": 30,
+    "dog": 110,
+    "elephant": 36,
+    "fox": 22,
+    "giraffe": 31,
+    "gorilla": 25,
+    "hamster": 26,
+    "hippo": 29,
+    "horse": 30,
+    "jaguar": 28,
+    "king cheetah": 3,
+    "leopard": 24,
+    "lion": 22,
+    "marmot": 10,
+    "monkey": 20,
+    "moose": 27,
+    "mouse": 19,
+    "noisy night monkey": 16,
+    "otter": 27,
+    "panda": 25,
+    "panther": 15,
+    "pig": 34,
+    "polar bear": 20,
+    "rabbit": 22,
+    "raccoon": 20,
+    "rat": 25,
+    "rhino": 26,
+    "sheep": 40,
+    "skunk": 23,
+    "snow leopard": 8,
+    "spider monkey": 29,
+    "squirrel": 20,
+    "tiger": 21,
+    "uakari": 10,
+    "weasel": 35,
+    "wolf": 28,
+    "zebra": 36
+   },
+   "sqrt_area_px_p10_p50_p90": [
+    168.9,
+    417.1,
+    747.9
+   ],
+   "fraction_sqrt_area_lt_32px": 0.0015723270440251573,
+   "image_sizes": [
+    "1000x1333",
+    "1000x1497",
+    "1000x678",
+    "1000x742",
+    "1000x750",
+    "1003x1024"
+   ],
+   "missing_files": 0,
+   "missing_examples": [],
+   "boxes_with_keypoints": 1272
+  },
+  "ap_test": {
+   "images": 1997,
+   "boxes": 2634,
+   "images_without_boxes": 0,
+   "boxes_per_image_mean": 1.3189784677015524,
+   "boxes_per_image_max": 24,
+   "by_label": {
+    "Antelope": 75,
+    "Buffalo": 74,
+    "Cattle": 64,
+    "Elephant": 64,
+    "Giraffe": 72,
+    "Hippopotamus": 63,
+    "Horse": 59,
+    "Other Animal": 2027,
+    "Rhinoceros": 57,
+    "Zebra": 79
+   },
+   "by_species_raw": {
+    "alouatta": 13,
+    "antelope": 75,
+    "argali sheep": 20,
+    "beaver": 37,
+    "bison": 67,
+    "black bear": 10,
+    "bobcat": 43,
+    "brown bear": 46,
+    "buffalo": 74,
+    "cat": 85,
+    "cheetah": 44,
+    "chimpanzee": 55,
+    "cow": 64,
+    "deer": 97,
+    "dog": 225,
+    "elephant": 64,
+    "fox": 43,
+    "giraffe": 72,
+    "gorilla": 49,
+    "hamster": 48,
+    "hippo": 63,
+    "horse": 59,
+    "jaguar": 54,
+    "king cheetah": 6,
+    "leopard": 41,
+    "lion": 54,
+    "marmot": 24,
+    "monkey": 42,
+    "moose": 46,
+    "mouse": 42,
+    "noisy night monkey": 29,
+    "otter": 52,
+    "panda": 47,
+    "panther": 30,
+    "pig": 66,
+    "polar bear": 45,
+    "rabbit": 41,
+    "raccoon": 45,
+    "rat": 48,
+    "rhino": 57,
+    "sheep": 97,
+    "skunk": 39,
+    "snow leopard": 20,
+    "spider monkey": 63,
+    "squirrel": 41,
+    "tiger": 43,
+    "uakari": 19,
+    "weasel": 57,
+    "wolf": 54,
+    "zebra": 79
+   },
+   "sqrt_area_px_p10_p50_p90": [
+    152.8,
+    404.6,
+    747.0
+   ],
+   "fraction_sqrt_area_lt_32px": 0.0,
+   "image_sizes": [
+    "1000x1000",
+    "1000x1415",
+    "1000x543",
+    "1000x563",
+    "1000x662",
+    "1000x667"
+   ],
+   "missing_files": 0,
+   "missing_examples": [],
+   "boxes_with_keypoints": 2634
+  }
+ },
+ "contamination": {
+  "file_overlap": {
+   "wb_train&wb_val": 0,
+   "wb_test&wb_train": 0,
+   "wb_test&wb_val": 0,
+   "ap_train&wb_train": 0,
+   "ap_train&wb_val": 0,
+   "ap_train&wb_test": 0,
+   "ap_train&ap_val": 0,
+   "ap_val&wb_train": 0,
+   "ap_val&wb_val": 0,
+   "ap_val&wb_test": 0,
+   "ap_test&wb_train": 0,
+   "ap_test&wb_val": 0,
+   "ap_test&wb_test": 0,
+   "ap_test&ap_train": 0,
+   "ap_test&ap_val": 0
+  },
+  "video_overlap": {
+   "train&val": [],
+   "train&test": [],
+   "val&test": []
+  },
+  "rhino_flight_days": {
+   "train": [
+    "20250217",
+    "20250218"
+   ],
+   "val": [
+    "20250225"
+   ],
+   "test": [
+    "20250224",
+    "20250228",
+    "20250303",
+    "20250304",
+    "20250305",
+    "20250312"
+   ]
+  },
+  "da_split_rule": "OPTIONAL drone domain-adaptation (DA) experiment - data split. Reported SEPARATELY from the zero-shot study.\n\nSplit by capture session (flight day / flight), decided a priori from video metadata only:\n  rhino videos (already cropped in cache/crossview/drone_test.pkl, 1 frame/s):\n      DA-train : flight days 2025-02-17, 2025-02-18\n      DA-val   : flight day  2025-02-25\n      DA-test  : flight days 2025-02-24, 2025-02-28, 2025-03-03, 2025-03-04, 2025-03-05, 2025-03-12\n  non-rhino videos:\n      DA-test  : the 9 official-VAL non-rhino videos already in drone_test.pkl (unchanged)\n      DA-train / DA-val : official-TRAIN non-rhino videos downloaded for this experiment (fetch job 301),\n                 chosen so that elephants (elep2, 2024-06-26) and giraffes (gira1, 2024-01-18) come from flight days\n                 that do NOT occur in DA-test; zebras (zebr3 morning flights 08:47-08:55, 2025-08-02) share the DAY\n                 (not the flight) with two DA-test zebra videos (12:05, 12:55) - flagged in the report;\n                 gazelles are NOT used for DA training (all train gazelle flights are minutes apart from the test flight),\n                 so drone Antelope in DA-test is a species never seen from the drone during adaptation.\nCrops are built exactly like drone_test (GT boxes, 1.5x square crop, 224 px, Depth Anything V2 Small, 1 bg crop/frame).\nWrites cache/crossview/da_{train,val,test}.pkl and datasets/manifests_crossview/da_split.json.\n",
+  "ap10k_image_id_overlap": {
+   "train&val": 0,
+   "train&test": 0,
+   "val&test": 0
+  },
+  "ap10k_near_duplicate_pairs_existing_audit": {
+   "method": "64-bit DCT pHash on base crops; pairs with Hamming <= 6 across different groups AND different split/source",
+   "pairs_by_split": {
+    "train-val": 14,
+    "test-train": 24,
+    "test-val": 2
+   },
+   "action": "reported only; test images are not removed or changed"
+  },
+  "excluded_sources": {
+   "NESTLER": "bounding boxes were produced automatically by OWLv2 (scripts/crossview/prepare.py, box_source='OWLv2 (automatic)') - using them would be OWLv2 pseudo-labels",
+   "African-Wildlife (datasets/images, labels)": "never used to train RhinoViT (only mentioned as future work in the V1 report)",
+   "Wikimedia rhino videos / Animal Kingdom": "no bounding boxes",
+   "WildBox videos outside the DA split": "26727 frames, not used",
+   "23 unfamiliar videos (69 verified frames, 90 GT targets)": "frozen; not present on this machine; the loader only accepts videos listed in the DA split",
+   "OWLv2 pseudo-labels": "none generated"
+  },
+  "occlusion": "WildBox visibility is 1.0 for every box -> no valid occlusion annotation; recall is reported by truncation instead",
+  "model_py_copy": {
+   "original": "model.py",
+   "copy": "rhinovit_v3/rhinovit_v1_model.py",
+   "sha256_original": "c4a0ec6a8cafba9a5c2560b42f6882972c4f0d3b1ec38c3491bab0ccd5f6d78c",
+   "sha256_copy": "c4a0ec6a8cafba9a5c2560b42f6882972c4f0d3b1ec38c3491bab0ccd5f6d78c",
+   "identical": true
+  },
+  "detection_training_feasibility": "The RhinoViT crop caches (cache/crossview/*.pkl) are 224 px crops and cannot train a full-image detector; full images with human boxes exist for WildBox (all DA-split frames extracted) and AP-10K (all split-1 images on disk)."
+ }
+}

@@ -1,0 +1,41 @@
+# Shared settings for every ablation model (kept identical across A/B/C/D).
+data:
+  root: datasets/ap10k/ap-10k
+  split_id: 1
+  input_size: 224
+  heatmap_size: 56
+  sigma: 2.0
+  bbox_padding: 1.25        # GT box enlarged x1.25 and squared -> keeps environmental context
+  depth_cache: depth_cache/da2_small
+model:
+  backbone: vit_small_patch16_224.dino   # chosen on VAL (outputs/report/hparam_search.csv)
+  img_size: 224
+  pe_mode: 2d
+  depth_hidden: 128
+  alpha_init: 0.0
+  alpha_learnable: true
+  depth_control: null
+  deconv_channels: 256
+  num_deconv: 2
+  drop_path_rate: 0.1
+aug:
+  flip: 0.5
+  scale: [0.75, 1.25]
+  rot: 15.0
+  rot_prob: 0.6
+  brightness: 0.2
+  contrast: 0.2
+  saturation: 0.1
+train:
+  epochs: 100
+  batch_size: 16
+  lr_backbone: 5.0e-5      # chosen on VAL with Model A, 3 seeds
+  lr_new: 5.0e-4           # chosen on VAL with Model A, 3 seeds
+  lr_alpha: 1.0e-3         # pre-defined, not tuned
+  weight_decay: 0.01
+  warmup_epochs: 3
+  patience: 15
+  amp: bf16
+  num_workers: 4
+  grad_clip: 1.0
+  ckpt_every: 10            # resume checkpoint period (epochs); best.pth saved whenever val AP improves

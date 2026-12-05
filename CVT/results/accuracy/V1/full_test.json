@@ -1,0 +1,26 @@
+{
+  "model": "V1",
+  "input_hw": [
+    224,
+    384
+  ],
+  "precision": "bf16",
+  "sha256": "90ffa408b364b19a772a9ad6f29d99dab9e879eef425c1155bbad0b48d496543",
+  "pose": {
+    "AP": 0.664867833949021,
+    "AP50": 0.9411447303744934,
+    "AP75": 0.762579800414842,
+    "APm": -1.0,
+    "APl": 0.664867833949021,
+    "AR": 0.7228070175438597,
+    "AR50": 0.9649122807017544,
+    "AR75": 0.8245614035087719,
+    "ARm": -1.0,
+    "ARl": 0.7228070175438597,
+    "instances": 57,
+    "images": 40,
+    "heatmap_loss": 0.0005403504964258326,
+    "box_protocol": "AP-10K annotated reference boxes, not used in the video pipeline"
+  },
+  "semantics": {}
+}

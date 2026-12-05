@@ -1,0 +1,10 @@
+.................................                                        [100%]
+==================================== PASSES ====================================
+_ test_alpha_zero_equivalence_pretrained[vit_small_patch16_224.augreg_in21k_ft_in1k] _
+----------------------------- Captured stdout call -----------------------------
+max abs diff hybrid(alpha=0) vs timm: 0.0
+______ test_alpha_zero_equivalence_pretrained[vit_small_patch16_224.dino] ______
+----------------------------- Captured stdout call -----------------------------
+max abs diff hybrid(alpha=0) vs timm: 0.0
+=========================== short test summary info ============================
+33 passed in 43.41s

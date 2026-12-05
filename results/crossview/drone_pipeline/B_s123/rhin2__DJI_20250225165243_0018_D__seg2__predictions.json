@@ -1,0 +1,8880 @@
+[
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 0,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002041.jpg",
+"time_s": 0.0,
+"mode": "detector",
+"bbox_xywh": [
+262.2,
+33.5,
+262.8,
+447.5
+],
+"detector_score": 0.4718,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5482,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 0,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002041.jpg",
+"time_s": 0.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+263.0,
+40.0,
+257.0,
+421.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.629,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 1,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002047.jpg",
+"time_s": 0.1,
+"mode": "detector",
+"bbox_xywh": [
+301.5,
+32.1,
+250.0,
+427.9
+],
+"detector_score": 0.4833,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5114,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 1,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002047.jpg",
+"time_s": 0.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+304.0,
+36.0,
+247.0,
+400.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4248,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 2,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002053.jpg",
+"time_s": 0.2,
+"mode": "detector",
+"bbox_xywh": [
+329.0,
+31.3,
+260.0,
+432.2
+],
+"detector_score": 0.5187,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4568,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 2,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002053.jpg",
+"time_s": 0.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+332.0,
+0.0,
+255.0,
+439.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7015,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 3,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002059.jpg",
+"time_s": 0.3,
+"mode": "detector",
+"bbox_xywh": [
+369.8,
+19.9,
+253.2,
+435.1
+],
+"detector_score": 0.5194,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5685,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 3,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002059.jpg",
+"time_s": 0.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+369.0,
+30.0,
+254.0,
+407.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5814,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 4,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002065.jpg",
+"time_s": 0.4,
+"mode": "detector",
+"bbox_xywh": [
+421.0,
+8.7,
+237.0,
+435.8
+],
+"detector_score": 0.4949,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4863,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 4,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002065.jpg",
+"time_s": 0.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+426.0,
+0.0,
+227.0,
+432.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6041,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 5,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002071.jpg",
+"time_s": 0.5,
+"mode": "detector",
+"bbox_xywh": [
+464.2,
+6.7,
+231.2,
+422.3
+],
+"detector_score": 0.3585,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5115,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 5,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002071.jpg",
+"time_s": 0.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+468.0,
+0.0,
+220.0,
+421.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4815,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 6,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002077.jpg",
+"time_s": 0.6,
+"mode": "detector",
+"bbox_xywh": [
+514.0,
+2.9,
+222.5,
+416.1
+],
+"detector_score": 0.3709,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6791,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 6,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002077.jpg",
+"time_s": 0.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+518.0,
+0.0,
+215.0,
+391.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.3688,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 7,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002083.jpg",
+"time_s": 0.7,
+"mode": "detector",
+"bbox_xywh": [
+578.0,
+1.6,
+221.0,
+394.4
+],
+"detector_score": 0.4691,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4831,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 7,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002083.jpg",
+"time_s": 0.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+577.0,
+0.0,
+216.0,
+389.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.3819,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 8,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002089.jpg",
+"time_s": 0.8,
+"mode": "detector",
+"bbox_xywh": [
+656.5,
+0.4,
+226.0,
+406.9
+],
+"detector_score": 0.3436,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6509,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 8,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002089.jpg",
+"time_s": 0.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+656.0,
+0.0,
+220.0,
+399.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5395,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 9,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002095.jpg",
+"time_s": 0.9,
+"mode": "detector",
+"bbox_xywh": [
+754.0,
+0.7,
+221.0,
+400.5
+],
+"detector_score": 0.3397,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5629,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 9,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002095.jpg",
+"time_s": 0.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+753.0,
+0.0,
+216.0,
+394.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3851,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 10,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002101.jpg",
+"time_s": 1.0,
+"mode": "detector",
+"bbox_xywh": [
+865.5,
+1.4,
+215.5,
+392.1
+],
+"detector_score": 0.4663,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5355,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 10,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002101.jpg",
+"time_s": 1.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+0.0,
+210.0,
+383.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4214,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 11,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002107.jpg",
+"time_s": 1.1,
+"mode": "detector",
+"bbox_xywh": [
+995.5,
+2.8,
+208.5,
+377.2
+],
+"detector_score": 0.4781,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4495,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 11,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002107.jpg",
+"time_s": 1.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+998.0,
+0.0,
+202.0,
+365.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.457,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 12,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002113.jpg",
+"time_s": 1.2,
+"mode": "detector",
+"bbox_xywh": [
+1130.0,
+1.5,
+204.0,
+352.5
+],
+"detector_score": 0.4246,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7419,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 12,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002113.jpg",
+"time_s": 1.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1126.0,
+0.0,
+200.0,
+345.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5955,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 13,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002119.jpg",
+"time_s": 1.3,
+"mode": "detector",
+"bbox_xywh": [
+1224.0,
+4.2,
+208.0,
+335.5
+],
+"detector_score": 0.4443,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4253,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 13,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002119.jpg",
+"time_s": 1.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1224.0,
+0.0,
+197.0,
+328.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.498,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 14,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002125.jpg",
+"time_s": 1.4,
+"mode": "detector",
+"bbox_xywh": [
+1272.0,
+5.0,
+201.0,
+339.0
+],
+"detector_score": 0.4129,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4848,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 14,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002125.jpg",
+"time_s": 1.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1271.0,
+0.0,
+194.0,
+329.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3278,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 15,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002131.jpg",
+"time_s": 1.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1289.0,
+0.0,
+191.0,
+317.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5893,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 16,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002137.jpg",
+"time_s": 1.6,
+"mode": "detector",
+"bbox_xywh": [
+1292.0,
+4.3,
+206.0,
+346.7
+],
+"detector_score": 0.2638,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8429,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 16,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002137.jpg",
+"time_s": 1.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1295.0,
+0.0,
+195.0,
+330.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7723,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 17,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002143.jpg",
+"time_s": 1.7,
+"mode": "detector",
+"bbox_xywh": [
+1306.0,
+1.1,
+202.0,
+381.9
+],
+"detector_score": 0.4101,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5626,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 17,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002143.jpg",
+"time_s": 1.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1303.0,
+0.0,
+193.0,
+380.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4613,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 18,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002149.jpg",
+"time_s": 1.8,
+"mode": "detector",
+"bbox_xywh": [
+1313.0,
+24.8,
+201.0,
+404.9
+],
+"detector_score": 0.4966,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6348,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 18,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002149.jpg",
+"time_s": 1.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1310.0,
+0.0,
+199.0,
+421.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.8089,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 19,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002155.jpg",
+"time_s": 1.9,
+"mode": "detector",
+"bbox_xywh": [
+1323.0,
+80.2,
+204.0,
+398.8
+],
+"detector_score": 0.6084,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5281,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 19,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002155.jpg",
+"time_s": 1.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1318.0,
+66.0,
+204.0,
+396.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6998,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 20,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002161.jpg",
+"time_s": 2.0,
+"mode": "detector",
+"bbox_xywh": [
+1327.0,
+159.2,
+211.0,
+402.2
+],
+"detector_score": 0.5663,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4232,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 20,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002161.jpg",
+"time_s": 2.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1328.0,
+146.0,
+208.0,
+400.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7216,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 21,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002167.jpg",
+"time_s": 2.1,
+"mode": "detector",
+"bbox_xywh": [
+1338.0,
+235.4,
+212.0,
+398.6
+],
+"detector_score": 0.6215,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5933,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 21,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002167.jpg",
+"time_s": 2.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1337.0,
+223.0,
+210.0,
+401.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7159,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 22,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002173.jpg",
+"time_s": 2.2,
+"mode": "detector",
+"bbox_xywh": [
+1350.0,
+279.5,
+216.0,
+432.0
+],
+"detector_score": 0.4432,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6555,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 22,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002173.jpg",
+"time_s": 2.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1346.0,
+277.0,
+212.0,
+411.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8394,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 23,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002179.jpg",
+"time_s": 2.3,
+"mode": "detector",
+"bbox_xywh": [
+1362.0,
+294.0,
+216.0,
+424.5
+],
+"detector_score": 0.4212,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.8111,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 23,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002179.jpg",
+"time_s": 2.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1358.0,
+290.0,
+218.0,
+420.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8377,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 24,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002185.jpg",
+"time_s": 2.4,
+"mode": "detector",
+"bbox_xywh": [
+1374.0,
+297.2,
+222.0,
+413.2
+],
+"detector_score": 0.5018,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6878,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 24,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002185.jpg",
+"time_s": 2.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1369.0,
+285.0,
+224.0,
+411.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.792,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 25,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002191.jpg",
+"time_s": 2.5,
+"mode": "detector",
+"bbox_xywh": [
+1386.0,
+289.2,
+226.0,
+405.8
+],
+"detector_score": 0.4819,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.746,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 25,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002191.jpg",
+"time_s": 2.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1382.0,
+281.0,
+230.0,
+408.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6978,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 26,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002197.jpg",
+"time_s": 2.6,
+"mode": "detector",
+"bbox_xywh": [
+1396.0,
+284.0,
+232.0,
+383.5
+],
+"detector_score": 0.5073,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7571,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 26,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002197.jpg",
+"time_s": 2.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1390.0,
+271.0,
+240.0,
+387.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7249,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 27,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002203.jpg",
+"time_s": 2.7,
+"mode": "detector",
+"bbox_xywh": [
+1403.0,
+270.5,
+239.0,
+377.5
+],
+"detector_score": 0.602,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5671,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 27,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002203.jpg",
+"time_s": 2.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1403.0,
+272.0,
+237.0,
+373.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5701,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 28,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002209.jpg",
+"time_s": 2.8,
+"mode": "detector",
+"bbox_xywh": [
+1414.0,
+275.0,
+228.0,
+364.5
+],
+"detector_score": 0.6179,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6386,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 28,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002209.jpg",
+"time_s": 2.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1418.0,
+268.0,
+231.0,
+373.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6204,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 29,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002215.jpg",
+"time_s": 2.9,
+"mode": "detector",
+"bbox_xywh": [
+1428.0,
+270.2,
+223.0,
+376.8
+],
+"detector_score": 0.5994,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6752,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 29,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002215.jpg",
+"time_s": 2.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1430.0,
+265.0,
+224.0,
+383.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6389,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 30,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002221.jpg",
+"time_s": 3.0,
+"mode": "detector",
+"bbox_xywh": [
+1445.0,
+255.5,
+223.0,
+387.0
+],
+"detector_score": 0.5862,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6652,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 30,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002221.jpg",
+"time_s": 3.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1442.0,
+257.0,
+217.0,
+387.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6284,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 31,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002227.jpg",
+"time_s": 3.1,
+"mode": "detector",
+"bbox_xywh": [
+1464.0,
+251.0,
+222.0,
+389.5
+],
+"detector_score": 0.5888,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7132,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 31,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002227.jpg",
+"time_s": 3.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1462.0,
+250.0,
+215.0,
+393.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7938,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 32,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002233.jpg",
+"time_s": 3.2,
+"mode": "detector",
+"bbox_xywh": [
+1487.0,
+239.6,
+215.0,
+390.9
+],
+"detector_score": 0.5432,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7817,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 32,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002233.jpg",
+"time_s": 3.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1486.0,
+240.0,
+217.0,
+400.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7359,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 33,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002239.jpg",
+"time_s": 3.3,
+"mode": "detector",
+"bbox_xywh": [
+1499.0,
+244.0,
+216.0,
+367.0
+],
+"detector_score": 0.3886,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.695,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 33,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002239.jpg",
+"time_s": 3.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1497.0,
+226.0,
+218.0,
+384.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.782,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 34,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002245.jpg",
+"time_s": 3.4,
+"mode": "detector",
+"bbox_xywh": [
+1500.0,
+246.1,
+214.0,
+365.4
+],
+"detector_score": 0.3241,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4691,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 34,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002245.jpg",
+"time_s": 3.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1498.0,
+226.0,
+216.0,
+385.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7321,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 35,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002251.jpg",
+"time_s": 3.5,
+"mode": "detector",
+"bbox_xywh": [
+1494.0,
+238.0,
+212.0,
+363.0
+],
+"detector_score": 0.4909,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5197,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 35,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002251.jpg",
+"time_s": 3.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1493.0,
+224.0,
+213.0,
+383.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6452,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 36,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002257.jpg",
+"time_s": 3.6,
+"mode": "detector",
+"bbox_xywh": [
+1490.0,
+234.9,
+206.0,
+383.1
+],
+"detector_score": 0.5267,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6477,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 36,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002257.jpg",
+"time_s": 3.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1483.0,
+244.0,
+208.0,
+357.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7404,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 37,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002263.jpg",
+"time_s": 3.7,
+"mode": "detector",
+"bbox_xywh": [
+1476.0,
+225.8,
+202.0,
+369.8
+],
+"detector_score": 0.4746,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.802,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 37,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002263.jpg",
+"time_s": 3.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1472.0,
+212.0,
+204.0,
+378.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8471,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 38,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002269.jpg",
+"time_s": 3.8,
+"mode": "detector",
+"bbox_xywh": [
+1464.0,
+225.1,
+201.0,
+372.4
+],
+"detector_score": 0.4075,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7479,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 38,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002269.jpg",
+"time_s": 3.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1462.0,
+208.0,
+201.0,
+385.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8293,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 39,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002275.jpg",
+"time_s": 3.9,
+"mode": "detector",
+"bbox_xywh": [
+1443.0,
+217.5,
+202.0,
+371.5
+],
+"detector_score": 0.4249,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7431,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 39,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002275.jpg",
+"time_s": 3.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1446.0,
+224.0,
+199.0,
+359.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7887,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 40,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002281.jpg",
+"time_s": 4.0,
+"mode": "detector",
+"bbox_xywh": [
+1421.0,
+211.6,
+201.0,
+359.4
+],
+"detector_score": 0.4456,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8373,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 40,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002281.jpg",
+"time_s": 4.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1419.0,
+200.0,
+199.0,
+365.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8167,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 41,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002287.jpg",
+"time_s": 4.1,
+"mode": "detector",
+"bbox_xywh": [
+1396.0,
+196.0,
+197.0,
+368.0
+],
+"detector_score": 0.393,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7068,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 41,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002287.jpg",
+"time_s": 4.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1393.0,
+193.0,
+194.0,
+375.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7187,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 42,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002293.jpg",
+"time_s": 4.2,
+"mode": "detector",
+"bbox_xywh": [
+1364.0,
+195.2,
+193.0,
+351.2
+],
+"detector_score": 0.5155,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7551,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 42,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002293.jpg",
+"time_s": 4.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1364.0,
+185.0,
+190.0,
+351.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.8093,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 43,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002299.jpg",
+"time_s": 4.3,
+"mode": "detector",
+"bbox_xywh": [
+1328.0,
+190.9,
+197.0,
+382.6
+],
+"detector_score": 0.5052,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6276,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 43,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002299.jpg",
+"time_s": 4.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1326.0,
+182.0,
+193.0,
+375.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.729,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 44,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002305.jpg",
+"time_s": 4.4,
+"mode": "detector",
+"bbox_xywh": [
+1285.0,
+183.9,
+201.0,
+373.1
+],
+"detector_score": 0.5225,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5516,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 44,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002305.jpg",
+"time_s": 4.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1286.0,
+176.0,
+197.0,
+362.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7745,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 45,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002311.jpg",
+"time_s": 4.5,
+"mode": "detector",
+"bbox_xywh": [
+1244.0,
+171.1,
+199.0,
+361.9
+],
+"detector_score": 0.5782,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.82,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 45,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002311.jpg",
+"time_s": 4.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1242.0,
+166.0,
+196.0,
+368.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8694,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 46,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002317.jpg",
+"time_s": 4.6,
+"mode": "detector",
+"bbox_xywh": [
+1194.0,
+166.1,
+195.0,
+367.4
+],
+"detector_score": 0.4437,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7894,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 46,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002317.jpg",
+"time_s": 4.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1194.0,
+156.0,
+193.0,
+373.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8341,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 47,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002323.jpg",
+"time_s": 4.7,
+"mode": "detector",
+"bbox_xywh": [
+1142.0,
+156.9,
+197.0,
+368.1
+],
+"detector_score": 0.4835,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4762,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 47,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002323.jpg",
+"time_s": 4.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1142.0,
+154.0,
+198.0,
+366.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6674,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 48,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002329.jpg",
+"time_s": 4.8,
+"mode": "detector",
+"bbox_xywh": [
+1091.0,
+160.0,
+197.0,
+370.0
+],
+"detector_score": 0.5741,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5059,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 48,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002329.jpg",
+"time_s": 4.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1090.0,
+150.0,
+199.0,
+364.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5196,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 49,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002335.jpg",
+"time_s": 4.9,
+"mode": "detector",
+"bbox_xywh": [
+1038.0,
+148.5,
+200.0,
+377.0
+],
+"detector_score": 0.5908,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5011,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 49,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002335.jpg",
+"time_s": 4.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1037.0,
+144.0,
+197.0,
+383.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6098,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 50,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002341.jpg",
+"time_s": 5.0,
+"mode": "detector",
+"bbox_xywh": [
+991.0,
+137.9,
+193.0,
+386.6
+],
+"detector_score": 0.5555,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6018,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 50,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002341.jpg",
+"time_s": 5.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+989.0,
+133.0,
+194.0,
+384.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6855,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 51,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002347.jpg",
+"time_s": 5.1,
+"mode": "detector",
+"bbox_xywh": [
+952.5,
+130.8,
+193.5,
+391.2
+],
+"detector_score": 0.4696,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6554,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 51,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002347.jpg",
+"time_s": 5.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+949.0,
+118.0,
+192.0,
+393.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6634,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 52,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002353.jpg",
+"time_s": 5.2,
+"mode": "detector",
+"bbox_xywh": [
+927.0,
+119.9,
+191.0,
+392.6
+],
+"detector_score": 0.4485,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7351,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 52,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002353.jpg",
+"time_s": 5.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+928.0,
+106.0,
+184.0,
+393.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.771,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 53,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002359.jpg",
+"time_s": 5.3,
+"mode": "detector",
+"bbox_xywh": [
+904.0,
+106.5,
+193.0,
+386.5
+],
+"detector_score": 0.52,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7157,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 53,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002359.jpg",
+"time_s": 5.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+906.0,
+95.0,
+187.0,
+376.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.814,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 54,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002365.jpg",
+"time_s": 5.4,
+"mode": "detector",
+"bbox_xywh": [
+886.0,
+106.1,
+193.0,
+357.9
+],
+"detector_score": 0.5092,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7005,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 54,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002365.jpg",
+"time_s": 5.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+886.0,
+87.0,
+188.0,
+382.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6577,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 55,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002371.jpg",
+"time_s": 5.5,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+87.9,
+199.0,
+373.6
+],
+"detector_score": 0.5843,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6796,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 55,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002371.jpg",
+"time_s": 5.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+84.0,
+195.0,
+379.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6503,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 56,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002377.jpg",
+"time_s": 5.6,
+"mode": "detector",
+"bbox_xywh": [
+839.0,
+71.2,
+205.0,
+381.0
+],
+"detector_score": 0.4963,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8422,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 56,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002377.jpg",
+"time_s": 5.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+836.0,
+72.0,
+202.0,
+388.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.845,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 57,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002383.jpg",
+"time_s": 5.7,
+"mode": "detector",
+"bbox_xywh": [
+802.5,
+59.8,
+218.5,
+414.5
+],
+"detector_score": 0.588,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5907,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 57,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002383.jpg",
+"time_s": 5.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+799.0,
+62.0,
+218.0,
+399.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7909,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 58,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002389.jpg",
+"time_s": 5.8,
+"mode": "detector",
+"bbox_xywh": [
+759.0,
+60.8,
+233.0,
+407.9
+],
+"detector_score": 0.5891,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5948,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 58,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002389.jpg",
+"time_s": 5.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+759.0,
+68.0,
+231.0,
+398.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4961,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 59,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002395.jpg",
+"time_s": 5.9,
+"mode": "detector",
+"bbox_xywh": [
+705.5,
+84.9,
+252.0,
+382.9
+],
+"detector_score": 0.6409,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8158,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 59,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002395.jpg",
+"time_s": 5.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+708.0,
+90.0,
+251.0,
+356.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8218,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 60,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002401.jpg",
+"time_s": 6.0,
+"mode": "detector",
+"bbox_xywh": [
+665.5,
+95.2,
+263.5,
+382.5
+],
+"detector_score": 0.5921,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6109,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 60,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002401.jpg",
+"time_s": 6.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+667.0,
+95.0,
+264.0,
+364.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4697,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 61,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002407.jpg",
+"time_s": 6.1,
+"mode": "detector",
+"bbox_xywh": [
+620.0,
+105.0,
+281.5,
+383.0
+],
+"detector_score": 0.5884,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4866,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 61,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002407.jpg",
+"time_s": 6.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+624.0,
+107.0,
+280.0,
+370.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4275,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 62,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002413.jpg",
+"time_s": 6.2,
+"mode": "detector",
+"bbox_xywh": [
+578.5,
+117.1,
+291.5,
+390.2
+],
+"detector_score": 0.582,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6573,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 62,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002413.jpg",
+"time_s": 6.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+578.0,
+120.0,
+295.0,
+375.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7643,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 63,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002419.jpg",
+"time_s": 6.3,
+"mode": "detector",
+"bbox_xywh": [
+534.5,
+127.2,
+311.0,
+391.2
+],
+"detector_score": 0.5,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.798,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 63,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002419.jpg",
+"time_s": 6.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+532.0,
+127.0,
+313.0,
+387.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6904,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 64,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002425.jpg",
+"time_s": 6.4,
+"mode": "detector",
+"bbox_xywh": [
+487.0,
+127.9,
+326.5,
+411.6
+],
+"detector_score": 0.4299,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5317,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 64,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002425.jpg",
+"time_s": 6.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+485.0,
+128.0,
+328.0,
+387.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5677,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 65,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002431.jpg",
+"time_s": 6.5,
+"mode": "detector",
+"bbox_xywh": [
+441.8,
+124.3,
+335.2,
+405.7
+],
+"detector_score": 0.3553,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4536,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 65,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002431.jpg",
+"time_s": 6.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+440.0,
+124.0,
+339.0,
+379.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6745,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 66,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002437.jpg",
+"time_s": 6.6,
+"mode": "detector",
+"bbox_xywh": [
+392.0,
+116.5,
+349.5,
+431.0
+],
+"detector_score": 0.372,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6491,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 66,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002437.jpg",
+"time_s": 6.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+391.0,
+120.0,
+353.0,
+355.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8343,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 67,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002443.jpg",
+"time_s": 6.7,
+"mode": "detector",
+"bbox_xywh": [
+344.0,
+114.9,
+361.0,
+363.1
+],
+"detector_score": 0.5771,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8552,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 67,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002443.jpg",
+"time_s": 6.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+346.0,
+120.0,
+360.0,
+344.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8485,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 68,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002449.jpg",
+"time_s": 6.8,
+"mode": "detector",
+"bbox_xywh": [
+302.2,
+109.6,
+373.2,
+369.9
+],
+"detector_score": 0.5574,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.859,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 68,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002449.jpg",
+"time_s": 6.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+301.0,
+112.0,
+377.0,
+360.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8795,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 69,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002455.jpg",
+"time_s": 6.9,
+"mode": "detector",
+"bbox_xywh": [
+267.2,
+107.9,
+384.8,
+368.3
+],
+"detector_score": 0.581,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8321,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 69,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002455.jpg",
+"time_s": 6.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+269.0,
+111.0,
+385.0,
+355.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8832,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 70,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002461.jpg",
+"time_s": 7.0,
+"mode": "detector",
+"bbox_xywh": [
+248.5,
+104.8,
+390.5,
+369.0
+],
+"detector_score": 0.4943,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8157,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 70,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002461.jpg",
+"time_s": 7.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+254.0,
+107.0,
+384.0,
+365.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8162,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 71,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002467.jpg",
+"time_s": 7.1,
+"mode": "detector",
+"bbox_xywh": [
+245.6,
+99.2,
+396.9,
+386.2
+],
+"detector_score": 0.3922,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.8034,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 71,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002467.jpg",
+"time_s": 7.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+244.0,
+103.0,
+390.0,
+365.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8515,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 72,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002473.jpg",
+"time_s": 7.2,
+"mode": "detector",
+"bbox_xywh": [
+247.5,
+101.6,
+393.5,
+362.9
+],
+"detector_score": 0.3936,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.884,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 72,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002473.jpg",
+"time_s": 7.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+247.0,
+107.0,
+392.0,
+349.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8908,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 73,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002479.jpg",
+"time_s": 7.3,
+"mode": "detector",
+"bbox_xywh": [
+268.8,
+100.7,
+396.8,
+374.6
+],
+"detector_score": 0.3135,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8331,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 73,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002479.jpg",
+"time_s": 7.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+268.0,
+104.0,
+398.0,
+359.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8337,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 74,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002485.jpg",
+"time_s": 7.4,
+"mode": "detector",
+"bbox_xywh": [
+301.0,
+85.8,
+408.5,
+373.8
+],
+"detector_score": 0.2598,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.883,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 74,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002485.jpg",
+"time_s": 7.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+303.0,
+96.0,
+398.0,
+333.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8596,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 75,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002491.jpg",
+"time_s": 7.5,
+"mode": "detector",
+"bbox_xywh": [
+353.5,
+72.8,
+402.0,
+382.0
+],
+"detector_score": 0.3658,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8387,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 75,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002491.jpg",
+"time_s": 7.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+351.0,
+80.0,
+397.0,
+351.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8601,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 76,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002497.jpg",
+"time_s": 7.6,
+"mode": "detector",
+"bbox_xywh": [
+407.5,
+64.1,
+384.5,
+372.9
+],
+"detector_score": 0.3033,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7235,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 76,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002497.jpg",
+"time_s": 7.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+409.0,
+73.0,
+388.0,
+346.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8236,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 77,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002503.jpg",
+"time_s": 7.7,
+"mode": "detector",
+"bbox_xywh": [
+474.5,
+56.9,
+380.5,
+368.8
+],
+"detector_score": 0.295,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5142,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 77,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002503.jpg",
+"time_s": 7.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+479.0,
+68.0,
+379.0,
+341.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6492,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 78,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002509.jpg",
+"time_s": 7.8,
+"mode": "detector",
+"bbox_xywh": [
+558.0,
+52.6,
+379.5,
+370.1
+],
+"detector_score": 0.4522,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4206,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 78,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002509.jpg",
+"time_s": 7.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+556.0,
+55.0,
+369.0,
+353.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5478,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 79,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002515.jpg",
+"time_s": 7.9,
+"mode": "detector",
+"bbox_xywh": [
+634.5,
+56.9,
+366.5,
+343.8
+],
+"detector_score": 0.4717,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3755,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 79,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002515.jpg",
+"time_s": 7.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+636.0,
+48.0,
+356.0,
+350.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4277,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 80,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002521.jpg",
+"time_s": 8.0,
+"mode": "detector",
+"bbox_xywh": [
+716.0,
+64.8,
+345.0,
+338.7
+],
+"detector_score": 0.4531,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4704,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 80,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002521.jpg",
+"time_s": 8.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+709.0,
+55.0,
+351.0,
+334.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4768,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 81,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002527.jpg",
+"time_s": 8.1,
+"mode": "detector",
+"bbox_xywh": [
+798.0,
+64.9,
+341.0,
+337.8
+],
+"detector_score": 0.5381,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4478,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 81,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002527.jpg",
+"time_s": 8.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+802.0,
+72.0,
+327.0,
+321.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4307,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 82,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002533.jpg",
+"time_s": 8.2,
+"mode": "detector",
+"bbox_xywh": [
+871.0,
+83.9,
+315.0,
+323.4
+],
+"detector_score": 0.5068,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4619,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 82,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002533.jpg",
+"time_s": 8.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+872.0,
+61.0,
+315.0,
+341.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4492,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 83,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002539.jpg",
+"time_s": 8.3,
+"mode": "detector",
+"bbox_xywh": [
+933.0,
+83.3,
+296.0,
+325.9
+],
+"detector_score": 0.6049,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5674,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 83,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002539.jpg",
+"time_s": 8.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+936.0,
+66.0,
+298.0,
+338.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4253,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 84,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002545.jpg",
+"time_s": 8.4,
+"mode": "detector",
+"bbox_xywh": [
+991.0,
+85.9,
+285.0,
+326.6
+],
+"detector_score": 0.5552,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.3861,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 84,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002545.jpg",
+"time_s": 8.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+994.0,
+56.0,
+285.0,
+353.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.734,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 85,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002551.jpg",
+"time_s": 8.5,
+"mode": "detector",
+"bbox_xywh": [
+1044.0,
+89.5,
+278.0,
+342.8
+],
+"detector_score": 0.3719,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.3972,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 85,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002551.jpg",
+"time_s": 8.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1043.0,
+61.0,
+282.0,
+359.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7323,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 86,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002557.jpg",
+"time_s": 8.6,
+"mode": "detector",
+"bbox_xywh": [
+1096.0,
+98.4,
+272.0,
+364.3
+],
+"detector_score": 0.4126,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6379,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 86,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002557.jpg",
+"time_s": 8.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1094.0,
+91.0,
+273.0,
+356.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6843,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 87,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002563.jpg",
+"time_s": 8.7,
+"mode": "detector",
+"bbox_xywh": [
+1140.0,
+205.2,
+268.0,
+376.8
+],
+"detector_score": 0.3346,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.575,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 87,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002563.jpg",
+"time_s": 8.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1137.0,
+198.0,
+268.0,
+359.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4435,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 88,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002569.jpg",
+"time_s": 8.8,
+"mode": "detector",
+"bbox_xywh": [
+1176.0,
+359.0,
+266.0,
+398.5
+],
+"detector_score": 0.4681,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8238,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 88,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002569.jpg",
+"time_s": 8.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1176.0,
+358.0,
+267.0,
+365.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6817,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 89,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002575.jpg",
+"time_s": 8.9,
+"mode": "detector",
+"bbox_xywh": [
+1219.0,
+437.8,
+260.0,
+396.8
+],
+"detector_score": 0.4496,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5152,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 89,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002575.jpg",
+"time_s": 8.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1213.0,
+435.0,
+264.0,
+382.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4162,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 90,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002581.jpg",
+"time_s": 9.0,
+"mode": "detector",
+"bbox_xywh": [
+1251.0,
+446.0,
+257.0,
+397.0
+],
+"detector_score": 0.3971,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6311,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 90,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002581.jpg",
+"time_s": 9.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1245.0,
+446.0,
+260.0,
+375.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5304,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 91,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002587.jpg",
+"time_s": 9.1,
+"mode": "detector",
+"bbox_xywh": [
+1281.0,
+445.8,
+253.0,
+388.2
+],
+"detector_score": 0.3719,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6074,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 91,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002587.jpg",
+"time_s": 9.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1276.0,
+442.0,
+255.0,
+363.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4462,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 92,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002593.jpg",
+"time_s": 9.2,
+"mode": "detector",
+"bbox_xywh": [
+1303.0,
+443.0,
+253.0,
+366.5
+],
+"detector_score": 0.5572,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4918,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 92,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002593.jpg",
+"time_s": 9.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1303.0,
+441.0,
+248.0,
+348.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.48,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 93,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002599.jpg",
+"time_s": 9.3,
+"mode": "detector",
+"bbox_xywh": [
+1317.0,
+447.8,
+255.0,
+366.2
+],
+"detector_score": 0.5458,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5577,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 93,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002599.jpg",
+"time_s": 9.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1323.0,
+443.0,
+245.0,
+346.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5533,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 94,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002605.jpg",
+"time_s": 9.4,
+"mode": "detector",
+"bbox_xywh": [
+1343.0,
+448.8,
+244.0,
+364.2
+],
+"detector_score": 0.4232,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5391,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 94,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002605.jpg",
+"time_s": 9.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1338.0,
+446.0,
+239.0,
+348.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5366,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 95,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002611.jpg",
+"time_s": 9.5,
+"mode": "detector",
+"bbox_xywh": [
+1353.0,
+445.0,
+244.0,
+356.5
+],
+"detector_score": 0.3666,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5335,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 95,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002611.jpg",
+"time_s": 9.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1348.0,
+441.0,
+243.0,
+355.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4491,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 96,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002617.jpg",
+"time_s": 9.6,
+"mode": "detector",
+"bbox_xywh": [
+1362.0,
+447.0,
+244.0,
+344.0
+],
+"detector_score": 0.5158,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5933,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 96,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002617.jpg",
+"time_s": 9.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1362.0,
+442.0,
+242.0,
+342.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5811,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 97,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002623.jpg",
+"time_s": 9.7,
+"mode": "detector",
+"bbox_xywh": [
+1374.0,
+441.0,
+244.0,
+335.5
+],
+"detector_score": 0.5407,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4535,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 97,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002623.jpg",
+"time_s": 9.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1372.0,
+442.0,
+244.0,
+345.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.3742,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 98,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002629.jpg",
+"time_s": 9.8,
+"mode": "detector",
+"bbox_xywh": [
+1385.0,
+438.2,
+243.0,
+340.2
+],
+"detector_score": 0.5345,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.3482,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 98,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002629.jpg",
+"time_s": 9.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1383.0,
+437.0,
+246.0,
+351.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4244,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 99,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002635.jpg",
+"time_s": 9.9,
+"mode": "detector",
+"bbox_xywh": [
+1388.0,
+429.5,
+250.0,
+346.5
+],
+"detector_score": 0.6059,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4216,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 99,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002635.jpg",
+"time_s": 9.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1390.0,
+431.0,
+250.0,
+348.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4687,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 100,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002641.jpg",
+"time_s": 10.0,
+"mode": "detector",
+"bbox_xywh": [
+1394.0,
+420.0,
+249.0,
+349.5
+],
+"detector_score": 0.6118,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4062,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 100,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002641.jpg",
+"time_s": 10.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1396.0,
+420.0,
+250.0,
+349.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.3707,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 101,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002647.jpg",
+"time_s": 10.1,
+"mode": "detector",
+"bbox_xywh": [
+1401.0,
+414.0,
+243.0,
+352.5
+],
+"detector_score": 0.4652,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3901,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 101,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002647.jpg",
+"time_s": 10.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1400.0,
+412.0,
+246.0,
+347.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.358,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 102,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002653.jpg",
+"time_s": 10.2,
+"mode": "detector",
+"bbox_xywh": [
+1402.0,
+408.8,
+239.0,
+346.8
+],
+"detector_score": 0.3922,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7228,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 102,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002653.jpg",
+"time_s": 10.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1403.0,
+406.0,
+241.0,
+343.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5626,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 103,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002659.jpg",
+"time_s": 10.3,
+"mode": "detector",
+"bbox_xywh": [
+1402.0,
+406.0,
+235.0,
+347.0
+],
+"detector_score": 0.4774,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5348,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 103,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002659.jpg",
+"time_s": 10.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1404.0,
+400.0,
+235.0,
+333.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6393,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 104,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002665.jpg",
+"time_s": 10.4,
+"mode": "detector",
+"bbox_xywh": [
+1405.0,
+397.5,
+233.0,
+348.5
+],
+"detector_score": 0.4381,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6004,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 104,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002665.jpg",
+"time_s": 10.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1405.0,
+394.0,
+232.0,
+334.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6392,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 105,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002671.jpg",
+"time_s": 10.5,
+"mode": "detector",
+"bbox_xywh": [
+1402.0,
+390.5,
+228.0,
+349.5
+],
+"detector_score": 0.4249,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5836,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 105,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002671.jpg",
+"time_s": 10.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1399.0,
+380.0,
+232.0,
+351.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5896,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 106,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002677.jpg",
+"time_s": 10.6,
+"mode": "detector",
+"bbox_xywh": [
+1388.0,
+384.5,
+227.0,
+350.5
+],
+"detector_score": 0.4436,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6795,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 106,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002677.jpg",
+"time_s": 10.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1390.0,
+372.0,
+228.0,
+353.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.775,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 107,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002683.jpg",
+"time_s": 10.7,
+"mode": "detector",
+"bbox_xywh": [
+1380.0,
+363.5,
+225.0,
+395.0
+],
+"detector_score": 0.4376,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6176,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 107,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002683.jpg",
+"time_s": 10.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1379.0,
+360.0,
+224.0,
+362.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.754,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 108,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002689.jpg",
+"time_s": 10.8,
+"mode": "detector",
+"bbox_xywh": [
+1366.0,
+355.8,
+221.0,
+365.8
+],
+"detector_score": 0.4945,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4432,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 108,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002689.jpg",
+"time_s": 10.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1365.0,
+353.0,
+220.0,
+354.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7437,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 109,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002695.jpg",
+"time_s": 10.9,
+"mode": "detector",
+"bbox_xywh": [
+1346.0,
+342.8,
+220.0,
+358.8
+],
+"detector_score": 0.4982,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6999,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 109,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002695.jpg",
+"time_s": 10.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1345.0,
+342.0,
+218.0,
+350.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6872,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 110,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002701.jpg",
+"time_s": 11.0,
+"mode": "detector",
+"bbox_xywh": [
+1320.0,
+335.2,
+216.0,
+348.8
+],
+"detector_score": 0.5,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7145,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 110,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002701.jpg",
+"time_s": 11.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1320.0,
+328.0,
+215.0,
+352.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4639,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 111,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002707.jpg",
+"time_s": 11.1,
+"mode": "detector",
+"bbox_xywh": [
+1292.0,
+329.0,
+212.0,
+352.5
+],
+"detector_score": 0.476,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.8046,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 111,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002707.jpg",
+"time_s": 11.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1290.0,
+323.0,
+210.0,
+354.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6118,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 112,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002713.jpg",
+"time_s": 11.2,
+"mode": "detector",
+"bbox_xywh": [
+1257.0,
+323.8,
+206.0,
+361.8
+],
+"detector_score": 0.4981,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7745,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 112,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002713.jpg",
+"time_s": 11.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1254.0,
+313.0,
+207.0,
+360.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6152,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 113,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002719.jpg",
+"time_s": 11.3,
+"mode": "detector",
+"bbox_xywh": [
+1208.0,
+325.2,
+205.0,
+349.8
+],
+"detector_score": 0.4818,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6519,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 113,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002719.jpg",
+"time_s": 11.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1208.0,
+303.0,
+206.0,
+366.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7772,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 114,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002725.jpg",
+"time_s": 11.4,
+"mode": "detector",
+"bbox_xywh": [
+1161.0,
+316.2,
+202.0,
+354.2
+],
+"detector_score": 0.4093,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5189,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 114,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002725.jpg",
+"time_s": 11.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1160.0,
+289.0,
+201.0,
+375.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7969,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 115,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002731.jpg",
+"time_s": 11.5,
+"mode": "detector",
+"bbox_xywh": [
+1113.0,
+292.5,
+202.0,
+374.0
+],
+"detector_score": 0.492,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4574,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 115,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002731.jpg",
+"time_s": 11.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1111.0,
+280.0,
+203.0,
+383.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.49,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 116,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002737.jpg",
+"time_s": 11.6,
+"mode": "detector",
+"bbox_xywh": [
+1069.0,
+277.5,
+208.0,
+370.5
+],
+"detector_score": 0.4906,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4256,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 116,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002737.jpg",
+"time_s": 11.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1068.0,
+270.0,
+205.0,
+368.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4238,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 117,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002743.jpg",
+"time_s": 11.7,
+"mode": "detector",
+"bbox_xywh": [
+1034.0,
+273.8,
+206.0,
+385.8
+],
+"detector_score": 0.5038,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.405,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 117,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002743.jpg",
+"time_s": 11.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1032.0,
+267.0,
+206.0,
+369.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4676,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 118,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002749.jpg",
+"time_s": 11.8,
+"mode": "detector",
+"bbox_xywh": [
+1004.0,
+257.8,
+212.0,
+378.2
+],
+"detector_score": 0.4463,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5051,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 118,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002749.jpg",
+"time_s": 11.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1001.0,
+264.0,
+212.0,
+366.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6774,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 119,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002755.jpg",
+"time_s": 11.9,
+"mode": "detector",
+"bbox_xywh": [
+973.0,
+256.0,
+216.0,
+386.0
+],
+"detector_score": 0.4803,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.509,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 119,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002755.jpg",
+"time_s": 11.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+971.0,
+258.0,
+212.0,
+376.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3666,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 120,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002761.jpg",
+"time_s": 12.0,
+"mode": "detector",
+"bbox_xywh": [
+939.0,
+264.8,
+218.0,
+391.2
+],
+"detector_score": 0.5181,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6052,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 120,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002761.jpg",
+"time_s": 12.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+943.0,
+244.0,
+214.0,
+390.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4234,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 121,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002767.jpg",
+"time_s": 12.1,
+"mode": "detector",
+"bbox_xywh": [
+909.5,
+262.8,
+222.5,
+371.2
+],
+"detector_score": 0.605,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4598,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 121,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002767.jpg",
+"time_s": 12.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+915.0,
+238.0,
+224.0,
+378.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6493,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 122,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002773.jpg",
+"time_s": 12.2,
+"mode": "detector",
+"bbox_xywh": [
+878.5,
+241.4,
+239.5,
+414.6
+],
+"detector_score": 0.4797,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6666,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 122,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002773.jpg",
+"time_s": 12.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+881.0,
+230.0,
+240.0,
+364.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6398,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 123,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002779.jpg",
+"time_s": 12.3,
+"mode": "detector",
+"bbox_xywh": [
+846.5,
+222.5,
+251.5,
+403.5
+],
+"detector_score": 0.3634,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5598,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 123,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002779.jpg",
+"time_s": 12.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+845.0,
+223.0,
+256.0,
+352.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4531,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 124,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002785.jpg",
+"time_s": 12.4,
+"mode": "detector",
+"bbox_xywh": [
+807.5,
+209.6,
+268.5,
+400.4
+],
+"detector_score": 0.3226,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.38,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 124,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002785.jpg",
+"time_s": 12.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+809.0,
+215.0,
+265.0,
+369.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.3436,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 125,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002791.jpg",
+"time_s": 12.5,
+"mode": "detector",
+"bbox_xywh": [
+765.0,
+205.9,
+287.0,
+404.1
+],
+"detector_score": 0.5719,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6189,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 125,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002791.jpg",
+"time_s": 12.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+767.0,
+204.0,
+282.0,
+362.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4487,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 126,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002797.jpg",
+"time_s": 12.6,
+"mode": "detector",
+"bbox_xywh": [
+722.0,
+194.1,
+300.0,
+405.9
+],
+"detector_score": 0.4962,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3949,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 126,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002797.jpg",
+"time_s": 12.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+722.0,
+194.0,
+297.0,
+371.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4973,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 127,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002803.jpg",
+"time_s": 12.7,
+"mode": "detector",
+"bbox_xywh": [
+673.5,
+188.5,
+310.0,
+397.0
+],
+"detector_score": 0.4414,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4362,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 127,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002803.jpg",
+"time_s": 12.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+670.0,
+187.0,
+311.0,
+372.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4382,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 128,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002809.jpg",
+"time_s": 12.8,
+"mode": "detector",
+"bbox_xywh": [
+619.5,
+188.6,
+323.5,
+370.9
+],
+"detector_score": 0.4752,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6699,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 128,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002809.jpg",
+"time_s": 12.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+619.0,
+189.0,
+324.0,
+376.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5379,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 129,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002815.jpg",
+"time_s": 12.9,
+"mode": "detector",
+"bbox_xywh": [
+568.0,
+201.5,
+335.0,
+358.0
+],
+"detector_score": 0.4237,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7009,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 129,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002815.jpg",
+"time_s": 12.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+568.0,
+201.0,
+337.0,
+358.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7729,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 130,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002821.jpg",
+"time_s": 13.0,
+"mode": "detector",
+"bbox_xywh": [
+511.5,
+218.4,
+348.5,
+355.6
+],
+"detector_score": 0.3603,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7126,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 130,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002821.jpg",
+"time_s": 13.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+514.0,
+219.0,
+351.0,
+346.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8226,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 131,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002827.jpg",
+"time_s": 13.1,
+"mode": "detector",
+"bbox_xywh": [
+460.5,
+241.9,
+360.0,
+341.6
+],
+"detector_score": 0.468,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7919,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 131,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002827.jpg",
+"time_s": 13.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+460.0,
+242.0,
+363.0,
+337.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8348,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 132,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002833.jpg",
+"time_s": 13.2,
+"mode": "detector",
+"bbox_xywh": [
+402.2,
+260.2,
+373.8,
+340.8
+],
+"detector_score": 0.3998,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7697,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 132,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002833.jpg",
+"time_s": 13.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+404.0,
+259.0,
+379.0,
+330.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8644,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 133,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002839.jpg",
+"time_s": 13.3,
+"mode": "detector",
+"bbox_xywh": [
+354.8,
+263.0,
+395.8,
+335.5
+],
+"detector_score": 0.2732,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.784,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 133,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002839.jpg",
+"time_s": 13.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+359.0,
+263.0,
+395.0,
+325.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8196,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 134,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002845.jpg",
+"time_s": 13.4,
+"mode": "detector",
+"bbox_xywh": [
+317.2,
+263.5,
+406.2,
+336.5
+],
+"detector_score": 0.2998,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8343,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 134,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002845.jpg",
+"time_s": 13.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+314.0,
+264.0,
+410.0,
+328.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7905,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 135,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002851.jpg",
+"time_s": 13.5,
+"mode": "detector",
+"bbox_xywh": [
+269.0,
+269.2,
+420.5,
+331.8
+],
+"detector_score": 0.3629,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8467,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 135,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002851.jpg",
+"time_s": 13.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+266.0,
+269.0,
+424.0,
+316.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8641,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 136,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002857.jpg",
+"time_s": 13.6,
+"mode": "detector",
+"bbox_xywh": [
+223.8,
+275.5,
+437.2,
+335.0
+],
+"detector_score": 0.421,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.86,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 136,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002857.jpg",
+"time_s": 13.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+223.0,
+274.0,
+435.0,
+332.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8503,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 137,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002863.jpg",
+"time_s": 13.7,
+"mode": "detector",
+"bbox_xywh": [
+198.9,
+289.2,
+448.6,
+326.2
+],
+"detector_score": 0.2593,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8308,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 137,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002863.jpg",
+"time_s": 13.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+200.0,
+290.0,
+446.0,
+317.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8701,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 138,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002869.jpg",
+"time_s": 13.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+201.0,
+291.0,
+455.0,
+295.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.9002,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 139,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002875.jpg",
+"time_s": 13.9,
+"mode": "detector",
+"bbox_xywh": [
+226.5,
+287.0,
+458.0,
+309.5
+],
+"detector_score": 0.2225,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8949,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 139,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002875.jpg",
+"time_s": 13.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+222.0,
+290.0,
+458.0,
+295.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.9118,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 140,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002881.jpg",
+"time_s": 14.0,
+"mode": "detector",
+"bbox_xywh": [
+256.0,
+295.0,
+466.0,
+301.0
+],
+"detector_score": 0.2056,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.9141,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 140,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002881.jpg",
+"time_s": 14.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+256.0,
+297.0,
+464.0,
+285.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.9043,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 141,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002887.jpg",
+"time_s": 14.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+302.0,
+309.0,
+468.0,
+271.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8724,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 142,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002893.jpg",
+"time_s": 14.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+355.0,
+308.0,
+475.0,
+296.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.9027,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 143,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002899.jpg",
+"time_s": 14.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+409.0,
+307.0,
+484.0,
+284.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8912,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 144,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002905.jpg",
+"time_s": 14.4,
+"mode": "detector",
+"bbox_xywh": [
+462.8,
+301.2,
+506.8,
+318.2
+],
+"detector_score": 0.3403,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8694,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 144,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002905.jpg",
+"time_s": 14.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+466.0,
+306.0,
+504.0,
+286.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8604,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 145,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002911.jpg",
+"time_s": 14.5,
+"mode": "detector",
+"bbox_xywh": [
+544.0,
+297.8,
+501.0,
+304.8
+],
+"detector_score": 0.2815,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8502,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 145,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002911.jpg",
+"time_s": 14.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+542.0,
+304.0,
+504.0,
+279.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8259,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 146,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002917.jpg",
+"time_s": 14.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+589.0,
+300.0,
+516.0,
+256.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.628,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 147,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002923.jpg",
+"time_s": 14.7,
+"mode": "detector",
+"bbox_xywh": [
+607.5,
+289.2,
+536.5,
+246.2
+],
+"detector_score": 0.2302,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.441,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 147,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002923.jpg",
+"time_s": 14.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+612.0,
+296.0,
+532.0,
+237.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4439,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 148,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002929.jpg",
+"time_s": 14.8,
+"mode": "detector",
+"bbox_xywh": [
+642.0,
+292.0,
+529.0,
+244.0
+],
+"detector_score": 0.2282,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6158,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 148,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002929.jpg",
+"time_s": 14.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+646.0,
+295.0,
+524.0,
+235.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7052,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 149,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002935.jpg",
+"time_s": 14.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+687.0,
+293.0,
+508.0,
+236.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7629,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 150,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002941.jpg",
+"time_s": 15.0,
+"mode": "detector",
+"bbox_xywh": [
+693.0,
+288.8,
+519.0,
+251.2
+],
+"detector_score": 0.2321,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4568,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 150,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002941.jpg",
+"time_s": 15.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+694.0,
+291.0,
+518.0,
+238.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4386,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 151,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002947.jpg",
+"time_s": 15.1,
+"mode": "detector",
+"bbox_xywh": [
+711.5,
+287.0,
+517.5,
+253.0
+],
+"detector_score": 0.2116,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5881,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 151,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002947.jpg",
+"time_s": 15.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+709.0,
+290.0,
+520.0,
+237.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6278,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 152,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002953.jpg",
+"time_s": 15.2,
+"mode": "detector",
+"bbox_xywh": [
+726.5,
+287.5,
+521.5,
+233.5
+],
+"detector_score": 0.3037,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6506,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 152,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002953.jpg",
+"time_s": 15.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+726.0,
+291.0,
+519.0,
+225.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7035,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 153,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002959.jpg",
+"time_s": 15.3,
+"mode": "detector",
+"bbox_xywh": [
+743.5,
+285.8,
+515.5,
+238.8
+],
+"detector_score": 0.2798,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6845,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 153,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002959.jpg",
+"time_s": 15.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+746.0,
+291.0,
+514.0,
+222.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7563,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 154,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002965.jpg",
+"time_s": 15.4,
+"mode": "detector",
+"bbox_xywh": [
+760.5,
+282.2,
+513.5,
+248.8
+],
+"detector_score": 0.3652,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6457,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 154,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002965.jpg",
+"time_s": 15.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+762.0,
+290.0,
+514.0,
+231.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7296,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 155,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002971.jpg",
+"time_s": 15.5,
+"mode": "detector",
+"bbox_xywh": [
+760.5,
+282.2,
+519.5,
+248.8
+],
+"detector_score": 0.4256,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8393,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 155,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002971.jpg",
+"time_s": 15.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+765.0,
+288.0,
+522.0,
+233.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6959,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 156,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002977.jpg",
+"time_s": 15.6,
+"mode": "detector",
+"bbox_xywh": [
+767.0,
+281.5,
+525.0,
+242.5
+],
+"detector_score": 0.3646,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7462,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 156,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002977.jpg",
+"time_s": 15.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+770.0,
+287.0,
+526.0,
+232.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6637,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 157,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002983.jpg",
+"time_s": 15.7,
+"mode": "detector",
+"bbox_xywh": [
+788.5,
+279.0,
+513.5,
+242.5
+],
+"detector_score": 0.2636,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6968,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 157,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002983.jpg",
+"time_s": 15.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+793.0,
+284.0,
+510.0,
+235.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7546,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 158,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002989.jpg",
+"time_s": 15.8,
+"mode": "detector",
+"bbox_xywh": [
+804.5,
+281.2,
+504.5,
+251.8
+],
+"detector_score": 0.2733,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7203,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 158,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002989.jpg",
+"time_s": 15.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+804.0,
+287.0,
+513.0,
+238.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7044,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 159,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002995.jpg",
+"time_s": 15.9,
+"mode": "detector",
+"bbox_xywh": [
+814.0,
+300.0,
+515.0,
+247.5
+],
+"detector_score": 0.2636,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8556,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 159,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_002995.jpg",
+"time_s": 15.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+816.0,
+303.0,
+517.0,
+236.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8406,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 160,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003001.jpg",
+"time_s": 16.0,
+"mode": "detector",
+"bbox_xywh": [
+830.5,
+310.2,
+517.5,
+250.8
+],
+"detector_score": 0.2898,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7657,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 160,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003001.jpg",
+"time_s": 16.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+834.0,
+315.0,
+518.0,
+220.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7273,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 161,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003007.jpg",
+"time_s": 16.1,
+"mode": "detector",
+"bbox_xywh": [
+854.5,
+312.0,
+510.5,
+222.5
+],
+"detector_score": 0.2526,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7213,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 161,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003007.jpg",
+"time_s": 16.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+860.0,
+317.0,
+512.0,
+212.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7996,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 162,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003013.jpg",
+"time_s": 16.2,
+"mode": "detector",
+"bbox_xywh": [
+881.0,
+311.5,
+507.0,
+221.0
+],
+"detector_score": 0.2117,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8255,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 162,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003013.jpg",
+"time_s": 16.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+880.0,
+314.0,
+510.0,
+209.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8292,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 163,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003019.jpg",
+"time_s": 16.3,
+"mode": "detector",
+"bbox_xywh": [
+891.5,
+308.2,
+508.5,
+238.8
+],
+"detector_score": 0.2187,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7323,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 163,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003019.jpg",
+"time_s": 16.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+894.0,
+314.0,
+513.0,
+217.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7461,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 164,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003025.jpg",
+"time_s": 16.4,
+"mode": "detector",
+"bbox_xywh": [
+891.5,
+307.5,
+526.5,
+241.0
+],
+"detector_score": 0.2246,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7224,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 164,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003025.jpg",
+"time_s": 16.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+892.0,
+312.0,
+531.0,
+221.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8147,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 165,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003031.jpg",
+"time_s": 16.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+903.0,
+313.0,
+536.0,
+225.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7873,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 166,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003037.jpg",
+"time_s": 16.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+920.0,
+314.0,
+534.0,
+218.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7558,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 167,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003043.jpg",
+"time_s": 16.7,
+"mode": "detector",
+"bbox_xywh": [
+928.0,
+313.5,
+538.0,
+235.5
+],
+"detector_score": 0.2799,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7351,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 167,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003043.jpg",
+"time_s": 16.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+929.0,
+317.0,
+543.0,
+227.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7241,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 168,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003049.jpg",
+"time_s": 16.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+968.0,
+320.0,
+523.0,
+216.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8272,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 169,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003055.jpg",
+"time_s": 16.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+996.0,
+320.0,
+511.0,
+213.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8794,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 170,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003061.jpg",
+"time_s": 17.0,
+"mode": "detector",
+"bbox_xywh": [
+1013.5,
+316.0,
+506.5,
+244.5
+],
+"detector_score": 0.2178,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.882,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 170,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003061.jpg",
+"time_s": 17.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1017.0,
+320.0,
+504.0,
+201.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.9007,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 171,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003067.jpg",
+"time_s": 17.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1031.0,
+321.0,
+506.0,
+220.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8891,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 172,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003073.jpg",
+"time_s": 17.2,
+"mode": "detector",
+"bbox_xywh": [
+1042.0,
+318.8,
+498.0,
+237.2
+],
+"detector_score": 0.2155,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.796,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 172,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003073.jpg",
+"time_s": 17.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1047.0,
+321.0,
+500.0,
+222.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8617,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 173,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003079.jpg",
+"time_s": 17.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1056.0,
+322.0,
+503.0,
+220.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7893,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 174,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003085.jpg",
+"time_s": 17.4,
+"mode": "detector",
+"bbox_xywh": [
+1068.0,
+320.2,
+502.0,
+224.2
+],
+"detector_score": 0.2413,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7928,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 174,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003085.jpg",
+"time_s": 17.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1067.0,
+321.0,
+504.0,
+221.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7994,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 175,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003091.jpg",
+"time_s": 17.5,
+"mode": "detector",
+"bbox_xywh": [
+1072.0,
+321.0,
+510.0,
+220.5
+],
+"detector_score": 0.2845,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6994,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 175,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003091.jpg",
+"time_s": 17.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1073.0,
+322.0,
+511.0,
+220.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6289,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 176,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003097.jpg",
+"time_s": 17.6,
+"mode": "detector",
+"bbox_xywh": [
+1091.0,
+320.8,
+497.0,
+233.8
+],
+"detector_score": 0.2531,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4427,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 176,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003097.jpg",
+"time_s": 17.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1090.0,
+322.0,
+501.0,
+218.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.584,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 177,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003103.jpg",
+"time_s": 17.7,
+"mode": "detector",
+"bbox_xywh": [
+1102.0,
+319.8,
+488.0,
+218.8
+],
+"detector_score": 0.2659,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5484,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 177,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003103.jpg",
+"time_s": 17.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1102.0,
+322.0,
+492.0,
+213.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5212,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 178,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003109.jpg",
+"time_s": 17.8,
+"mode": "detector",
+"bbox_xywh": [
+1102.0,
+324.5,
+481.0,
+217.0
+],
+"detector_score": 0.258,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5153,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 178,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003109.jpg",
+"time_s": 17.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1103.0,
+325.0,
+481.0,
+213.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.528,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 179,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003115.jpg",
+"time_s": 17.9,
+"mode": "detector",
+"bbox_xywh": [
+1069.0,
+327.0,
+482.0,
+216.5
+],
+"detector_score": 0.2139,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.643,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 179,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003115.jpg",
+"time_s": 17.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1070.0,
+327.0,
+487.0,
+199.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7233,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 180,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003121.jpg",
+"time_s": 18.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1030.0,
+327.0,
+490.0,
+226.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.4917,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 181,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003127.jpg",
+"time_s": 18.1,
+"mode": "detector",
+"bbox_xywh": [
+989.0,
+329.0,
+489.0,
+239.5
+],
+"detector_score": 0.3324,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.5676,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 181,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003127.jpg",
+"time_s": 18.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+990.0,
+329.0,
+494.0,
+228.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6236,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 182,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003133.jpg",
+"time_s": 18.2,
+"mode": "detector",
+"bbox_xywh": [
+960.0,
+329.0,
+482.0,
+260.0
+],
+"detector_score": 0.2886,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6197,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 182,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003133.jpg",
+"time_s": 18.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+962.0,
+331.0,
+487.0,
+230.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7213,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 183,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003139.jpg",
+"time_s": 18.3,
+"mode": "detector",
+"bbox_xywh": [
+944.0,
+330.0,
+467.0,
+244.5
+],
+"detector_score": 0.2958,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6146,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 183,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003139.jpg",
+"time_s": 18.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+945.0,
+332.0,
+472.0,
+228.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7191,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 184,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003145.jpg",
+"time_s": 18.4,
+"mode": "detector",
+"bbox_xywh": [
+922.0,
+335.5,
+474.0,
+245.5
+],
+"detector_score": 0.3261,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7916,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 184,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003145.jpg",
+"time_s": 18.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+924.0,
+335.0,
+466.0,
+227.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7325,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 185,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003151.jpg",
+"time_s": 18.5,
+"mode": "detector",
+"bbox_xywh": [
+902.0,
+336.8,
+472.0,
+250.2
+],
+"detector_score": 0.2026,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8447,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 185,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003151.jpg",
+"time_s": 18.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+906.0,
+336.0,
+465.0,
+226.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7937,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 186,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003157.jpg",
+"time_s": 18.6,
+"mode": "detector",
+"bbox_xywh": [
+874.5,
+337.5,
+476.5,
+240.5
+],
+"detector_score": 0.2604,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8315,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 186,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003157.jpg",
+"time_s": 18.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+885.0,
+338.0,
+469.0,
+220.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8563,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 187,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003163.jpg",
+"time_s": 18.7,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+339.5,
+480.0,
+243.5
+],
+"detector_score": 0.3118,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8335,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 187,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003163.jpg",
+"time_s": 18.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+339.0,
+481.0,
+230.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7906,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 188,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003169.jpg",
+"time_s": 18.8,
+"mode": "detector",
+"bbox_xywh": [
+870.0,
+339.8,
+484.0,
+253.8
+],
+"detector_score": 0.2498,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8589,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 188,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003169.jpg",
+"time_s": 18.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+874.0,
+341.0,
+482.0,
+234.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7996,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 189,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003175.jpg",
+"time_s": 18.9,
+"mode": "detector",
+"bbox_xywh": [
+877.0,
+342.5,
+494.0,
+254.5
+],
+"detector_score": 0.2645,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8298,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 189,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003175.jpg",
+"time_s": 18.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+878.0,
+345.0,
+492.0,
+224.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8303,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 190,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003181.jpg",
+"time_s": 19.0,
+"mode": "detector",
+"bbox_xywh": [
+886.0,
+342.8,
+501.0,
+252.2
+],
+"detector_score": 0.2743,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7799,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 190,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003181.jpg",
+"time_s": 19.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+887.0,
+346.0,
+502.0,
+224.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7837,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 191,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003187.jpg",
+"time_s": 19.1,
+"mode": "detector",
+"bbox_xywh": [
+908.5,
+342.5,
+496.5,
+246.5
+],
+"detector_score": 0.214,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8238,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 191,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003187.jpg",
+"time_s": 19.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+911.0,
+344.0,
+496.0,
+224.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8581,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 192,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003193.jpg",
+"time_s": 19.2,
+"mode": "detector",
+"bbox_xywh": [
+937.5,
+342.0,
+485.5,
+246.0
+],
+"detector_score": 0.2602,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.6808,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 192,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003193.jpg",
+"time_s": 19.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+944.0,
+342.0,
+482.0,
+232.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7857,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 193,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003199.jpg",
+"time_s": 19.3,
+"mode": "detector",
+"bbox_xywh": [
+954.5,
+341.8,
+485.5,
+240.2
+],
+"detector_score": 0.2119,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7564,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 193,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003199.jpg",
+"time_s": 19.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+959.0,
+341.0,
+483.0,
+228.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.8025,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 194,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003205.jpg",
+"time_s": 19.4,
+"mode": "detector",
+"bbox_xywh": [
+964.0,
+342.5,
+493.0,
+243.5
+],
+"detector_score": 0.229,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.786,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 194,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003205.jpg",
+"time_s": 19.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+967.0,
+344.0,
+489.0,
+236.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7357,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 195,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003211.jpg",
+"time_s": 19.5,
+"mode": "detector",
+"bbox_xywh": [
+969.5,
+347.2,
+496.5,
+248.2
+],
+"detector_score": 0.3467,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8294,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 195,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003211.jpg",
+"time_s": 19.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+974.0,
+347.0,
+496.0,
+220.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7899,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 196,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003217.jpg",
+"time_s": 19.6,
+"mode": "detector",
+"bbox_xywh": [
+965.5,
+345.8,
+515.5,
+233.8
+],
+"detector_score": 0.2295,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7752,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 196,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003217.jpg",
+"time_s": 19.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+974.0,
+346.0,
+510.0,
+226.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Rhinoceros",
+"confidence": 0.7818,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 197,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003223.jpg",
+"time_s": 19.7,
+"mode": "detector",
+"bbox_xywh": [
+972.0,
+345.2,
+523.0,
+262.2
+],
+"detector_score": 0.2806,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8443,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 197,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003223.jpg",
+"time_s": 19.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+980.0,
+346.0,
+518.0,
+223.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8151,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 198,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003229.jpg",
+"time_s": 19.8,
+"mode": "detector",
+"bbox_xywh": [
+980.5,
+352.2,
+527.5,
+276.8
+],
+"detector_score": 0.2193,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.872,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 198,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003229.jpg",
+"time_s": 19.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+985.0,
+351.0,
+525.0,
+241.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8433,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 199,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003235.jpg",
+"time_s": 19.9,
+"mode": "detector",
+"bbox_xywh": [
+1001.0,
+359.0,
+520.0,
+278.5
+],
+"detector_score": 0.3286,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8925,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+},
+{
+"segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+"frame_index": 199,
+"file": "rhin2/DJI_20250225165243_0018_D/seg2/frame_003235.jpg",
+"time_s": 19.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+1004.0,
+359.0,
+517.0,
+253.0
+],
+"detector_score": null,
+"species": "Rhinoceros",
+"top1_species": "Rhinoceros",
+"confidence": 0.8535,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Rhinoceros"
+]
+}
+]

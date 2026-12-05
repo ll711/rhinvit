@@ -1,0 +1,12 @@
+{
+ "fine_macroF1": 0.9503244673501751,
+ "fine_acc": 0.9810085134250164,
+ "coarse_balanced_acc": 0.9664886138824548,
+ "coarse_macroF1": 0.9810207582468157,
+ "rhino_recall": 0.9230769230769231,
+ "rhino_precision": 1.0,
+ "unknown_threshold": 0.818332850933075,
+ "val_unknown_rate": 0.06155861165684348,
+ "train_time_s": 155.7592170238495,
+ "best_val_fine_macroF1": 0.9503244673501751
+}

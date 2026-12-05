@@ -1,0 +1,38 @@
+[03:05:54] process start pid=42 argv=[] cwd=/workspace
+[03:08:01] process start pid=106 argv=[] cwd=/workspace
+[03:17:03] process start pid=483 argv=[] cwd=/workspace/CVT/scripts
+[03:28:47] process start pid=1060 argv=['--phase', 'sustained'] cwd=/workspace
+[03:39:33] process start pid=1393 argv=['--phase', 'clips'] cwd=/workspace
+[03:49:50] process start pid=1659 argv=['--phase', 'summarize'] cwd=/workspace
+[12:15:12] process start pid=46 argv=['--phase', 'clips'] cwd=/workspace
+[12:22:11] process start pid=1309 argv=['--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT', 'V1'] cwd=/workspace
+[12:25:10] process start pid=1496 argv=[] cwd=/workspace
+[12:31:41] process start pid=1942 argv=[] cwd=/workspace
+[12:38:29] process start pid=2423 argv=['--axis', 'main', '--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT', 'V1', 'CvT-depth-input', 'CvT-depth-attn'] cwd=/workspace
+[12:38:32] UNCAUGHT EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/CVT/scripts/benchmark.py", line 397, in <module>
+    main()
+  File "/workspace/CVT/scripts/benchmark.py", line 393, in main
+    run(args.models, args.axis)
+  File "/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/CVT/scripts/benchmark.py", line 361, in run
+    result, rows = benchmark_config(model, detail, inputs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/CVT/scripts/benchmark.py", line 253, in benchmark_config
+    measure(i, False)
+  File "/workspace/CVT/scripts/benchmark.py", line 203, in measure
+    with proposal_nms_events(nms_capture) if include_probe and timed else nullcontext():
+                                                                          ^^^^^^^^^^^
+NameError: name 'nullcontext' is not defined
+[12:38:35] process start pid=2433 argv=['--phase', 'modules'] cwd=/workspace
+[12:40:01] process start pid=2730 argv=['--axis', 'batch', '--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT', 'V1'] cwd=/workspace
+[13:01:35] process start pid=2743 argv=['--panel', '--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT'] cwd=/workspace
+[13:01:38] process start pid=2746 argv=[] cwd=/workspace
+[13:02:40] process start pid=2754 argv=[] cwd=/workspace
+[13:02:46] process start pid=2763 argv=['--axis', 'main', '--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT', 'V1', 'CvT-depth-input', 'CvT-depth-attn'] cwd=/workspace
+[14:20:14] process start pid=2779 argv=['--panel', '--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT'] cwd=/workspace
+[14:21:16] process start pid=3023 argv=[] cwd=/workspace
+[14:31:54] process start pid=5175 argv=[] cwd=/workspace

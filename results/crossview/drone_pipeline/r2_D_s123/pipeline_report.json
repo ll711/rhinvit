@@ -1,0 +1,82 @@
+{
+ "model": "r2_D_s123",
+ "unknown_threshold": 0.7787124514579773,
+ "detector": "OWLv2 base patch16 ensemble, query 'a photo of an animal'",
+ "operating_threshold": 0.2,
+ "pose_drawn": true,
+ "keypoint_draw_threshold": 0.3,
+ "behaviour": "not predicted - no human-reviewed behaviour labels exist, behaviour head untrained",
+ "n_frames": 1365,
+ "n_gt_boxes": 4833,
+ "class_agnostic": {
+  "mAP50_95": 0.7289204766182875,
+  "mAP50": 0.9253685301081005,
+  "n_gt": 4833
+ },
+ "class_agnostic_at_operating_threshold": {
+  "precision": 0.9170888991248273,
+  "recall": 0.8239188909579971,
+  "tp": 3982,
+  "fp": 360,
+  "fn": 851,
+  "score_threshold": 0.2
+ },
+ "species_aware_AP": {
+  "Rhinoceros": {
+   "mAP50_95": 0.7890092163488094,
+   "mAP50": 0.936418597670254,
+   "n_gt": 2319
+  },
+  "Elephant": {
+   "mAP50_95": 0.5839918873066314,
+   "mAP50": 0.7315351035280753,
+   "n_gt": 878
+  },
+  "Giraffe": {
+   "mAP50_95": 0.5214992927864215,
+   "mAP50": 0.5794436586515794,
+   "n_gt": 6
+  },
+  "Zebra": {
+   "mAP50_95": 0.6561868551366518,
+   "mAP50": 0.9028459889511756,
+   "n_gt": 814
+  },
+  "Antelope": {
+   "mAP50_95": 0.6671985748905949,
+   "mAP50": 0.8507796911065743,
+   "n_gt": 816
+  }
+ },
+ "latency_s": {
+  "owlv2_per_frame_mean": 0.25592587584468784,
+  "classifier_per_frame_mean(all dets>=0.05, incl. crop prep + depth)": 0.07684083641026798
+ },
+ "note": "WildBox annotates one species group per video; unannotated animals of other species (if any) count as false positives.",
+ "videos": [
+  {
+   "segment": "rhin2/DJI_20250218175311_0031_D/seg1",
+   "frames": 200
+  },
+  {
+   "segment": "rhin2/DJI_20250225165243_0018_D/seg2",
+   "frames": 200
+  },
+  {
+   "segment": "rhin1/DJI_20250225100239_0005_D/seg1",
+   "frames": 200
+  },
+  {
+   "segment": "elep1/DJI_20240119151048_0001_V/seg1",
+   "frames": 80
+  },
+  {
+   "segment": "elep1/DJI_20240119151048_0001_V/seg2",
+   "frames": 128
+  },
+  {
+   "segment": "elep3/DJI_20260227083814_0001_V/seg1",
+   "frames": 60
+  }
+ ]
+}

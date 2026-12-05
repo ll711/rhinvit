@@ -1,0 +1,33 @@
+target,real_label,label_id,category,description,rhino_train,rhino_test,large_herbivore_clips,large_herbivore_train,large_herbivore_test
+Feeding,Eating,40,Feeding,"Include feeding, grazing, and gnawing",0,1,175,164,11
+Feeding,Drinking,38,Feeding,,0,0,29,23,6
+Feeding,Biting,8,Feeding,"Animal sinks its teeth into the object or animal, but does not eat / feed / chew on the object or food",0,0,2,1,1
+Walking,Walking,133,Movement,Animal moves from one spot to another in a slow pace,9,10,377,317,60
+Walking,Moving,78,Movement,Animal moves from one spot to another. Include insects crawling. Include behaviours that cannot be described in other locomotive terms in the Movement category. ,0,3,8,4,4
+Running,Running,100,Movement,,1,1,197,163,34
+Running,Fleeing,51,Defensive,"Different from escaping, animal 'runs' away from its predator or danger, often with rapid change of direction but without having been caught first",1,0,30,21,9
+Running,Chasing,14,Aggressive,"Animal ""runs"" after the fleeing animal, however no biting occurs",5,2,16,12,4
+Running,Escaping,42,Defensive,"Animal makes a successful escape from the clutch, grip,or bite by its predator",0,0,6,6,0
+Resting,Resting,95,Resting,"Animal lying on the ground or branch motionlessly, sometimes slowly opening and closing its eyes.",0,0,0,0,0
+Resting,Sleeping,109,Resting,"Animal lying on the ground or branch motionlessly, typically with its head on the ground or tucked into its body, and with eyes closed. ",1,0,1,1,0
+Resting,Keeping still,68,General,"Animal makes no or minimal movement (i.e., animals staying still and alert)",0,0,156,130,26
+Resting,Lying down,70,Movement,Animal lying flat on the ground,0,0,4,3,1
+Resting,Lying on its side,74,Movement,Animal lying on its side,0,0,0,0,0
+Resting,Sitting,108,Movement,Animal sits with its rear limbs on the ground or branch,0,0,9,9,0
+Resting,Standing,116,Movement,Animal pushes itself up from the ground (e.g. standing up on its fore limbs),0,0,29,25,4
+Head Movement,Shaking head,104,Maintenance,"Rapid movement of its head only, typically 'rocking' from side-to-side",0,0,36,36,0
+Head Movement,Doing a neck raise,33,Movement,Animal stretches its neck,0,0,0,0,0
+Head Movement,Rubbing its head,99,Maintenance,,0,0,0,0,0
+Head Movement,Turning around,128,Movement,"Animal turns its body around, typically on the spot",0,0,2,2,0
+Head Movement,Having a flehmen response,61,Sensing,Example: Horse curls its lip and flare its nostril,0,0,13,10,3
+Environmental Interaction,Digging,25,Movement,Animal scrapes the ground with its upper / front limbs. Include burrowing,0,0,18,18,0
+Environmental Interaction,Rolling,98,Movement,Animal rolls over on its back and to its front,0,0,2,1,1
+Environmental Interaction,Swimming,123,Movement,"Animal swims in the water (e.g. fish), or on the surface of water (e.g. water birds)",0,0,1,1,0
+Environmental Interaction,Exploring,45,Sensing,"Animal approaches an object, or explores an area in search for something. Include foraging, investigating, or sniffing",0,0,42,39,3
+Environmental Interaction,Washing,135,Maintenance,Animal uses water to wash itself (e.g. splashes water on itself) ,0,0,1,1,0
+Environmental Interaction,Manipulating object,76,Movement,Animal holds and 'plays' with the object (e.g. primate picking up a rock and use it as a tool to crack an object),0,0,3,2,1
+Environmental Interaction,Leaning,72,Movement,Animal leans on an object (e.g. branch),0,0,0,0,0
+Vigilance / alert-related (extra),Attending,2,Sensing,"Animal locates a stimulus of potential interest, and directs its attention (eyes, ears, face) towards it, and often keeping very still to observe the situation",7,4,87,67,20
+Vigilance / alert-related (extra),Sensing,102,Sensing,Different from attending. Attention to the stimulus / stimuli is not fixated. Animal may continuously move its head to scan its surrounding,0,0,108,97,11
+Vigilance / alert-related (extra),Standing in alert,117,Defensive,"Animal stands still on its hind legs, observes the situation and is ready to attack or escape",0,0,0,0,0
+Vigilance / alert-related (extra),Startled,118,General,Animal is visibly shocked by an event or predator. Can include regurgitating / eviscerating,0,0,5,5,0

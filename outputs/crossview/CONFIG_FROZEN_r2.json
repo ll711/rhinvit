@@ -1,0 +1,82 @@
+{
+ "round": "r2",
+ "frozen_at": "2026-11-24T11:21:27",
+ "experiments": [
+  "r2_A_s123",
+  "r2_A_s2026",
+  "r2_A_s42",
+  "r2_B_s123",
+  "r2_B_s2026",
+  "r2_B_s42",
+  "r2_C_s123",
+  "r2_C_s2026",
+  "r2_C_s42",
+  "r2_D_s123",
+  "r2_D_s2026",
+  "r2_D_s42",
+  "r2_E_s123",
+  "r2_E_s2026",
+  "r2_E_s42"
+ ],
+ "val_fine_macroF1_mean": {
+  "A": 0.9491312313398721,
+  "B": 0.9490904167697578,
+  "C": 0.9502113154592031,
+  "D": 0.9529482852822357,
+  "E": 0.9165309042944765
+ },
+ "main_model": "D",
+ "main_model_run": "r2_D_s123",
+ "representatives": {
+  "A": "r2_A_s123",
+  "B": "r2_B_s123",
+  "C": "r2_C_s123",
+  "D": "r2_D_s123",
+  "E": "r2_E_s123"
+ },
+ "rule": "main = argmax mean VAL fine macro-F1; representative = best VAL seed",
+ "kselect": {
+  "0": 0.8290828404125485,
+  "12": 0.9417032624808305,
+  "4": 0.9516345264898161
+ },
+ "code_sha256": {
+  "scripts/crossview/analysis.py": "92a506ccd24abd8ad45f9d592fb8baf208257ebf4b2979c24e41916a93af19d2",
+  "scripts/crossview/benchmark.py": "436a46af0505ec0698f33c4d4f0d77967f6d25c71ae95b3e5a8288520db2e946",
+  "scripts/crossview/check_model_py.py": "abca428e901a726eaf028d6cc66bd5714fe895cb1e9e3abb413f9aef61cba195",
+  "scripts/crossview/drone_decision.py": "789c83c58976cbf4969b8a0b9717dc3f2d3d48699c02a8b34f5a96eafd8b2b43",
+  "scripts/crossview/drone_pipeline.py": "e70cefe83168376e9aefc6fe618c2664c6fb47a243c4a271537570df3a8f3a96",
+  "scripts/crossview/evaluate.py": "f6cca038df274e1626d4ee6ef768424300cd63ff7df36e2bce768161a74662e8",
+  "scripts/crossview/fetch_data.py": "591d24dca9952f331d767c5e0091e414bcca6d0a77e46878fc772f731814bf8e",
+  "scripts/crossview/freeze_and_tables.py": "9750e5f0fbb4038e3b624c0a84f60b77a8f70eb0654e9a4b70ed8f696f9fb851",
+  "scripts/crossview/pose_eval.py": "77d68fcc94bf8a64ee27a8676173cee43052e57eded4ae7377dbaf4b29529461",
+  "scripts/crossview/prepare.py": "ebfabdd209b27e8e5ac47688df9730c95d03367d7de0d8f41480a165b48fa817",
+  "scripts/crossview/report_extras.py": "a0a9a43b78ddb1a7b81217202d4080ccb55b99228a12bb3d76aa3ed122e496a2",
+  "scripts/crossview/selftest_post.py": "138e05d30e35bcc1aef2526f0b2a8ad832b4c797664a3067c468774da2e192fc",
+  "scripts/crossview/train_species.py": "6953aba323c79b1070df8223ea743fe89fbc4285575d2251cf41ab0f19d3285c",
+  "src/crossview/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/crossview/data.py": "f81754b8209ef8758a240547c465ee006cf5b690648911d653d7c7976775233b",
+  "src/crossview/labels.py": "c2ff41b0cb4f12e764874e54a4194b59166859745d4c949fa852bfab8d81ac2a",
+  "src/crossview/model.py": "069037176a9fc0465e621c20d8a9d43e73643e1bcc13fdc03f6cd3f19eec2008",
+  "src/crossview/rounds.py": "f88ce34d0ceb267dc5e8fd5b72a0cd8a09256b239257507bff6f4599987d222d",
+  "src/crossview/wb_meta.py": "ec705c4b06ca8f7bcc42f401c6e28fa4ef7241717dd52dd291c17498add0503c"
+ },
+ "manifest_sha256": "3588c63afe3f118488e16ff61192c6ef9e565889650d470850290fd1cab86acd",
+ "checkpoints": {
+  "r2_A_s42": "af142e191f2b667f50502eb1a25fc00421ad8b0bb3e394d053483e7f48804efb",
+  "r2_A_s123": "67e772d9066923c41edb4142271d308ecc806cb687a85fd0ad8afa36d94ca9ef",
+  "r2_A_s2026": "4c35a95ba7b1f19a25987fbdacae76e5edd927ad899b738c69c44b9a2911f17d",
+  "r2_B_s42": "73a401b70628304cbcf7370e87fc1bed4425d4eddb65c832a0b11f5569e8c0cd",
+  "r2_B_s123": "c3a16a18ec97036f0a8b5969a8c7bf2e29cfb96694f9888b1473c85cb0adad60",
+  "r2_B_s2026": "e9b49e7046620c8799a4cfa422c91204f015cfcaedf47459d2318c238eeb8fe6",
+  "r2_C_s42": "6fad27d18082caefd018efd6e2297b3f6957d2f0fad7dd987d43f3ada1feac76",
+  "r2_C_s123": "3cacb31d79f5800b077e88762eb3a04fc0dd1a15a9e7eabf044f2cde78c7cc4c",
+  "r2_C_s2026": "55779c0965d9aae2a81ad05746241118b3f71914b6ee4628f9e65afacd43efbe",
+  "r2_D_s42": "9df08b9dab49517f01f8a93cfc1a2ac0862fd7ed58ab3a95b29ec85ba5b30563",
+  "r2_D_s123": "201f08bb691f677c20433a9323f4f08b72defc3c2a22888ab4296c0e465a3e71",
+  "r2_D_s2026": "89789f537f3a6958d1c8d2284cf6723caef52dff642f03cee69e6d1f88ef882b",
+  "r2_E_s42": "d34f9a988e2992b2999ae3e81c27d8ac00fa2fb18dc5e0980b6cbebc22d05201",
+  "r2_E_s123": "553d3851ed7d4117d6fce334f820b3cfd46015edfb893e552ba72eba435e4086",
+  "r2_E_s2026": "74c53d80d909532c721aba4e1de17dfe5309614473b4cf5a67bf65976971811e"
+ }
+}

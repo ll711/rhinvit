@@ -1,0 +1,33 @@
+[01:59:48] process start pid=43 argv=['--canvases', '544x960', '224x384', '--batches', '1', '2', '4'] cwd=/workspace
+[02:03:18] process start pid=65 argv=[] cwd=/workspace
+[02:08:55] process start pid=237 argv=[] cwd=/workspace
+[02:12:55] process start pid=424 argv=[] cwd=/workspace
+[02:16:35] process start pid=588 argv=[] cwd=/workspace
+[02:19:17] UNCAUGHT EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/cnn_and_transformer/infer.py", line 256, in <module>
+    main()
+  File "/workspace/cnn_and_transformer/infer.py", line 252, in main
+    evaluate()
+  File "/workspace/cnn_and_transformer/infer.py", line 216, in evaluate
+    metrics["diagnostics"] = visualise_test(model, cfg, tests, predictions, pose_dataset, cal, dest)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cnn_and_transformer/plots.py", line 263, in visualise_test
+    ax.text(x, y, f"{mat[y, x]:.2f}", ha="center", va="center", fontsize=8,
+                     ~~~^^^^^^
+TypeError: list indices must be integers or slices, not tuple
+[02:20:55] process start pid=790 argv=['--finish-analysis'] cwd=/workspace
+[02:21:10] process start pid=837 argv=[] cwd=/workspace
+[02:21:15] process start pid=838 argv=['--image', '/workspace/datasets/ap10k/ap-10k/data/000000051268.jpg', '--output', '/workspace/cnn_and_transformer/run/test/example_detection.json'] cwd=/workspace
+[02:21:18] UNCAUGHT EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/cnn_and_transformer/infer.py", line 294, in <module>
+    main()
+  File "/workspace/cnn_and_transformer/infer.py", line 288, in main
+    predict_image(args.image, args.bbox, args.output)
+  File "/workspace/cnn_and_transformer/infer.py", line 261, in predict_image
+    predictions = {key: value.tolist() for key, value in result.items()}
+                                                         ^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+[02:22:06] process start pid=871 argv=['--image', '/workspace/datasets/ap10k/ap-10k/data/000000051268.jpg', '--output', '/workspace/cnn_and_transformer/run/test/example_detection.json'] cwd=/workspace
+[02:22:11] process start pid=898 argv=['--image', '/workspace/datasets/ap10k/ap-10k/data/000000051268.jpg', '--bbox', '175', '78', '279', '241', '--output', '/workspace/cnn_and_transformer/run/test/example_pose.json'] cwd=/workspace

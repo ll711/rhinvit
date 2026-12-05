@@ -1,0 +1,66 @@
+Label audit: {'train': {'annotation_sha256': 'd4d7e0f0d2db63bc175568faa434b5108b3e160e300020a72ce0108cd7faef96', 'rhino_instances': 179, 'valid_scalar_targets': Counter({'body_xy': 3324, 'head_xy': 700, 'context_rgb': 537, 'appearance_rgb': 537, 'head_drop': 152}), 'head_drop_encoded_quantiles_0_25_50_75_100': array([0.46097562, 0.67311959, 0.72142345, 0.76780663, 0.90659344])}, 'val': {'annotation_sha256': '54fd15a6ebbda9d6cfa3a53310d52e66352753c46ea2a87a8d601afb8021d967', 'rhino_instances': 26, 'valid_scalar_targets': Counter({'body_xy': 546, 'head_xy': 106, 'context_rgb': 78, 'appearance_rgb': 78, 'head_drop': 25}), 'head_drop_encoded_quantiles_0_25_50_75_100': array([0.58801019, 0.68577075, 0.73031497, 0.74999994, 0.8275488 ])}, 'test': {'annotation_sha256': '9924a43095f91296c04d5c5c81fa487af3ae94db17631479e1520d2d16e20ad4', 'rhino_instances': 57, 'valid_scalar_targets': Counter({'body_xy': 1172, 'head_xy': 212, 'context_rgb': 171, 'appearance_rgb': 171, 'head_drop': 50}), 'head_drop_encoded_quantiles_0_25_50_75_100': array([0.52985078, 0.66885962, 0.70624655, 0.74619751, 0.875     ])}}
+D: 219 archived tensors, 35 fresh tensors, 192 updates per epoch
+D epoch 1 update 1: det 4.523, pose 0.001202
+D epoch 1 update 40: det 5.175, pose 0.001202
+D epoch 1 update 80: det 5.342, pose 0.000938
+D epoch 1 update 120: det 7.395, pose 0.001196
+D epoch 1 update 160: det 5.471, pose 0.001328
+D epoch 1: full DA-val box AP 0.08970, train 128.5s
+D epoch 2 update 200: det 4.981, pose 0.000754
+D epoch 2 update 240: det 5.151, pose 0.000997
+D epoch 2 update 280: det 7.181, pose 0.000698
+D epoch 2 update 320: det 6.526, pose 0.001100
+D epoch 2 update 360: det 5.882, pose 0.000932
+D epoch 2: full DA-val box AP 0.09437, train 110.5s
+E: 219 archived tensors, 35 fresh tensors, 192 updates per epoch
+E epoch 1 update 1: det 4.526, pose 0.001202
+E epoch 1 update 40: det 5.266, pose 0.001203
+E epoch 1 update 80: det 5.261, pose 0.000937
+E epoch 1 update 120: det 7.601, pose 0.001196
+E epoch 1 update 160: det 5.837, pose 0.001325
+E epoch 1: full DA-val box AP 0.09180, train 108.0s
+E epoch 2 update 200: det 5.065, pose 0.000752
+E epoch 2 update 240: det 5.280, pose 0.000997
+E epoch 2 update 280: det 7.478, pose 0.000697
+E epoch 2 update 320: det 6.307, pose 0.001099
+E epoch 2 update 360: det 6.480, pose 0.000931
+E epoch 2: full DA-val box AP 0.09834, train 109.2s
+A: 208 archived tensors, 0 fresh tensors, 192 updates per epoch
+A epoch 1 update 1: det 4.523, pose 0.001202
+A epoch 1 update 40: det 5.293, pose 0.001202
+A epoch 1 update 80: det 5.462, pose 0.000939
+A epoch 1 update 120: det 7.553, pose 0.001198
+A epoch 1 update 160: det 5.788, pose 0.001325
+A epoch 1: full DA-val box AP 0.09723, train 107.2s
+A epoch 2 update 200: det 4.937, pose 0.000753
+A epoch 2 update 240: det 5.256, pose 0.000999
+A epoch 2 update 280: det 7.486, pose 0.000698
+A epoch 2 update 320: det 6.363, pose 0.001099
+A epoch 2 update 360: det 6.240, pose 0.000928
+A epoch 2: full DA-val box AP 0.09832, train 106.1s
+B: 219 archived tensors, 20 fresh tensors, 192 updates per epoch
+B epoch 1 update 1: det 4.523, pose 0.001202
+B epoch 1 update 40: det 5.256, pose 0.001204
+B epoch 1 update 80: det 5.275, pose 0.000938
+B epoch 1 update 120: det 7.386, pose 0.001198
+B epoch 1 update 160: det 5.647, pose 0.001329
+B epoch 1: full DA-val box AP 0.10080, train 105.9s
+B epoch 2 update 200: det 4.880, pose 0.000751
+B epoch 2 update 240: det 5.267, pose 0.000997
+B epoch 2 update 280: det 7.260, pose 0.000696
+B epoch 2 update 320: det 6.479, pose 0.001098
+B epoch 2 update 360: det 6.146, pose 0.000930
+B epoch 2: full DA-val box AP 0.09672, train 106.2s
+C: 219 archived tensors, 35 fresh tensors, 192 updates per epoch
+C epoch 1 update 1: det 4.526, pose 0.001202
+C epoch 1 update 40: det 5.274, pose 0.001200
+C epoch 1 update 80: det 5.285, pose 0.000939
+C epoch 1 update 120: det 7.447, pose 0.001196
+C epoch 1 update 160: det 5.548, pose 0.001323
+C epoch 1: full DA-val box AP 0.09012, train 108.4s
+C epoch 2 update 200: det 4.952, pose 0.000750
+C epoch 2 update 240: det 5.244, pose 0.000997
+C epoch 2 update 280: det 7.161, pose 0.000696
+C epoch 2 update 320: det 6.327, pose 0.001099
+C epoch 2 update 360: det 6.121, pose 0.000932
+C epoch 2: full DA-val box AP 0.09940, train 108.3s

@@ -1,0 +1,786 @@
+[14:51:02] process start pid=1 argv=[] python=3.12.3 cwd=/workspace
+[14:51:06] UNCAUGHT EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/run_mixed_precision.py", line 70, in <module>
+    from evaluate import summarise                                 # test metrics of the cross-view report (unchanged)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: cannot import name 'summarise' from 'evaluate' (/workspace/scripts/evaluate.py)
+[14:52:36] process start pid=1 argv=[] python=3.12.3 cwd=/workspace
+[14:52:40] === run_mixed_precision.py (no arguments -> --mode all) | cwd /workspace | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[14:53:49] [train] smoke_E_fp32 ep0 frozen loss=4.0247 val_loss=2.2052 valF1=0.3966 gn=15.947 skipped=0 scale=None 74 img/s peak=3202MB 25.9s
+[14:53:55] [train] smoke_E_fp32 DONE best ep0 valF1=0.3966 tau=0.1740 skipped=0 49s
+[15:00:17] process start pid=1 argv=[] python=3.12.3 cwd=/workspace
+[15:00:20] === run_mixed_precision.py (no arguments -> --mode all) | cwd /workspace | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[15:01:09] [train] smoke_E_fp32 ep0 frozen loss=4.0247 val_loss=2.2052 valF1=0.3966 gn=15.947 skipped=0 scale=None 60 img/s peak=3202MB 32.1s
+[15:01:18] [train] smoke_E_fp32 DONE best ep0 valF1=0.3966 tau=0.1740 skipped=0 48s
+[15:01:28] [train] smoke_E_amp_fp16 ep0 frozen loss=6.0749 val_loss=2.2936 valF1=0.3671 gn=17.472 skipped=4 scale=4096.0 460 img/s peak=2147MB 4.2s
+[15:01:37] [train] smoke_E_amp_fp16 DONE best ep0 valF1=0.3671 tau=0.1754 skipped=4 16s
+[15:01:59] [train] smoke_E_amp_bf16 ep0 frozen loss=4.0263 val_loss=2.2045 valF1=0.3966 gn=15.951 skipped=0 scale=None 389 img/s peak=2148MB 4.9s
+[15:02:13] [train] smoke_E_amp_bf16 DONE best ep0 valF1=0.3966 tau=0.1762 skipped=0 32s
+[15:02:58] [train] smoke_D_fp32 ep0 frozen loss=3.5602 val_loss=1.6137 valF1=0.5497 gn=15.455 skipped=0 scale=None 160 img/s peak=2999MB 12.0s
+[15:03:06] [train] smoke_D_fp32 DONE best ep0 valF1=0.5497 tau=0.2345 skipped=0 37s
+[15:03:32] [train] smoke_D_amp_fp16 ep0 frozen loss=5.7074 val_loss=1.7499 valF1=0.5188 gn=17.161 skipped=4 scale=4096.0 155 img/s peak=2093MB 12.4s
+[15:04:14] [train] smoke_D_amp_fp16 DONE best ep0 valF1=0.5188 tau=0.2140 skipped=4 58s
+[15:04:55] [train] smoke_D_amp_bf16 ep0 frozen loss=3.5616 val_loss=1.6157 valF1=0.5514 gn=15.470 skipped=0 scale=None 215 img/s peak=2092MB 8.9s
+[15:05:03] [train] smoke_D_amp_bf16 DONE best ep0 valF1=0.5514 tau=0.2350 skipped=0 32s
+[15:05:34] [smoke] PASS -> results/mixed_precision/smoke/smoke_report.json
+[15:05:42] [eval] r2_D_s123 close_val n=1527 6s
+[15:06:17] [eval] r2_D_s123 close_test n=3055 24s
+[15:07:06] [eval] r2_D_s123 drone_test n=12278 45s
+[15:07:27] [eval] r2_E_s123 close_val n=1527 12s
+[15:07:44] [eval] r2_E_s123 close_test n=3055 15s
+[15:08:37] [eval] r2_E_s123 drone_test n=12278 50s
+[15:09:27] [train] P0_E_fp32_s123 ep0 frozen loss=2.3207 val_loss=1.2678 valF1=0.6018 gn=5.969 skipped=0 scale=None 208 img/s peak=3001MB 38.4s
+[15:10:09] [train] P0_E_fp32_s123 ep1 frozen loss=1.5612 val_loss=1.1604 valF1=0.6501 gn=2.448 skipped=0 scale=None 247 img/s peak=3001MB 32.3s
+[15:10:48] [train] P0_E_fp32_s123 ep2 unfrozen loss=1.3775 val_loss=0.7125 valF1=0.8171 gn=8.244 skipped=0 scale=None 299 img/s peak=3496MB 26.7s
+[15:11:21] [train] P0_E_fp32_s123 ep3 unfrozen loss=1.1915 val_loss=0.6122 valF1=0.8661 gn=7.117 skipped=0 scale=None 290 img/s peak=3495MB 27.5s
+[15:11:56] [train] P0_E_fp32_s123 ep4 unfrozen loss=1.1125 val_loss=0.5258 valF1=0.8935 gn=6.736 skipped=0 scale=None 275 img/s peak=3496MB 29.1s
+[15:12:33] [train] P0_E_fp32_s123 ep5 unfrozen loss=1.0597 val_loss=0.5979 valF1=0.8582 gn=6.581 skipped=0 scale=None 301 img/s peak=3495MB 26.6s
+[15:13:03] [train] P0_E_fp32_s123 ep6 unfrozen loss=1.0249 val_loss=0.5339 valF1=0.8904 gn=6.499 skipped=0 scale=None 327 img/s peak=3496MB 24.5s
+[15:13:35] [train] P0_E_fp32_s123 ep7 unfrozen loss=0.9983 val_loss=0.4680 valF1=0.9101 gn=6.393 skipped=0 scale=None 330 img/s peak=3496MB 24.3s
+[15:14:06] [train] P0_E_fp32_s123 ep8 unfrozen loss=0.9704 val_loss=0.4695 valF1=0.9162 gn=6.087 skipped=0 scale=None 325 img/s peak=3495MB 24.6s
+[15:14:37] [train] P0_E_fp32_s123 ep9 unfrozen loss=0.9682 val_loss=0.4754 valF1=0.9183 gn=6.379 skipped=0 scale=None 331 img/s peak=3495MB 24.2s
+[15:15:08] [train] P0_E_fp32_s123 ep10 unfrozen loss=0.9478 val_loss=0.4792 valF1=0.9213 gn=5.914 skipped=0 scale=None 323 img/s peak=3495MB 24.8s
+[15:15:38] [train] P0_E_fp32_s123 ep11 unfrozen loss=0.9516 val_loss=0.4707 valF1=0.9228 gn=6.139 skipped=0 scale=None 324 img/s peak=3495MB 24.7s
+[15:15:45] [train] P0_E_fp32_s123 DONE best ep11 valF1=0.9228 tau=0.6257 skipped=0 425s
+[15:16:20] [train] P1_E_amp_fp16_s123 ep0 frozen loss=2.8320 val_loss=1.2912 valF1=0.5975 gn=5.999 skipped=4 scale=4096.0 359 img/s peak=2091MB 22.3s
+[15:16:39] [train] P1_E_amp_fp16_s123 ep1 frozen loss=1.5687 val_loss=1.1745 valF1=0.6435 gn=2.463 skipped=0 scale=4096.0 740 img/s peak=2091MB 10.8s
+[15:17:00] [train] P1_E_amp_fp16_s123 ep2 unfrozen loss=1.3789 val_loss=0.7142 valF1=0.8163 gn=8.230 skipped=0 scale=4096.0 546 img/s peak=2369MB 14.7s
+[15:17:18] [train] P1_E_amp_fp16_s123 ep3 unfrozen loss=1.1902 val_loss=0.6047 valF1=0.8637 gn=7.095 skipped=0 scale=4096.0 800 img/s peak=2368MB 10.0s
+[15:17:36] [train] P1_E_amp_fp16_s123 ep4 unfrozen loss=1.1119 val_loss=0.5253 valF1=0.8986 gn=6.756 skipped=0 scale=4096.0 808 img/s peak=2368MB 9.9s
+[15:17:52] [train] P1_E_amp_fp16_s123 ep5 unfrozen loss=1.0598 val_loss=0.6018 valF1=0.8601 gn=6.594 skipped=0 scale=4096.0 668 img/s peak=2368MB 12.0s
+[15:18:08] [train] P1_E_amp_fp16_s123 ep6 unfrozen loss=1.0230 val_loss=0.5301 valF1=0.8901 gn=6.495 skipped=0 scale=4096.0 619 img/s peak=2368MB 12.9s
+[15:18:24] [train] P1_E_amp_fp16_s123 ep7 unfrozen loss=0.9980 val_loss=0.4698 valF1=0.9169 gn=6.437 skipped=0 scale=4096.0 620 img/s peak=2368MB 12.9s
+[15:18:41] [train] P1_E_amp_fp16_s123 ep8 unfrozen loss=0.9700 val_loss=0.4714 valF1=0.9126 gn=6.091 skipped=0 scale=4096.0 603 img/s peak=2368MB 13.3s
+[15:18:57] [train] P1_E_amp_fp16_s123 ep9 unfrozen loss=0.9674 val_loss=0.4766 valF1=0.9157 gn=6.362 skipped=0 scale=4096.0 606 img/s peak=2368MB 13.2s
+[15:19:13] [train] P1_E_amp_fp16_s123 ep10 unfrozen loss=0.9473 val_loss=0.4801 valF1=0.9199 gn=5.945 skipped=0 scale=4096.0 628 img/s peak=2368MB 12.7s
+[15:19:29] [train] P1_E_amp_fp16_s123 ep11 unfrozen loss=0.9510 val_loss=0.4714 valF1=0.9211 gn=6.162 skipped=0 scale=4096.0 645 img/s peak=2368MB 12.4s
+[15:19:44] [train] P1_E_amp_fp16_s123 DONE best ep11 valF1=0.9211 tau=0.6354 skipped=4 229s
+[15:20:16] [train] P2_E_amp_bf16_s123 ep0 frozen loss=2.3211 val_loss=1.2702 valF1=0.6027 gn=5.976 skipped=0 scale=None 377 img/s peak=2092MB 21.2s
+[15:20:29] [train] P2_E_amp_bf16_s123 ep1 frozen loss=1.5611 val_loss=1.1613 valF1=0.6505 gn=2.448 skipped=0 scale=None 843 img/s peak=2092MB 9.5s
+[15:20:54] [train] P2_E_amp_bf16_s123 ep2 unfrozen loss=1.3771 val_loss=0.7148 valF1=0.8165 gn=8.234 skipped=0 scale=None 382 img/s peak=2371MB 20.9s
+[15:21:11] [train] P2_E_amp_bf16_s123 ep3 unfrozen loss=1.1917 val_loss=0.6126 valF1=0.8627 gn=7.119 skipped=0 scale=None 603 img/s peak=2369MB 13.3s
+[15:21:26] [train] P2_E_amp_bf16_s123 ep4 unfrozen loss=1.1127 val_loss=0.5272 valF1=0.8933 gn=6.740 skipped=0 scale=None 657 img/s peak=2369MB 12.2s
+[15:21:42] [train] P2_E_amp_bf16_s123 ep5 unfrozen loss=1.0598 val_loss=0.5968 valF1=0.8549 gn=6.585 skipped=0 scale=None 649 img/s peak=2369MB 12.3s
+[15:21:58] [train] P2_E_amp_bf16_s123 ep6 unfrozen loss=1.0248 val_loss=0.5336 valF1=0.8893 gn=6.507 skipped=0 scale=None 618 img/s peak=2369MB 12.9s
+[15:22:14] [train] P2_E_amp_bf16_s123 ep7 unfrozen loss=0.9981 val_loss=0.4680 valF1=0.9136 gn=6.387 skipped=0 scale=None 603 img/s peak=2369MB 13.3s
+[15:22:41] [train] P2_E_amp_bf16_s123 ep8 unfrozen loss=0.9704 val_loss=0.4693 valF1=0.9162 gn=6.086 skipped=0 scale=None 389 img/s peak=2369MB 20.6s
+[15:22:56] [train] P2_E_amp_bf16_s123 ep9 unfrozen loss=0.9678 val_loss=0.4751 valF1=0.9169 gn=6.367 skipped=0 scale=None 653 img/s peak=2369MB 12.2s
+[15:23:13] [train] P2_E_amp_bf16_s123 ep10 unfrozen loss=0.9477 val_loss=0.4792 valF1=0.9213 gn=5.926 skipped=0 scale=None 630 img/s peak=2369MB 12.7s
+[15:23:29] [train] P2_E_amp_bf16_s123 ep11 unfrozen loss=0.9516 val_loss=0.4707 valF1=0.9218 gn=6.147 skipped=0 scale=None 619 img/s peak=2369MB 12.9s
+[15:23:37] [train] P2_E_amp_bf16_s123 DONE best ep11 valF1=0.9218 tau=0.6314 skipped=0 228s
+[15:24:11] [train] P3_D_fp32_s123 ep0 frozen loss=1.7460 val_loss=0.8498 valF1=0.7808 gn=5.228 skipped=0 scale=None 299 img/s peak=2998MB 26.8s
+[15:24:42] [train] P3_D_fp32_s123 ep1 frozen loss=1.0062 val_loss=0.7856 valF1=0.8121 gn=1.356 skipped=0 scale=None 296 img/s peak=2998MB 27.0s
+[15:25:12] [train] P3_D_fp32_s123 ep2 unfrozen loss=0.9075 val_loss=0.6949 valF1=0.8340 gn=3.955 skipped=0 scale=None 318 img/s peak=3495MB 25.2s
+[15:25:41] [train] P3_D_fp32_s123 ep3 unfrozen loss=0.7935 val_loss=0.4888 valF1=0.9112 gn=2.325 skipped=0 scale=None 323 img/s peak=3495MB 24.8s
+[15:26:11] [train] P3_D_fp32_s123 ep4 unfrozen loss=0.7536 val_loss=0.4453 valF1=0.9376 gn=1.806 skipped=0 scale=None 321 img/s peak=3495MB 25.0s
+[15:26:41] [train] P3_D_fp32_s123 ep5 unfrozen loss=0.7328 val_loss=0.4406 valF1=0.9446 gn=1.705 skipped=0 scale=None 318 img/s peak=3495MB 25.2s
+[15:27:10] [train] P3_D_fp32_s123 ep6 unfrozen loss=0.7051 val_loss=0.4295 valF1=0.9421 gn=1.290 skipped=0 scale=None 325 img/s peak=3495MB 24.6s
+[15:27:39] [train] P3_D_fp32_s123 ep7 unfrozen loss=0.6935 val_loss=0.4108 valF1=0.9555 gn=1.005 skipped=0 scale=None 323 img/s peak=3495MB 24.7s
+[15:28:09] [train] P3_D_fp32_s123 ep8 unfrozen loss=0.6842 val_loss=0.4018 valF1=0.9534 gn=1.102 skipped=0 scale=None 322 img/s peak=3495MB 24.9s
+[15:28:38] [train] P3_D_fp32_s123 ep9 unfrozen loss=0.6795 val_loss=0.4043 valF1=0.9563 gn=0.981 skipped=0 scale=None 330 img/s peak=3495MB 24.2s
+[15:29:09] [train] P3_D_fp32_s123 ep10 unfrozen loss=0.6731 val_loss=0.4012 valF1=0.9574 gn=0.911 skipped=0 scale=None 329 img/s peak=3495MB 24.3s
+[15:29:38] [train] P3_D_fp32_s123 ep11 unfrozen loss=0.6731 val_loss=0.3993 valF1=0.9572 gn=0.791 skipped=0 scale=None 327 img/s peak=3495MB 24.5s
+[15:29:45] [train] P3_D_fp32_s123 DONE best ep10 valF1=0.9574 tau=0.8197 skipped=0 365s
+[15:30:15] [train] P4_D_amp_fp16_s123 ep0 frozen loss=2.2798 val_loss=0.8658 valF1=0.7807 gn=5.245 skipped=4 scale=4096.0 359 img/s peak=2092MB 22.3s
+[15:30:44] [train] P4_D_amp_fp16_s123 ep1 frozen loss=1.0105 val_loss=0.7919 valF1=0.8021 gn=1.394 skipped=0 scale=4096.0 419 img/s peak=2092MB 19.1s
+[15:31:10] [train] P4_D_amp_fp16_s123 ep2 unfrozen loss=0.9093 val_loss=0.6888 valF1=0.8342 gn=3.990 skipped=0 scale=4096.0 380 img/s peak=2368MB 21.0s
+[15:31:25] [train] P4_D_amp_fp16_s123 ep3 unfrozen loss=0.7935 val_loss=0.4851 valF1=0.9166 gn=2.334 skipped=0 scale=4096.0 658 img/s peak=2366MB 12.2s
+[15:31:41] [train] P4_D_amp_fp16_s123 ep4 unfrozen loss=0.7532 val_loss=0.4397 valF1=0.9387 gn=1.848 skipped=0 scale=4096.0 632 img/s peak=2366MB 12.7s
+[15:31:57] [train] P4_D_amp_fp16_s123 ep5 unfrozen loss=0.7320 val_loss=0.4409 valF1=0.9472 gn=1.661 skipped=0 scale=4096.0 649 img/s peak=2366MB 12.3s
+[15:32:13] [train] P4_D_amp_fp16_s123 ep6 unfrozen loss=0.7046 val_loss=0.4236 valF1=0.9442 gn=1.287 skipped=0 scale=4096.0 628 img/s peak=2366MB 12.7s
+[15:32:29] [train] P4_D_amp_fp16_s123 ep7 unfrozen loss=0.6926 val_loss=0.4098 valF1=0.9570 gn=0.986 skipped=0 scale=4096.0 649 img/s peak=2366MB 12.3s
+[15:32:44] [train] P4_D_amp_fp16_s123 ep8 unfrozen loss=0.6835 val_loss=0.4007 valF1=0.9548 gn=1.094 skipped=0 scale=4096.0 653 img/s peak=2366MB 12.3s
+[15:32:59] [train] P4_D_amp_fp16_s123 ep9 unfrozen loss=0.6788 val_loss=0.4031 valF1=0.9613 gn=0.986 skipped=0 scale=4096.0 658 img/s peak=2366MB 12.2s
+[15:33:25] [train] P4_D_amp_fp16_s123 ep10 unfrozen loss=0.6723 val_loss=0.4003 valF1=0.9571 gn=0.887 skipped=0 scale=4096.0 374 img/s peak=2366MB 21.4s
+[15:33:42] [train] P4_D_amp_fp16_s123 ep11 unfrozen loss=0.6725 val_loss=0.3986 valF1=0.9573 gn=0.805 skipped=0 scale=4096.0 598 img/s peak=2366MB 13.4s
+[15:33:47] [train] P4_D_amp_fp16_s123 DONE best ep9 valF1=0.9613 tau=0.8062 skipped=4 240s
+[15:34:22] [train] P5_D_amp_bf16_s123 ep0 frozen loss=1.7466 val_loss=0.8504 valF1=0.7789 gn=5.234 skipped=0 scale=None 384 img/s peak=2090MB 20.8s
+[15:34:39] [train] P5_D_amp_bf16_s123 ep1 frozen loss=1.0062 val_loss=0.7858 valF1=0.8097 gn=1.355 skipped=0 scale=None 888 img/s peak=2089MB 9.0s
+[15:35:02] [train] P5_D_amp_bf16_s123 ep2 unfrozen loss=0.9080 val_loss=0.7019 valF1=0.8312 gn=3.962 skipped=0 scale=None 544 img/s peak=2371MB 14.7s
+[15:35:22] [train] P5_D_amp_bf16_s123 ep3 unfrozen loss=0.7943 val_loss=0.4974 valF1=0.9073 gn=2.366 skipped=0 scale=None 813 img/s peak=2367MB 9.8s
+[15:35:38] [train] P5_D_amp_bf16_s123 ep4 unfrozen loss=0.7544 val_loss=0.4459 valF1=0.9376 gn=1.846 skipped=0 scale=None 780 img/s peak=2367MB 10.3s
+[15:35:54] [train] P5_D_amp_bf16_s123 ep5 unfrozen loss=0.7332 val_loss=0.4427 valF1=0.9424 gn=1.694 skipped=0 scale=None 658 img/s peak=2367MB 12.2s
+[15:36:10] [train] P5_D_amp_bf16_s123 ep6 unfrozen loss=0.7052 val_loss=0.4273 valF1=0.9435 gn=1.268 skipped=0 scale=None 644 img/s peak=2367MB 12.4s
+[15:36:27] [train] P5_D_amp_bf16_s123 ep7 unfrozen loss=0.6935 val_loss=0.4100 valF1=0.9587 gn=1.012 skipped=0 scale=None 622 img/s peak=2367MB 12.9s
+[15:36:43] [train] P5_D_amp_bf16_s123 ep8 unfrozen loss=0.6842 val_loss=0.4019 valF1=0.9519 gn=1.108 skipped=0 scale=None 624 img/s peak=2367MB 12.8s
+[15:36:59] [train] P5_D_amp_bf16_s123 ep9 unfrozen loss=0.6795 val_loss=0.4041 valF1=0.9578 gn=0.988 skipped=0 scale=None 632 img/s peak=2367MB 12.7s
+[15:37:15] [train] P5_D_amp_bf16_s123 ep10 unfrozen loss=0.6731 val_loss=0.4010 valF1=0.9574 gn=0.911 skipped=0 scale=None 585 img/s peak=2367MB 13.7s
+[15:37:31] [train] P5_D_amp_bf16_s123 ep11 unfrozen loss=0.6732 val_loss=0.3993 valF1=0.9574 gn=0.794 skipped=0 scale=None 635 img/s peak=2367MB 12.6s
+[15:37:47] [train] P5_D_amp_bf16_s123 DONE best ep7 valF1=0.9587 tau=0.7824 skipped=0 228s
+[15:38:29] [train] P0_E_fp32_s42 ep0 frozen loss=2.2662 val_loss=1.3536 valF1=0.5973 gn=5.761 skipped=0 scale=None 275 img/s peak=2997MB 29.1s
+[15:39:02] [train] P0_E_fp32_s42 ep1 frozen loss=1.5661 val_loss=1.1267 valF1=0.6633 gn=2.452 skipped=0 scale=None 287 img/s peak=2997MB 27.8s
+[15:39:40] [train] P0_E_fp32_s42 ep2 unfrozen loss=1.3910 val_loss=0.7340 valF1=0.7939 gn=8.463 skipped=0 scale=None 285 img/s peak=3496MB 28.1s
+[15:40:10] [train] P0_E_fp32_s42 ep3 unfrozen loss=1.1792 val_loss=0.6218 valF1=0.8463 gn=7.234 skipped=0 scale=None 327 img/s peak=3496MB 24.5s
+[15:40:41] [train] P0_E_fp32_s42 ep4 unfrozen loss=1.1132 val_loss=0.5024 valF1=0.9021 gn=6.805 skipped=0 scale=None 322 img/s peak=3496MB 24.8s
+[15:41:11] [train] P0_E_fp32_s42 ep5 unfrozen loss=1.0661 val_loss=0.5313 valF1=0.8933 gn=6.627 skipped=0 scale=None 316 img/s peak=3496MB 25.4s
+[15:41:41] [train] P0_E_fp32_s42 ep6 unfrozen loss=1.0235 val_loss=0.5046 valF1=0.9036 gn=6.612 skipped=0 scale=None 322 img/s peak=3496MB 24.9s
+[15:42:13] [train] P0_E_fp32_s42 ep7 unfrozen loss=0.9946 val_loss=0.5088 valF1=0.8972 gn=6.396 skipped=0 scale=None 315 img/s peak=3496MB 25.4s
+[15:42:44] [train] P0_E_fp32_s42 ep8 unfrozen loss=0.9817 val_loss=0.4882 valF1=0.9138 gn=6.422 skipped=0 scale=None 345 img/s peak=3496MB 23.2s
+[15:43:16] [train] P0_E_fp32_s42 ep9 unfrozen loss=0.9651 val_loss=0.4752 valF1=0.9184 gn=6.203 skipped=0 scale=None 316 img/s peak=3496MB 25.3s
+[15:43:47] [train] P0_E_fp32_s42 ep10 unfrozen loss=0.9533 val_loss=0.4856 valF1=0.9148 gn=6.248 skipped=0 scale=None 308 img/s peak=3496MB 26.0s
+[15:44:17] [train] P0_E_fp32_s42 ep11 unfrozen loss=0.9475 val_loss=0.4859 valF1=0.9164 gn=6.090 skipped=0 scale=None 315 img/s peak=3496MB 25.4s
+[15:44:26] [train] P0_E_fp32_s42 DONE best ep9 valF1=0.9184 tau=0.6063 skipped=0 387s
+[15:45:02] [train] P1_E_amp_fp16_s42 ep0 frozen loss=2.6660 val_loss=1.3726 valF1=0.5940 gn=5.832 skipped=3 scale=8192.0 341 img/s peak=2091MB 23.5s
+[15:45:29] [train] P1_E_amp_fp16_s42 ep1 frozen loss=1.5728 val_loss=1.1401 valF1=0.6531 gn=2.450 skipped=0 scale=8192.0 431 img/s peak=2091MB 18.6s
+[15:45:47] [train] P1_E_amp_fp16_s42 ep2 unfrozen loss=1.3924 val_loss=0.7330 valF1=0.7967 gn=8.415 skipped=0 scale=8192.0 568 img/s peak=2369MB 14.1s
+[15:46:05] [train] P1_E_amp_fp16_s42 ep3 unfrozen loss=1.1781 val_loss=0.6246 valF1=0.8416 gn=7.217 skipped=0 scale=8192.0 577 img/s peak=2369MB 13.9s
+[15:46:22] [train] P1_E_amp_fp16_s42 ep4 unfrozen loss=1.1120 val_loss=0.5038 valF1=0.8976 gn=6.783 skipped=0 scale=8192.0 601 img/s peak=2369MB 13.3s
+[15:46:53] [train] P1_E_amp_fp16_s42 ep5 unfrozen loss=1.0651 val_loss=0.5271 valF1=0.8911 gn=6.619 skipped=0 scale=8192.0 347 img/s peak=2369MB 23.1s
+[15:47:10] [train] P1_E_amp_fp16_s42 ep6 unfrozen loss=1.0236 val_loss=0.5019 valF1=0.9053 gn=6.586 skipped=0 scale=8192.0 564 img/s peak=2369MB 14.2s
+[15:47:28] [train] P1_E_amp_fp16_s42 ep7 unfrozen loss=0.9943 val_loss=0.5059 valF1=0.8978 gn=6.411 skipped=0 scale=8192.0 571 img/s peak=2369MB 14.0s
+[15:47:56] [train] P1_E_amp_fp16_s42 ep8 unfrozen loss=0.9821 val_loss=0.4854 valF1=0.9160 gn=6.441 skipped=0 scale=8192.0 357 img/s peak=2369MB 22.4s
+[15:48:13] [train] P1_E_amp_fp16_s42 ep9 unfrozen loss=0.9649 val_loss=0.4727 valF1=0.9184 gn=6.206 skipped=0 scale=8192.0 575 img/s peak=2369MB 13.9s
+[15:48:43] [train] P1_E_amp_fp16_s42 ep10 unfrozen loss=0.9536 val_loss=0.4832 valF1=0.9157 gn=6.235 skipped=0 scale=8192.0 390 img/s peak=2369MB 20.5s
+[15:49:11] [train] P1_E_amp_fp16_s42 ep11 unfrozen loss=0.9477 val_loss=0.4834 valF1=0.9168 gn=6.108 skipped=0 scale=8192.0 327 img/s peak=2369MB 24.4s
+[15:49:19] [train] P1_E_amp_fp16_s42 DONE best ep9 valF1=0.9184 tau=0.6043 skipped=3 283s
+[15:49:39] [train] P2_E_amp_bf16_s42 ep0 frozen loss=2.2663 val_loss=1.3509 valF1=0.5951 gn=5.763 skipped=0 scale=None 714 img/s peak=2092MB 11.2s
+[15:50:08] [train] P2_E_amp_bf16_s42 ep1 frozen loss=1.5665 val_loss=1.1260 valF1=0.6624 gn=2.452 skipped=0 scale=None 393 img/s peak=2092MB 20.4s
+[15:50:25] [train] P2_E_amp_bf16_s42 ep2 unfrozen loss=1.3907 val_loss=0.7348 valF1=0.7924 gn=8.446 skipped=0 scale=None 592 img/s peak=2370MB 13.5s
+[15:50:42] [train] P2_E_amp_bf16_s42 ep3 unfrozen loss=1.1793 val_loss=0.6236 valF1=0.8455 gn=7.237 skipped=0 scale=None 588 img/s peak=2368MB 13.6s
+[15:50:59] [train] P2_E_amp_bf16_s42 ep4 unfrozen loss=1.1135 val_loss=0.5043 valF1=0.8992 gn=6.811 skipped=0 scale=None 612 img/s peak=2368MB 13.1s
+[15:51:28] [train] P2_E_amp_bf16_s42 ep5 unfrozen loss=1.0664 val_loss=0.5331 valF1=0.8931 gn=6.633 skipped=0 scale=None 422 img/s peak=2368MB 19.0s
+[15:51:44] [train] P2_E_amp_bf16_s42 ep6 unfrozen loss=1.0235 val_loss=0.5054 valF1=0.8998 gn=6.605 skipped=0 scale=None 599 img/s peak=2368MB 13.4s
+[15:52:13] [train] P2_E_amp_bf16_s42 ep7 unfrozen loss=0.9946 val_loss=0.5095 valF1=0.8995 gn=6.395 skipped=0 scale=None 415 img/s peak=2368MB 19.3s
+[15:52:29] [train] P2_E_amp_bf16_s42 ep8 unfrozen loss=0.9818 val_loss=0.4880 valF1=0.9138 gn=6.428 skipped=0 scale=None 607 img/s peak=2368MB 13.2s
+[15:52:48] [train] P2_E_amp_bf16_s42 ep9 unfrozen loss=0.9653 val_loss=0.4754 valF1=0.9184 gn=6.206 skipped=0 scale=None 797 img/s peak=2368MB 10.0s
+[15:53:05] [train] P2_E_amp_bf16_s42 ep10 unfrozen loss=0.9536 val_loss=0.4858 valF1=0.9139 gn=6.246 skipped=0 scale=None 806 img/s peak=2368MB 9.9s
+[15:53:21] [train] P2_E_amp_bf16_s42 ep11 unfrozen loss=0.9479 val_loss=0.4860 valF1=0.9149 gn=6.092 skipped=0 scale=None 774 img/s peak=2368MB 10.3s
+[15:53:26] [train] P2_E_amp_bf16_s42 DONE best ep9 valF1=0.9184 tau=0.6050 skipped=0 244s
+[15:53:58] [train] P3_D_fp32_s42 ep0 frozen loss=1.7030 val_loss=0.9152 valF1=0.7503 gn=5.123 skipped=0 scale=None 295 img/s peak=2998MB 27.1s
+[15:54:36] [train] P3_D_fp32_s42 ep1 frozen loss=1.0170 val_loss=0.8007 valF1=0.7755 gn=1.456 skipped=0 scale=None 269 img/s peak=2998MB 29.8s
+[15:55:07] [train] P3_D_fp32_s42 ep2 unfrozen loss=0.9082 val_loss=0.5420 valF1=0.8830 gn=4.069 skipped=0 scale=None 327 img/s peak=3495MB 24.5s
+[15:55:38] [train] P3_D_fp32_s42 ep3 unfrozen loss=0.7952 val_loss=0.5892 valF1=0.8824 gn=2.313 skipped=0 scale=None 313 img/s peak=3494MB 25.6s
+[15:56:07] [train] P3_D_fp32_s42 ep4 unfrozen loss=0.7558 val_loss=0.4857 valF1=0.9261 gn=1.873 skipped=0 scale=None 320 img/s peak=3495MB 25.0s
+[15:56:37] [train] P3_D_fp32_s42 ep5 unfrozen loss=0.7267 val_loss=0.4262 valF1=0.9367 gn=1.599 skipped=0 scale=None 315 img/s peak=3494MB 25.4s
+[15:57:07] [train] P3_D_fp32_s42 ep6 unfrozen loss=0.7087 val_loss=0.4118 valF1=0.9427 gn=1.403 skipped=0 scale=None 309 img/s peak=3494MB 25.9s
+[15:57:37] [train] P3_D_fp32_s42 ep7 unfrozen loss=0.6940 val_loss=0.4072 valF1=0.9480 gn=1.030 skipped=0 scale=None 319 img/s peak=3494MB 25.1s
+[15:58:07] [train] P3_D_fp32_s42 ep8 unfrozen loss=0.6878 val_loss=0.4088 valF1=0.9452 gn=1.206 skipped=0 scale=None 317 img/s peak=3494MB 25.2s
+[15:58:36] [train] P3_D_fp32_s42 ep9 unfrozen loss=0.6790 val_loss=0.4051 valF1=0.9483 gn=0.988 skipped=0 scale=None 322 img/s peak=3495MB 24.9s
+[15:59:06] [train] P3_D_fp32_s42 ep10 unfrozen loss=0.6757 val_loss=0.4032 valF1=0.9502 gn=0.689 skipped=0 scale=None 313 img/s peak=3494MB 25.6s
+[15:59:36] [train] P3_D_fp32_s42 ep11 unfrozen loss=0.6736 val_loss=0.4032 valF1=0.9496 gn=0.818 skipped=0 scale=None 320 img/s peak=3494MB 25.0s
+[15:59:47] [train] P3_D_fp32_s42 DONE best ep10 valF1=0.9502 tau=0.8256 skipped=0 374s
+[16:00:21] [train] P4_D_amp_fp16_s42 ep0 frozen loss=2.2404 val_loss=0.9327 valF1=0.7454 gn=5.261 skipped=4 scale=4096.0 359 img/s peak=2090MB 22.3s
+[16:00:43] [train] P4_D_amp_fp16_s42 ep1 frozen loss=1.0218 val_loss=0.8073 valF1=0.7807 gn=1.463 skipped=0 scale=4096.0 514 img/s peak=2090MB 15.6s
+[16:01:02] [train] P4_D_amp_fp16_s42 ep2 unfrozen loss=0.9106 val_loss=0.5298 valF1=0.8901 gn=4.091 skipped=0 scale=4096.0 720 img/s peak=2367MB 11.1s
+[16:01:19] [train] P4_D_amp_fp16_s42 ep3 unfrozen loss=0.7958 val_loss=0.5808 valF1=0.8891 gn=2.306 skipped=0 scale=4096.0 644 img/s peak=2367MB 12.4s
+[16:01:36] [train] P4_D_amp_fp16_s42 ep4 unfrozen loss=0.7565 val_loss=0.4790 valF1=0.9266 gn=1.890 skipped=0 scale=4096.0 607 img/s peak=2367MB 13.2s
+[16:01:52] [train] P4_D_amp_fp16_s42 ep5 unfrozen loss=0.7271 val_loss=0.4291 valF1=0.9360 gn=1.570 skipped=0 scale=4096.0 622 img/s peak=2367MB 12.9s
+[16:02:09] [train] P4_D_amp_fp16_s42 ep6 unfrozen loss=0.7082 val_loss=0.4136 valF1=0.9422 gn=1.324 skipped=0 scale=4096.0 613 img/s peak=2367MB 13.0s
+[16:02:25] [train] P4_D_amp_fp16_s42 ep7 unfrozen loss=0.6938 val_loss=0.4078 valF1=0.9518 gn=1.026 skipped=0 scale=4096.0 601 img/s peak=2367MB 13.3s
+[16:02:53] [train] P4_D_amp_fp16_s42 ep8 unfrozen loss=0.6877 val_loss=0.4108 valF1=0.9421 gn=1.189 skipped=0 scale=4096.0 343 img/s peak=2367MB 23.3s
+[16:03:10] [train] P4_D_amp_fp16_s42 ep9 unfrozen loss=0.6786 val_loss=0.4071 valF1=0.9454 gn=0.972 skipped=0 scale=4096.0 615 img/s peak=2367MB 13.0s
+[16:03:27] [train] P4_D_amp_fp16_s42 ep10 unfrozen loss=0.6754 val_loss=0.4050 valF1=0.9487 gn=0.670 skipped=0 scale=4096.0 597 img/s peak=2367MB 13.4s
+[16:03:45] [train] P4_D_amp_fp16_s42 ep11 unfrozen loss=0.6735 val_loss=0.4045 valF1=0.9449 gn=0.838 skipped=0 scale=4096.0 774 img/s peak=2367MB 10.3s
+[16:03:51] [train] P4_D_amp_fp16_s42 DONE best ep7 valF1=0.9518 tau=0.7856 skipped=4 237s
+[16:04:14] [train] P5_D_amp_bf16_s42 ep0 frozen loss=1.7033 val_loss=0.9137 valF1=0.7546 gn=5.104 skipped=0 scale=None 512 img/s peak=2091MB 15.6s
+[16:04:34] [train] P5_D_amp_bf16_s42 ep1 frozen loss=1.0165 val_loss=0.8004 valF1=0.7724 gn=1.463 skipped=0 scale=None 835 img/s peak=2091MB 9.6s
+[16:04:55] [train] P5_D_amp_bf16_s42 ep2 unfrozen loss=0.9084 val_loss=0.5403 valF1=0.8792 gn=4.084 skipped=0 scale=None 537 img/s peak=2368MB 14.9s
+[16:05:21] [train] P5_D_amp_bf16_s42 ep3 unfrozen loss=0.7949 val_loss=0.5702 valF1=0.8923 gn=2.326 skipped=0 scale=None 368 img/s peak=2367MB 21.8s
+[16:05:38] [train] P5_D_amp_bf16_s42 ep4 unfrozen loss=0.7568 val_loss=0.4768 valF1=0.9267 gn=1.891 skipped=0 scale=None 614 img/s peak=2367MB 13.0s
+[16:05:54] [train] P5_D_amp_bf16_s42 ep5 unfrozen loss=0.7275 val_loss=0.4288 valF1=0.9347 gn=1.644 skipped=0 scale=None 619 img/s peak=2367MB 12.9s
+[16:06:11] [train] P5_D_amp_bf16_s42 ep6 unfrozen loss=0.7085 val_loss=0.4127 valF1=0.9407 gn=1.343 skipped=0 scale=None 625 img/s peak=2367MB 12.8s
+[16:06:37] [train] P5_D_amp_bf16_s42 ep7 unfrozen loss=0.6940 val_loss=0.4084 valF1=0.9488 gn=1.037 skipped=0 scale=None 362 img/s peak=2367MB 22.1s
+[16:06:54] [train] P5_D_amp_bf16_s42 ep8 unfrozen loss=0.6881 val_loss=0.4090 valF1=0.9452 gn=1.225 skipped=0 scale=None 619 img/s peak=2367MB 12.9s
+[16:07:10] [train] P5_D_amp_bf16_s42 ep9 unfrozen loss=0.6790 val_loss=0.4068 valF1=0.9500 gn=0.971 skipped=0 scale=None 646 img/s peak=2367MB 12.4s
+[16:07:26] [train] P5_D_amp_bf16_s42 ep10 unfrozen loss=0.6759 val_loss=0.4037 valF1=0.9481 gn=0.697 skipped=0 scale=None 619 img/s peak=2367MB 12.9s
+[16:07:52] [train] P5_D_amp_bf16_s42 ep11 unfrozen loss=0.6738 val_loss=0.4038 valF1=0.9466 gn=0.835 skipped=0 scale=None 356 img/s peak=2367MB 22.4s
+[16:07:59] [train] P5_D_amp_bf16_s42 DONE best ep9 valF1=0.9500 tau=0.8193 skipped=0 244s
+[16:08:42] [train] P0_E_fp32_s2026 ep0 frozen loss=2.4043 val_loss=1.2937 valF1=0.6042 gn=6.624 skipped=0 scale=None 263 img/s peak=2999MB 30.5s
+[16:09:14] [train] P0_E_fp32_s2026 ep1 frozen loss=1.5593 val_loss=1.1264 valF1=0.6504 gn=2.417 skipped=0 scale=None 340 img/s peak=2998MB 23.6s
+[16:09:49] [train] P0_E_fp32_s2026 ep2 unfrozen loss=1.3789 val_loss=0.7038 valF1=0.8114 gn=8.446 skipped=0 scale=None 325 img/s peak=3496MB 24.6s
+[16:10:20] [train] P0_E_fp32_s2026 ep3 unfrozen loss=1.1895 val_loss=0.5386 valF1=0.8743 gn=7.207 skipped=0 scale=None 326 img/s peak=3496MB 24.5s
+[16:10:51] [train] P0_E_fp32_s2026 ep4 unfrozen loss=1.1161 val_loss=0.5484 valF1=0.8802 gn=6.938 skipped=0 scale=None 316 img/s peak=3496MB 25.3s
+[16:11:21] [train] P0_E_fp32_s2026 ep5 unfrozen loss=1.0607 val_loss=0.5059 valF1=0.9027 gn=6.568 skipped=0 scale=None 318 img/s peak=3496MB 25.1s
+[16:11:52] [train] P0_E_fp32_s2026 ep6 unfrozen loss=1.0128 val_loss=0.5056 valF1=0.9003 gn=6.330 skipped=0 scale=None 314 img/s peak=3496MB 25.4s
+[16:12:22] [train] P0_E_fp32_s2026 ep7 unfrozen loss=1.0076 val_loss=0.4976 valF1=0.9026 gn=6.452 skipped=0 scale=None 319 img/s peak=3496MB 25.1s
+[16:12:52] [train] P0_E_fp32_s2026 ep8 unfrozen loss=0.9774 val_loss=0.4956 valF1=0.9039 gn=6.226 skipped=0 scale=None 317 img/s peak=3496MB 25.2s
+[16:13:22] [train] P0_E_fp32_s2026 ep9 unfrozen loss=0.9604 val_loss=0.5220 valF1=0.8919 gn=6.029 skipped=0 scale=None 315 img/s peak=3496MB 25.4s
+[16:13:51] [train] P0_E_fp32_s2026 ep10 unfrozen loss=0.9568 val_loss=0.4923 valF1=0.9116 gn=6.189 skipped=0 scale=None 320 img/s peak=3496MB 25.0s
+[16:14:22] [train] P0_E_fp32_s2026 ep11 unfrozen loss=0.9501 val_loss=0.4904 valF1=0.9112 gn=6.008 skipped=0 scale=None 317 img/s peak=3496MB 25.3s
+[16:14:31] [train] P0_E_fp32_s2026 DONE best ep10 valF1=0.9116 tau=0.6314 skipped=0 380s
+[16:15:08] [train] P1_E_amp_fp16_s2026 ep0 frozen loss=2.7971 val_loss=1.3145 valF1=0.5934 gn=6.671 skipped=3 scale=8192.0 314 img/s peak=2090MB 25.5s
+[16:15:34] [train] P1_E_amp_fp16_s2026 ep1 frozen loss=1.5655 val_loss=1.1398 valF1=0.6491 gn=2.430 skipped=0 scale=8192.0 420 img/s peak=2090MB 19.1s
+[16:15:52] [train] P1_E_amp_fp16_s2026 ep2 unfrozen loss=1.3810 val_loss=0.6997 valF1=0.8213 gn=8.445 skipped=0 scale=8192.0 567 img/s peak=2368MB 14.1s
+[16:16:09] [train] P1_E_amp_fp16_s2026 ep3 unfrozen loss=1.1890 val_loss=0.5382 valF1=0.8724 gn=7.209 skipped=0 scale=8192.0 606 img/s peak=2368MB 13.2s
+[16:16:26] [train] P1_E_amp_fp16_s2026 ep4 unfrozen loss=1.1154 val_loss=0.5455 valF1=0.8787 gn=6.898 skipped=0 scale=8192.0 611 img/s peak=2368MB 13.1s
+[16:16:53] [train] P1_E_amp_fp16_s2026 ep5 unfrozen loss=1.0600 val_loss=0.5000 valF1=0.9059 gn=6.546 skipped=0 scale=8192.0 347 img/s peak=2368MB 23.0s
+[16:17:10] [train] P1_E_amp_fp16_s2026 ep6 unfrozen loss=1.0117 val_loss=0.5078 valF1=0.9009 gn=6.304 skipped=0 scale=8192.0 590 img/s peak=2368MB 13.6s
+[16:17:27] [train] P1_E_amp_fp16_s2026 ep7 unfrozen loss=1.0071 val_loss=0.4967 valF1=0.9088 gn=6.428 skipped=0 scale=8192.0 608 img/s peak=2368MB 13.2s
+[16:17:55] [train] P1_E_amp_fp16_s2026 ep8 unfrozen loss=0.9767 val_loss=0.4937 valF1=0.9121 gn=6.228 skipped=0 scale=8192.0 342 img/s peak=2368MB 23.4s
+[16:18:12] [train] P1_E_amp_fp16_s2026 ep9 unfrozen loss=0.9592 val_loss=0.5195 valF1=0.8944 gn=6.027 skipped=0 scale=8192.0 613 img/s peak=2368MB 13.1s
+[16:18:30] [train] P1_E_amp_fp16_s2026 ep10 unfrozen loss=0.9557 val_loss=0.4914 valF1=0.9131 gn=6.180 skipped=0 scale=8192.0 722 img/s peak=2368MB 11.1s
+[16:18:48] [train] P1_E_amp_fp16_s2026 ep11 unfrozen loss=0.9500 val_loss=0.4895 valF1=0.9120 gn=6.026 skipped=0 scale=8192.0 794 img/s peak=2368MB 10.1s
+[16:18:53] [train] P1_E_amp_fp16_s2026 DONE best ep10 valF1=0.9131 tau=0.6290 skipped=3 254s
+[16:19:19] [train] P2_E_amp_bf16_s2026 ep0 frozen loss=2.4044 val_loss=1.2941 valF1=0.6021 gn=6.628 skipped=0 scale=None 433 img/s peak=2092MB 18.5s
+[16:19:41] [train] P2_E_amp_bf16_s2026 ep1 frozen loss=1.5597 val_loss=1.1281 valF1=0.6481 gn=2.417 skipped=0 scale=None 603 img/s peak=2092MB 13.3s
+[16:20:08] [train] P2_E_amp_bf16_s2026 ep2 unfrozen loss=1.3789 val_loss=0.7002 valF1=0.8147 gn=8.434 skipped=0 scale=None 386 img/s peak=2369MB 20.7s
+[16:20:24] [train] P2_E_amp_bf16_s2026 ep3 unfrozen loss=1.1900 val_loss=0.5388 valF1=0.8713 gn=7.214 skipped=0 scale=None 623 img/s peak=2368MB 12.8s
+[16:20:41] [train] P2_E_amp_bf16_s2026 ep4 unfrozen loss=1.1161 val_loss=0.5462 valF1=0.8790 gn=6.935 skipped=0 scale=None 631 img/s peak=2368MB 12.7s
+[16:20:57] [train] P2_E_amp_bf16_s2026 ep5 unfrozen loss=1.0609 val_loss=0.5053 valF1=0.9027 gn=6.564 skipped=0 scale=None 632 img/s peak=2368MB 12.7s
+[16:21:23] [train] P2_E_amp_bf16_s2026 ep6 unfrozen loss=1.0130 val_loss=0.5073 valF1=0.8993 gn=6.338 skipped=0 scale=None 403 img/s peak=2368MB 19.8s
+[16:21:39] [train] P2_E_amp_bf16_s2026 ep7 unfrozen loss=1.0079 val_loss=0.4977 valF1=0.9000 gn=6.453 skipped=0 scale=None 630 img/s peak=2368MB 12.7s
+[16:21:54] [train] P2_E_amp_bf16_s2026 ep8 unfrozen loss=0.9775 val_loss=0.4962 valF1=0.9039 gn=6.216 skipped=0 scale=None 636 img/s peak=2368MB 12.6s
+[16:22:11] [train] P2_E_amp_bf16_s2026 ep9 unfrozen loss=0.9604 val_loss=0.5210 valF1=0.8936 gn=6.027 skipped=0 scale=None 609 img/s peak=2368MB 13.1s
+[16:22:27] [train] P2_E_amp_bf16_s2026 ep10 unfrozen loss=0.9567 val_loss=0.4924 valF1=0.9096 gn=6.185 skipped=0 scale=None 632 img/s peak=2368MB 12.7s
+[16:22:53] [train] P2_E_amp_bf16_s2026 ep11 unfrozen loss=0.9502 val_loss=0.4902 valF1=0.9112 gn=5.999 skipped=0 scale=None 371 img/s peak=2368MB 21.6s
+[16:23:00] [train] P2_E_amp_bf16_s2026 DONE best ep11 valF1=0.9112 tau=0.6332 skipped=0 243s
+[16:23:40] [train] P3_D_fp32_s2026 ep0 frozen loss=1.8240 val_loss=0.8504 valF1=0.7609 gn=5.786 skipped=0 scale=None 280 img/s peak=2997MB 28.6s
+[16:24:11] [train] P3_D_fp32_s2026 ep1 frozen loss=0.9991 val_loss=0.7936 valF1=0.7850 gn=1.412 skipped=0 scale=None 303 img/s peak=2997MB 26.4s
+[16:24:40] [train] P3_D_fp32_s2026 ep2 unfrozen loss=0.9026 val_loss=0.5488 valF1=0.8807 gn=3.979 skipped=0 scale=None 322 img/s peak=3497MB 24.8s
+[16:25:10] [train] P3_D_fp32_s2026 ep3 unfrozen loss=0.7958 val_loss=0.4764 valF1=0.9187 gn=2.473 skipped=0 scale=None 320 img/s peak=3496MB 25.0s
+[16:25:39] [train] P3_D_fp32_s2026 ep4 unfrozen loss=0.7503 val_loss=0.4370 valF1=0.9360 gn=1.865 skipped=0 scale=None 323 img/s peak=3496MB 24.8s
+[16:26:09] [train] P3_D_fp32_s2026 ep5 unfrozen loss=0.7272 val_loss=0.4478 valF1=0.9329 gn=1.490 skipped=0 scale=None 320 img/s peak=3496MB 25.0s
+[16:26:37] [train] P3_D_fp32_s2026 ep6 unfrozen loss=0.7067 val_loss=0.4445 valF1=0.9373 gn=1.321 skipped=0 scale=None 325 img/s peak=3496MB 24.6s
+[16:27:07] [train] P3_D_fp32_s2026 ep7 unfrozen loss=0.6950 val_loss=0.4353 valF1=0.9279 gn=1.249 skipped=0 scale=None 324 img/s peak=3496MB 24.7s
+[16:27:36] [train] P3_D_fp32_s2026 ep8 unfrozen loss=0.6840 val_loss=0.4110 valF1=0.9462 gn=1.027 skipped=0 scale=None 324 img/s peak=3496MB 24.7s
+[16:28:06] [train] P3_D_fp32_s2026 ep9 unfrozen loss=0.6774 val_loss=0.4125 valF1=0.9381 gn=0.911 skipped=0 scale=None 325 img/s peak=3496MB 24.6s
+[16:28:35] [train] P3_D_fp32_s2026 ep10 unfrozen loss=0.6718 val_loss=0.4129 valF1=0.9375 gn=0.883 skipped=0 scale=None 331 img/s peak=3496MB 24.1s
+[16:29:06] [train] P3_D_fp32_s2026 ep11 unfrozen loss=0.6715 val_loss=0.4138 valF1=0.9375 gn=0.890 skipped=0 scale=None 330 img/s peak=3496MB 24.3s
+[16:29:12] [train] P3_D_fp32_s2026 DONE best ep8 valF1=0.9462 tau=0.8201 skipped=0 364s
+[16:29:38] [train] P4_D_amp_fp16_s2026 ep0 frozen loss=2.2224 val_loss=0.8570 valF1=0.7599 gn=5.706 skipped=3 scale=8192.0 365 img/s peak=2092MB 21.9s
+[16:30:00] [train] P4_D_amp_fp16_s2026 ep1 frozen loss=1.0043 val_loss=0.7976 valF1=0.7846 gn=1.398 skipped=0 scale=8192.0 515 img/s peak=2092MB 15.5s
+[16:30:18] [train] P4_D_amp_fp16_s2026 ep2 unfrozen loss=0.9042 val_loss=0.5555 valF1=0.8800 gn=3.979 skipped=0 scale=8192.0 806 img/s peak=2367MB 9.9s
+[16:30:33] [train] P4_D_amp_fp16_s2026 ep3 unfrozen loss=0.7961 val_loss=0.4806 valF1=0.9170 gn=2.474 skipped=0 scale=8192.0 803 img/s peak=2367MB 10.0s
+[16:30:49] [train] P4_D_amp_fp16_s2026 ep4 unfrozen loss=0.7504 val_loss=0.4356 valF1=0.9405 gn=1.896 skipped=0 scale=8192.0 759 img/s peak=2367MB 10.5s
+[16:31:05] [train] P4_D_amp_fp16_s2026 ep5 unfrozen loss=0.7266 val_loss=0.4463 valF1=0.9378 gn=1.480 skipped=0 scale=8192.0 680 img/s peak=2367MB 11.8s
+[16:31:21] [train] P4_D_amp_fp16_s2026 ep6 unfrozen loss=0.7068 val_loss=0.4442 valF1=0.9376 gn=1.336 skipped=0 scale=8192.0 655 img/s peak=2367MB 12.2s
+[16:31:37] [train] P4_D_amp_fp16_s2026 ep7 unfrozen loss=0.6948 val_loss=0.4327 valF1=0.9372 gn=1.198 skipped=0 scale=8192.0 624 img/s peak=2367MB 12.8s
+[16:31:53] [train] P4_D_amp_fp16_s2026 ep8 unfrozen loss=0.6839 val_loss=0.4103 valF1=0.9498 gn=0.999 skipped=0 scale=8192.0 629 img/s peak=2367MB 12.7s
+[16:32:09] [train] P4_D_amp_fp16_s2026 ep9 unfrozen loss=0.6775 val_loss=0.4104 valF1=0.9395 gn=0.957 skipped=0 scale=8192.0 626 img/s peak=2367MB 12.8s
+[16:32:26] [train] P4_D_amp_fp16_s2026 ep10 unfrozen loss=0.6721 val_loss=0.4108 valF1=0.9376 gn=0.914 skipped=0 scale=8192.0 627 img/s peak=2367MB 12.8s
+[16:32:41] [train] P4_D_amp_fp16_s2026 ep11 unfrozen loss=0.6717 val_loss=0.4116 valF1=0.9342 gn=0.887 skipped=0 scale=8192.0 621 img/s peak=2367MB 12.9s
+[16:32:49] [train] P4_D_amp_fp16_s2026 DONE best ep8 valF1=0.9498 tau=0.8109 skipped=3 215s
+[16:33:08] [train] P5_D_amp_bf16_s2026 ep0 frozen loss=1.8247 val_loss=0.8523 valF1=0.7618 gn=5.787 skipped=0 scale=None 777 img/s peak=2091MB 10.3s
+[16:33:35] [train] P5_D_amp_bf16_s2026 ep1 frozen loss=0.9995 val_loss=0.7948 valF1=0.7849 gn=1.416 skipped=0 scale=None 413 img/s peak=2090MB 19.4s
+[16:33:51] [train] P5_D_amp_bf16_s2026 ep2 unfrozen loss=0.9033 val_loss=0.5436 valF1=0.8817 gn=3.998 skipped=0 scale=None 657 img/s peak=2371MB 12.2s
+[16:34:07] [train] P5_D_amp_bf16_s2026 ep3 unfrozen loss=0.7962 val_loss=0.4771 valF1=0.9198 gn=2.456 skipped=0 scale=None 644 img/s peak=2369MB 12.4s
+[16:34:22] [train] P5_D_amp_bf16_s2026 ep4 unfrozen loss=0.7509 val_loss=0.4372 valF1=0.9359 gn=1.905 skipped=0 scale=None 656 img/s peak=2369MB 12.2s
+[16:34:39] [train] P5_D_amp_bf16_s2026 ep5 unfrozen loss=0.7267 val_loss=0.4448 valF1=0.9326 gn=1.412 skipped=0 scale=None 634 img/s peak=2369MB 12.6s
+[16:34:54] [train] P5_D_amp_bf16_s2026 ep6 unfrozen loss=0.7066 val_loss=0.4421 valF1=0.9384 gn=1.307 skipped=0 scale=None 648 img/s peak=2369MB 12.4s
+[16:35:10] [train] P5_D_amp_bf16_s2026 ep7 unfrozen loss=0.6946 val_loss=0.4343 valF1=0.9303 gn=1.210 skipped=0 scale=None 667 img/s peak=2369MB 12.0s
+[16:35:25] [train] P5_D_amp_bf16_s2026 ep8 unfrozen loss=0.6838 val_loss=0.4114 valF1=0.9455 gn=1.025 skipped=0 scale=None 634 img/s peak=2369MB 12.6s
+[16:35:41] [train] P5_D_amp_bf16_s2026 ep9 unfrozen loss=0.6772 val_loss=0.4135 valF1=0.9367 gn=0.936 skipped=0 scale=None 652 img/s peak=2369MB 12.3s
+[16:35:57] [train] P5_D_amp_bf16_s2026 ep10 unfrozen loss=0.6717 val_loss=0.4136 valF1=0.9355 gn=0.890 skipped=0 scale=None 638 img/s peak=2369MB 12.5s
+[16:36:12] [train] P5_D_amp_bf16_s2026 ep11 unfrozen loss=0.6714 val_loss=0.4142 valF1=0.9341 gn=0.883 skipped=0 scale=None 671 img/s peak=2369MB 11.9s
+[16:36:19] [train] P5_D_amp_bf16_s2026 DONE best ep8 valF1=0.9455 tau=0.8146 skipped=0 208s
+[16:36:26] [eval] P0_E_fp32_s123 close_val n=1527 5s
+[16:36:39] [eval] P0_E_fp32_s123 close_test n=3055 13s
+[16:37:22] [eval] P0_E_fp32_s123 drone_test n=12278 40s
+[16:37:32] [eval] P0_E_fp32_s2026 close_val n=1527 6s
+[16:37:48] [eval] P0_E_fp32_s2026 close_test n=3055 15s
+[16:38:34] [eval] P0_E_fp32_s2026 drone_test n=12278 44s
+[16:38:42] [eval] P0_E_fp32_s42 close_val n=1527 5s
+[16:38:56] [eval] P0_E_fp32_s42 close_test n=3055 14s
+[16:39:38] [eval] P0_E_fp32_s42 drone_test n=12278 41s
+[16:39:48] [eval] P1_E_amp_fp16_s123 close_val n=1527 6s
+[16:40:05] [eval] P1_E_amp_fp16_s123 close_test n=3055 15s
+[16:40:51] [eval] P1_E_amp_fp16_s123 drone_test n=12278 44s
+[16:40:59] [eval] P1_E_amp_fp16_s2026 close_val n=1527 5s
+[16:41:16] [eval] P1_E_amp_fp16_s2026 close_test n=3055 16s
+[16:42:03] [eval] P1_E_amp_fp16_s2026 drone_test n=12278 45s
+[16:42:11] [eval] P1_E_amp_fp16_s42 close_val n=1527 5s
+[16:42:23] [eval] P1_E_amp_fp16_s42 close_test n=3055 12s
+[16:43:06] [eval] P1_E_amp_fp16_s42 drone_test n=12278 41s
+[16:43:14] [eval] P2_E_amp_bf16_s123 close_val n=1527 5s
+[16:43:29] [eval] P2_E_amp_bf16_s123 close_test n=3055 15s
+[16:44:14] [eval] P2_E_amp_bf16_s123 drone_test n=12278 44s
+[16:44:22] [eval] P2_E_amp_bf16_s2026 close_val n=1527 5s
+[16:44:31] [eval] P2_E_amp_bf16_s2026 close_test n=3055 9s
+[16:45:16] [eval] P2_E_amp_bf16_s2026 drone_test n=12278 44s
+[16:45:24] [eval] P2_E_amp_bf16_s42 close_val n=1527 5s
+[16:45:35] [eval] P2_E_amp_bf16_s42 close_test n=3055 10s
+[16:46:19] [eval] P2_E_amp_bf16_s42 drone_test n=12278 42s
+[16:46:26] [eval] P3_D_fp32_s123 close_val n=1527 5s
+[16:46:38] [eval] P3_D_fp32_s123 close_test n=3055 12s
+[16:47:21] [eval] P3_D_fp32_s123 drone_test n=12278 42s
+[16:47:29] [eval] P3_D_fp32_s2026 close_val n=1527 5s
+[16:47:44] [eval] P3_D_fp32_s2026 close_test n=3055 15s
+[16:48:29] [eval] P3_D_fp32_s2026 drone_test n=12278 43s
+[16:48:48] [eval] P3_D_fp32_s42 close_val n=1527 8s
+[16:49:05] [eval] P3_D_fp32_s42 close_test n=3055 15s
+[16:49:49] [eval] P3_D_fp32_s42 drone_test n=12278 42s
+[16:49:57] [eval] P4_D_amp_fp16_s123 close_val n=1527 5s
+[16:50:14] [eval] P4_D_amp_fp16_s123 close_test n=3055 15s
+[16:50:57] [eval] P4_D_amp_fp16_s123 drone_test n=12278 42s
+[16:51:06] [eval] P4_D_amp_fp16_s2026 close_val n=1527 6s
+[16:51:22] [eval] P4_D_amp_fp16_s2026 close_test n=3055 15s
+[16:52:08] [eval] P4_D_amp_fp16_s2026 drone_test n=12278 45s
+[16:52:16] [eval] P4_D_amp_fp16_s42 close_val n=1527 5s
+[16:52:32] [eval] P4_D_amp_fp16_s42 close_test n=3055 15s
+[16:53:20] [eval] P4_D_amp_fp16_s42 drone_test n=12278 45s
+[16:53:28] [eval] P5_D_amp_bf16_s123 close_val n=1527 5s
+[16:53:40] [eval] P5_D_amp_bf16_s123 close_test n=3055 11s
+[16:54:26] [eval] P5_D_amp_bf16_s123 drone_test n=12278 44s
+[16:54:33] [eval] P5_D_amp_bf16_s2026 close_val n=1527 5s
+[16:54:47] [eval] P5_D_amp_bf16_s2026 close_test n=3055 14s
+[16:55:29] [eval] P5_D_amp_bf16_s2026 drone_test n=12278 39s
+[16:55:37] [eval] P5_D_amp_bf16_s42 close_val n=1527 6s
+[16:55:54] [eval] P5_D_amp_bf16_s42 close_test n=3055 14s
+[16:56:35] [eval] P5_D_amp_bf16_s42 drone_test n=12278 40s
+[16:56:42] [bench] E fp32         bs= 1    3.34 ms       299 img/s  peak 208 MB  113.36 W
+[16:56:49] [bench] E fp32         bs= 8   13.24 ms       604 img/s  peak 234 MB  99.75142857142858 W
+[16:56:55] [bench] E fp32         bs=16   18.54 ms       863 img/s  peak 265 MB  96.47500000000001 W
+[16:57:04] [bench] E fp32         bs=32   33.86 ms       945 img/s  peak 421 MB  105.14222222222222 W
+[16:57:13] [bench] E fp32         bs=64   70.80 ms       904 img/s  peak 444 MB  114.0556 W
+[16:57:20] [bench] E amp_fp16     bs= 1   13.63 ms        73 img/s  peak 208 MB  50.76111111111111 W
+[16:57:23] [bench] E amp_fp16     bs= 8    4.50 ms      1779 img/s  peak 238 MB  111.75 W
+[16:57:26] [bench] E amp_fp16     bs=16    6.47 ms      2473 img/s  peak 272 MB  113.095 W
+[16:57:31] [bench] E amp_fp16     bs=32   17.91 ms      1786 img/s  peak 342 MB  102.40833333333335 W
+[16:57:36] [bench] E amp_fp16     bs=64   22.30 ms      2871 img/s  peak 478 MB  108.7775 W
+[16:57:39] [bench] E amp_bf16     bs= 1    4.06 ms       247 img/s  peak 208 MB  71.644 W
+[16:57:42] [bench] E amp_bf16     bs= 8    4.27 ms      1875 img/s  peak 238 MB  112.58999999999999 W
+[16:57:48] [bench] E amp_bf16     bs=16   18.33 ms       873 img/s  peak 272 MB  66.465 W
+[16:57:51] [bench] E amp_bf16     bs=32   11.45 ms      2794 img/s  peak 342 MB  106.23500000000001 W
+[16:57:56] [bench] E amp_bf16     bs=64   21.92 ms      2920 img/s  peak 478 MB  114.65875 W
+[16:57:59] [bench] E fp16_deploy  bs= 1    2.66 ms       376 img/s  peak 207 MB  80.21999999999998 W
+[16:58:04] [bench] E fp16_deploy  bs= 8   10.07 ms       795 img/s  peak 224 MB  68.89285714285714 W
+[16:58:07] [bench] E fp16_deploy  bs=16    5.29 ms      3025 img/s  peak 244 MB  113.74333333333334 W
+[16:58:10] [bench] E fp16_deploy  bs=32    9.44 ms      3391 img/s  peak 285 MB  114.46 W
+[16:58:15] [bench] E fp16_deploy  bs=64   19.52 ms      3279 img/s  peak 365 MB  113.76571428571428 W
+[16:58:19] [bench] E fp32_tf32    bs= 1    3.83 ms       261 img/s  peak 209 MB  49.83749999999999 W
+[16:58:23] [bench] E fp32_tf32    bs= 8    5.64 ms      1418 img/s  peak 240 MB  105.46 W
+[16:58:26] [bench] E fp32_tf32    bs=16    9.70 ms      1649 img/s  peak 276 MB  113.74666666666667 W
+[16:58:32] [bench] E fp32_tf32    bs=32   20.27 ms      1579 img/s  peak 347 MB  109.4342857142857 W
+[16:58:39] [bench] E fp32_tf32    bs=64   39.94 ms      1602 img/s  peak 487 MB  113.78642857142859 W
+[16:58:44] [bench] D fp32         bs= 1    3.28 ms       305 img/s  peak 209 MB  113.4975 W
+[16:58:50] [bench] D fp32         bs= 8   11.96 ms       669 img/s  peak 236 MB  99.736 W
+[16:58:55] [bench] D fp32         bs=16   17.77 ms       900 img/s  peak 265 MB  114.556 W
+[16:59:03] [bench] D fp32         bs=32   37.02 ms       864 img/s  peak 422 MB  113.24307692307691 W
+[16:59:13] [bench] D fp32         bs=64   70.83 ms       904 img/s  peak 445 MB  114.376 W
+[16:59:19] [bench] D amp_fp16     bs= 1   14.32 ms        70 img/s  peak 209 MB  49.376666666666665 W
+[16:59:23] [bench] D amp_fp16     bs= 8    4.41 ms      1812 img/s  peak 241 MB  111.87 W
+[16:59:26] [bench] D amp_fp16     bs=16    6.36 ms      2514 img/s  peak 274 MB  111.985 W
+[16:59:30] [bench] D amp_fp16     bs=32   13.22 ms      2421 img/s  peak 343 MB  111.73333333333333 W
+[16:59:35] [bench] D amp_fp16     bs=64   23.06 ms      2776 img/s  peak 479 MB  98.94428571428571 W
+[16:59:38] [bench] D amp_bf16     bs= 1    4.04 ms       248 img/s  peak 209 MB  72.686 W
+[16:59:41] [bench] D amp_bf16     bs= 8    4.44 ms      1803 img/s  peak 241 MB  112.684 W
+[16:59:46] [bench] D amp_bf16     bs=16   14.47 ms      1106 img/s  peak 274 MB  97.745 W
+[16:59:50] [bench] D amp_bf16     bs=32   12.88 ms      2485 img/s  peak 343 MB  106.42000000000002 W
+[16:59:54] [bench] D amp_bf16     bs=64   21.84 ms      2930 img/s  peak 479 MB  114.36875 W
+[16:59:57] [bench] D fp16_deploy  bs= 1    2.81 ms       356 img/s  peak 208 MB  77.07666666666667 W
+[17:00:04] [bench] D fp16_deploy  bs= 8   14.57 ms       549 img/s  peak 227 MB  68.30666666666666 W
+[17:00:06] [bench] D fp16_deploy  bs=16    5.29 ms      3024 img/s  peak 247 MB  111.83 W
+[17:00:10] [bench] D fp16_deploy  bs=32    9.63 ms      3324 img/s  peak 285 MB  113.53166666666668 W
+[17:00:15] [bench] D fp16_deploy  bs=64   20.86 ms      3068 img/s  peak 366 MB  100.575 W
+[17:00:18] [bench] D fp32_tf32    bs= 1    4.00 ms       250 img/s  peak 210 MB  70.71 W
+[17:00:22] [bench] D fp32_tf32    bs= 8    5.59 ms      1431 img/s  peak 242 MB  113.85333333333331 W
+[17:00:25] [bench] D fp32_tf32    bs=16    9.72 ms      1646 img/s  peak 277 MB  114.43833333333335 W
+[17:00:31] [bench] D fp32_tf32    bs=32   20.37 ms      1571 img/s  peak 348 MB  102.79777777777778 W
+[17:00:37] [bench] D fp32_tf32    bs=64   39.57 ms      1617 img/s  peak 489 MB  114.33428571428574 W
+[17:00:39] UNCAUGHT EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/run_mixed_precision.py", line 1713, in <module>
+    main()
+  File "/workspace/run_mixed_precision.py", line 1672, in main
+    return mode_all(a)
+           ^^^^^^^^^^^
+  File "/workspace/run_mixed_precision.py", line 1651, in mode_all
+    benchmark_models(); benchmark_train_step()
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/run_mixed_precision.py", line 909, in benchmark_train_step
+    one()
+  File "/workspace/run_mixed_precision.py", line 902, in one
+    loss = F.cross_entropy(o["species"].float(), b["label"], label_smoothing=0.1)
+                                                 ~^^^^^^^^^
+KeyError: 'label'
+[17:04:51] process start pid=1 argv=[] python=3.12.3 cwd=/workspace
+[17:04:57] === run_mixed_precision.py (no arguments -> --mode all) | cwd /workspace | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[17:04:59] [smoke] passed earlier -> skipped
+[17:04:59] [eval] r2_D_s123: done earlier -> skipped
+[17:04:59] [eval] r2_E_s123: done earlier -> skipped
+[17:04:59] [train] P0_E_fp32_s123: finished earlier -> skipped
+[17:04:59] [train] P1_E_amp_fp16_s123: finished earlier -> skipped
+[17:04:59] [train] P2_E_amp_bf16_s123: finished earlier -> skipped
+[17:04:59] [train] P3_D_fp32_s123: finished earlier -> skipped
+[17:04:59] [train] P4_D_amp_fp16_s123: finished earlier -> skipped
+[17:04:59] [train] P5_D_amp_bf16_s123: finished earlier -> skipped
+[17:04:59] [train] P0_E_fp32_s42: finished earlier -> skipped
+[17:04:59] [train] P1_E_amp_fp16_s42: finished earlier -> skipped
+[17:04:59] [train] P2_E_amp_bf16_s42: finished earlier -> skipped
+[17:04:59] [train] P3_D_fp32_s42: finished earlier -> skipped
+[17:04:59] [train] P4_D_amp_fp16_s42: finished earlier -> skipped
+[17:04:59] [train] P5_D_amp_bf16_s42: finished earlier -> skipped
+[17:04:59] [train] P0_E_fp32_s2026: finished earlier -> skipped
+[17:04:59] [train] P1_E_amp_fp16_s2026: finished earlier -> skipped
+[17:04:59] [train] P2_E_amp_bf16_s2026: finished earlier -> skipped
+[17:04:59] [train] P3_D_fp32_s2026: finished earlier -> skipped
+[17:04:59] [train] P4_D_amp_fp16_s2026: finished earlier -> skipped
+[17:04:59] [train] P5_D_amp_bf16_s2026: finished earlier -> skipped
+[17:04:59] [eval] P0_E_fp32_s123: done earlier -> skipped
+[17:04:59] [eval] P0_E_fp32_s2026: done earlier -> skipped
+[17:04:59] [eval] P0_E_fp32_s42: done earlier -> skipped
+[17:04:59] [eval] P1_E_amp_fp16_s123: done earlier -> skipped
+[17:04:59] [eval] P1_E_amp_fp16_s2026: done earlier -> skipped
+[17:04:59] [eval] P1_E_amp_fp16_s42: done earlier -> skipped
+[17:04:59] [eval] P2_E_amp_bf16_s123: done earlier -> skipped
+[17:04:59] [eval] P2_E_amp_bf16_s2026: done earlier -> skipped
+[17:04:59] [eval] P2_E_amp_bf16_s42: done earlier -> skipped
+[17:04:59] [eval] P3_D_fp32_s123: done earlier -> skipped
+[17:04:59] [eval] P3_D_fp32_s2026: done earlier -> skipped
+[17:04:59] [eval] P3_D_fp32_s42: done earlier -> skipped
+[17:04:59] [eval] P4_D_amp_fp16_s123: done earlier -> skipped
+[17:04:59] [eval] P4_D_amp_fp16_s2026: done earlier -> skipped
+[17:04:59] [eval] P4_D_amp_fp16_s42: done earlier -> skipped
+[17:04:59] [eval] P5_D_amp_bf16_s123: done earlier -> skipped
+[17:04:59] [eval] P5_D_amp_bf16_s2026: done earlier -> skipped
+[17:04:59] [eval] P5_D_amp_bf16_s42: done earlier -> skipped
+[17:06:31] [bench] E round 1/5 done
+[17:07:09] [bench] E round 2/5 done
+[17:07:42] [bench] E round 3/5 done
+[17:08:23] [bench] E round 4/5 done
+[17:08:57] [bench] E round 5/5 done
+[17:09:00] [bench] E fp32         bs= 1 median    3.20 ms  p95    6.17      312 img/s  cv 0.26  peak 201 MB  113.36636363636366 W  2430.6363636363635 MHz
+[17:09:04] [bench] E fp32         bs= 8 median   10.12 ms  p95   10.86      790 img/s  cv 0.01  peak 227 MB  101.23 W  2106.0 MHz
+[17:09:08] [bench] E fp32         bs=16 median   17.75 ms  p95   19.57      901 img/s  cv 0.01  peak 257 MB  101.535 W  1274.75 MHz
+[17:09:12] [bench] E fp32         bs=32 median   34.32 ms  p95   36.02      932 img/s  cv 0.00  peak 317 MB  100.978 W  1649.0 MHz
+[17:09:16] [bench] E fp32         bs=64 median   70.33 ms  p95   75.83      910 img/s  cv 0.00  peak 437 MB  115.395 W  1702.3333333333333 MHz
+[17:09:19] [bench] E amp_fp16     bs= 1 median    3.88 ms  p95    5.76      258 img/s  cv 0.06  peak 201 MB  57.22833333333333 W  1868.5 MHz
+[17:09:23] [bench] E amp_fp16     bs= 8 median    4.22 ms  p95    5.12     1896 img/s  cv 0.03  peak 231 MB  49.318 W  1670.8 MHz
+[17:09:26] [bench] E amp_fp16     bs=16 median    6.73 ms  p95   42.77     2376 img/s  cv 0.90  peak 265 MB  105.91666666666667 W  1988.6666666666667 MHz
+[17:09:30] [bench] E amp_fp16     bs=32 median   11.25 ms  p95   35.49     2845 img/s  cv 0.50  peak 335 MB  114.35636363636362 W  2015.909090909091 MHz
+[17:09:33] [bench] E amp_fp16     bs=64 median   21.96 ms  p95   23.88     2914 img/s  cv 0.00  peak 471 MB  115.07000000000002 W  2084.714285714286 MHz
+[17:09:37] [bench] E amp_bf16     bs= 1 median    3.81 ms  p95    5.48      263 img/s  cv 0.04  peak 201 MB  37.165 W  1312.25 MHz
+[17:09:41] [bench] E amp_bf16     bs= 8 median    4.36 ms  p95   10.17     1834 img/s  cv 0.24  peak 231 MB  77.74 W  2190.75 MHz
+[17:09:44] [bench] E amp_bf16     bs=16 median    6.39 ms  p95    7.09     2505 img/s  cv 0.04  peak 265 MB  112.149 W  2426.2 MHz
+[17:09:47] [bench] E amp_bf16     bs=32 median   11.25 ms  p95   13.42     2844 img/s  cv 0.03  peak 335 MB  111.16400000000002 W  2129.7 MHz
+[17:09:51] [bench] E amp_bf16     bs=64 median   21.66 ms  p95   23.41     2954 img/s  cv 0.01  peak 471 MB  92.95249999999999 W  1323.5 MHz
+[17:09:55] [bench] E fp16_deploy  bs= 1 median    2.59 ms  p95    3.33      386 img/s  cv 0.04  peak 200 MB  54.39 W  2257.285714285714 MHz
+[17:09:59] [bench] E fp16_deploy  bs= 8 median    3.58 ms  p95   31.74     2237 img/s  cv 0.96  peak 217 MB  105.576 W  2456.5 MHz
+[17:10:02] [bench] E fp16_deploy  bs=16 median    5.57 ms  p95   37.42     2870 img/s  cv 0.74  peak 237 MB  113.607 W  2065.9 MHz
+[17:10:06] [bench] E fp16_deploy  bs=32 median    9.44 ms  p95   29.34     3389 img/s  cv 0.42  peak 278 MB  60.757999999999996 W  1463.8 MHz
+[17:10:10] [bench] E fp16_deploy  bs=64 median   19.02 ms  p95   26.45     3364 img/s  cv 0.07  peak 358 MB  92.87375 W  1771.625 MHz
+[17:10:13] [bench] E fp32_tf32    bs= 1 median    2.44 ms  p95   11.30      409 img/s  cv 0.67  peak 202 MB  81.859 W  2439.6 MHz
+[17:10:16] [bench] E fp32_tf32    bs= 8 median    5.85 ms  p95   27.91     1369 img/s  cv 0.68  peak 234 MB  114.9690909090909 W  2410.7272727272725 MHz
+[17:10:20] [bench] E fp32_tf32    bs=16 median    9.67 ms  p95   11.53     1655 img/s  cv 0.03  peak 269 MB  77.265 W  1494.0 MHz
+[17:10:24] [bench] E fp32_tf32    bs=32 median   19.35 ms  p95   22.24     1654 img/s  cv 0.02  peak 340 MB  105.638 W  1759.2 MHz
+[17:10:27] [bench] E fp32_tf32    bs=64 median   39.25 ms  p95   44.04     1631 img/s  cv 0.01  peak 480 MB  109.43500000000002 W  1988.8 MHz
+[17:11:40] [bench] D round 1/5 done
+[17:12:14] [bench] D round 2/5 done
+[17:12:56] [bench] D round 3/5 done
+[17:13:35] [bench] D round 4/5 done
+[17:14:09] [bench] D round 5/5 done
+[17:14:12] [bench] D fp32         bs= 1 median    3.22 ms  p95    3.48      311 img/s  cv 0.01  peak 200 MB  113.12272727272726 W  2437.818181818182 MHz
+[17:14:15] [bench] D fp32         bs= 8 median   10.29 ms  p95   20.93      777 img/s  cv 0.29  peak 226 MB  113.76272727272726 W  2006.3636363636363 MHz
+[17:14:19] [bench] D fp32         bs=16 median   18.00 ms  p95   27.62      889 img/s  cv 0.14  peak 256 MB  109.99833333333333 W  1817.3333333333333 MHz
+[17:14:23] [bench] D fp32         bs=32 median   34.71 ms  p95   38.34      922 img/s  cv 0.03  peak 316 MB  121.67333333333333 W  1829.6666666666667 MHz
+[17:14:27] [bench] D fp32         bs=64 median   70.44 ms  p95   76.47      909 img/s  cv 0.00  peak 436 MB  111.43090909090911 W  1521.5454545454545 MHz
+[17:14:30] [bench] D amp_fp16     bs= 1 median    3.93 ms  p95    5.66      254 img/s  cv 0.02  peak 200 MB  77.721 W  2461.3 MHz
+[17:14:34] [bench] D amp_fp16     bs= 8 median    4.33 ms  p95    5.09     1846 img/s  cv 0.02  peak 231 MB  74.89666666666666 W  2282.0 MHz
+[17:14:38] [bench] D amp_fp16     bs=16 median    6.66 ms  p95    7.28     2401 img/s  cv 0.02  peak 265 MB  50.16166666666667 W  2023.6666666666667 MHz
+[17:14:42] [bench] D amp_fp16     bs=32 median   11.27 ms  p95   12.24     2840 img/s  cv 0.01  peak 334 MB  102.65222222222222 W  2071.4444444444443 MHz
+[17:14:45] [bench] D amp_fp16     bs=64 median   22.05 ms  p95   23.82     2902 img/s  cv 0.00  peak 469 MB  114.3809090909091 W  1898.6363636363637 MHz
+[17:14:48] [bench] D amp_bf16     bs= 1 median    3.89 ms  p95   13.19      257 img/s  cv 0.52  peak 200 MB  71.57428571428572 W  2186.5714285714284 MHz
+[17:14:52] [bench] D amp_bf16     bs= 8 median    4.25 ms  p95   40.87     1881 img/s  cv 1.16  peak 231 MB  41.612 W  1465.4 MHz
+[17:14:56] [bench] D amp_bf16     bs=16 median    6.43 ms  p95    7.00     2489 img/s  cv 0.03  peak 265 MB  73.86 W  2324.5714285714284 MHz
+[17:14:59] [bench] D amp_bf16     bs=32 median   11.37 ms  p95   30.49     2815 img/s  cv 0.25  peak 334 MB  112.14636363636365 W  2127.7272727272725 MHz
+[17:15:03] [bench] D amp_bf16     bs=64 median   21.91 ms  p95   23.78     2922 img/s  cv 0.01  peak 469 MB  111.00625 W  1851.25 MHz
+[17:15:06] [bench] D fp16_deploy  bs= 1 median    2.95 ms  p95   22.79      339 img/s  cv 0.84  peak 199 MB  44.007999999999996 W  1735.4 MHz
+[17:15:10] [bench] D fp16_deploy  bs= 8 median    3.33 ms  p95   35.94     2399 img/s  cv 1.21  peak 218 MB  55.35 W  2242.1666666666665 MHz
+[17:15:13] [bench] D fp16_deploy  bs=16 median    5.36 ms  p95    5.75     2983 img/s  cv 0.03  peak 238 MB  109.434 W  2125.9 MHz
+[17:15:16] [bench] D fp16_deploy  bs=32 median    9.51 ms  p95   10.15     3364 img/s  cv 0.01  peak 278 MB  113.97818181818184 W  1945.090909090909 MHz
+[17:15:20] [bench] D fp16_deploy  bs=64 median   19.17 ms  p95   21.92     3338 img/s  cv 0.01  peak 357 MB  97.558 W  1793.6 MHz
+[17:15:24] [bench] D fp32_tf32    bs= 1 median    2.46 ms  p95    4.77      407 img/s  cv 0.28  peak 201 MB  42.956 W  1660.2 MHz
+[17:15:27] [bench] D fp32_tf32    bs= 8 median    5.85 ms  p95   20.47     1368 img/s  cv 0.56  peak 233 MB  104.75 W  2412.3333333333335 MHz
+[17:15:30] [bench] D fp32_tf32    bs=16 median    9.70 ms  p95   11.35     1649 img/s  cv 0.03  peak 269 MB  110.94727272727272 W  2153.5454545454545 MHz
+[17:15:33] [bench] D fp32_tf32    bs=32 median   19.46 ms  p95   22.38     1644 img/s  cv 0.01  peak 339 MB  111.35333333333335 W  2170.8333333333335 MHz
+[17:15:37] [bench] D fp32_tf32    bs=64 median   39.54 ms  p95   45.61     1619 img/s  cv 0.01  peak 479 MB  109.08 W  1837.0 MHz
+[17:16:07] [bench] train-step E amp_fp16  round 1: 134.5 ms/step
+[17:16:41] [bench] train-step E fp32      round 1: 176.4 ms/step
+[17:16:51] [bench] train-step E amp_bf16  round 1: 60.1 ms/step
+[17:17:05] [bench] train-step E fp32      round 2: 178.5 ms/step
+[17:17:14] [bench] train-step E amp_fp16  round 2: 62.9 ms/step
+[17:17:22] [bench] train-step E amp_bf16  round 2: 99.0 ms/step
+[17:17:39] [bench] train-step E fp32      round 3: 176.5 ms/step
+[17:17:45] [bench] train-step E amp_fp16  round 3: 62.5 ms/step
+[17:17:51] [bench] train-step E amp_bf16  round 3: 68.5 ms/step
+[17:18:00] [bench] train-step D amp_fp16  round 1: 62.9 ms/step
+[17:18:12] [bench] train-step D amp_bf16  round 1: 61.9 ms/step
+[17:18:30] [bench] train-step D fp32      round 1: 177.8 ms/step
+[17:18:36] [bench] train-step D amp_fp16  round 2: 74.1 ms/step
+[17:18:42] [bench] train-step D amp_bf16  round 2: 60.3 ms/step
+[17:18:57] [bench] train-step D fp32      round 2: 178.1 ms/step
+[17:19:11] [bench] train-step D fp32      round 3: 178.5 ms/step
+[17:19:17] [bench] train-step D amp_fp16  round 3: 62.6 ms/step
+[17:19:22] [bench] train-step D amp_bf16  round 3: 59.8 ms/step
+[17:19:23] [bench] train-step E amp_fp16  median 64.5 ms/step 993 samples/s peak 2383 MB
+[17:19:23] [bench] train-step E fp32      median 176.5 ms/step 363 samples/s peak 3586 MB
+[17:19:23] [bench] train-step E amp_bf16  median 64.8 ms/step 987 samples/s peak 2385 MB
+[17:19:23] [bench] train-step D amp_fp16  median 64.2 ms/step 997 samples/s peak 2385 MB
+[17:19:23] [bench] train-step D amp_bf16  median 60.4 ms/step 1059 samples/s peak 2382 MB
+[17:19:23] [bench] train-step D fp32      median 177.3 ms/step 361 samples/s peak 3515 MB
+[17:20:06] [pipeline] accuracy pass 0/1673 frames (9s)
+[17:21:51] [pipeline] accuracy pass 100/1673 frames (115s)
+[17:23:33] [pipeline] accuracy pass 200/1673 frames (217s)
+[17:25:58] [pipeline] accuracy pass 300/1673 frames (362s)
+[17:27:57] [pipeline] accuracy pass 400/1673 frames (481s)
+[17:29:25] [pipeline] accuracy pass 500/1673 frames (569s)
+[17:30:51] [pipeline] accuracy pass 600/1673 frames (655s)
+[17:32:12] [pipeline] accuracy pass 700/1673 frames (736s)
+[17:33:37] [pipeline] accuracy pass 800/1673 frames (821s)
+[17:35:01] [pipeline] accuracy pass 900/1673 frames (905s)
+[17:36:29] [pipeline] accuracy pass 1000/1673 frames (993s)
+[17:38:27] [pipeline] accuracy pass 1100/1673 frames (1111s)
+[17:40:06] [pipeline] accuracy pass 1200/1673 frames (1210s)
+[17:41:38] [pipeline] accuracy pass 1300/1673 frames (1302s)
+[17:42:58] [pipeline] accuracy pass 1400/1673 frames (1382s)
+[17:44:38] [pipeline] accuracy pass 1500/1673 frames (1482s)
+[17:46:29] [pipeline] accuracy pass 1600/1673 frames (1593s)
+[17:47:42] UNCAUGHT EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/run_mixed_precision.py", line 1776, in <module>
+    main()
+  File "/workspace/run_mixed_precision.py", line 1735, in main
+    return mode_all(a)
+           ^^^^^^^^^^^
+  File "/workspace/run_mixed_precision.py", line 1715, in mode_all
+    pipeline_accuracy(every=a.every); pipeline_speed()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/run_mixed_precision.py", line 1114, in pipeline_accuracy
+    rep["detector"][o] = {"class_agnostic": coco_eval(gt_any, det_any[o], ["animal"])["animal"], "at_operating_threshold": pr_at(gt_any, det_any[o])}
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scripts/crossview/drone_pipeline.py", line 94, in coco_eval
+    from pycocotools.coco import COCO
+ModuleNotFoundError: No module named 'pycocotools'
+[17:56:21] process start pid=1 argv=[] python=3.12.3 cwd=/workspace
+[17:56:30] === run_mixed_precision.py (no arguments -> --mode all) | cwd /workspace | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[17:56:30] [setup] pycocotools missing in this container -> pip install 'pycocotools>=2.0.8,<3' (declared in requirements.txt)
+[17:56:34] [smoke] passed earlier -> skipped
+[17:56:34] [eval] r2_D_s123: done earlier -> skipped
+[17:56:35] [eval] r2_E_s123: done earlier -> skipped
+[17:56:35] [train] P0_E_fp32_s123: finished earlier -> skipped
+[17:56:35] [train] P1_E_amp_fp16_s123: finished earlier -> skipped
+[17:56:35] [train] P2_E_amp_bf16_s123: finished earlier -> skipped
+[17:56:35] [train] P3_D_fp32_s123: finished earlier -> skipped
+[17:56:35] [train] P4_D_amp_fp16_s123: finished earlier -> skipped
+[17:56:35] [train] P5_D_amp_bf16_s123: finished earlier -> skipped
+[17:56:35] [train] P0_E_fp32_s42: finished earlier -> skipped
+[17:56:35] [train] P1_E_amp_fp16_s42: finished earlier -> skipped
+[17:56:35] [train] P2_E_amp_bf16_s42: finished earlier -> skipped
+[17:56:35] [train] P3_D_fp32_s42: finished earlier -> skipped
+[17:56:35] [train] P4_D_amp_fp16_s42: finished earlier -> skipped
+[17:56:35] [train] P5_D_amp_bf16_s42: finished earlier -> skipped
+[17:56:35] [train] P0_E_fp32_s2026: finished earlier -> skipped
+[17:56:35] [train] P1_E_amp_fp16_s2026: finished earlier -> skipped
+[17:56:35] [train] P2_E_amp_bf16_s2026: finished earlier -> skipped
+[17:56:35] [train] P3_D_fp32_s2026: finished earlier -> skipped
+[17:56:35] [train] P4_D_amp_fp16_s2026: finished earlier -> skipped
+[17:56:35] [train] P5_D_amp_bf16_s2026: finished earlier -> skipped
+[17:56:35] [eval] P0_E_fp32_s123: done earlier -> skipped
+[17:56:35] [eval] P0_E_fp32_s2026: done earlier -> skipped
+[17:56:35] [eval] P0_E_fp32_s42: done earlier -> skipped
+[17:56:35] [eval] P1_E_amp_fp16_s123: done earlier -> skipped
+[17:56:35] [eval] P1_E_amp_fp16_s2026: done earlier -> skipped
+[17:56:35] [eval] P1_E_amp_fp16_s42: done earlier -> skipped
+[17:56:35] [eval] P2_E_amp_bf16_s123: done earlier -> skipped
+[17:56:35] [eval] P2_E_amp_bf16_s2026: done earlier -> skipped
+[17:56:35] [eval] P2_E_amp_bf16_s42: done earlier -> skipped
+[17:56:35] [eval] P3_D_fp32_s123: done earlier -> skipped
+[17:56:35] [eval] P3_D_fp32_s2026: done earlier -> skipped
+[17:56:35] [eval] P3_D_fp32_s42: done earlier -> skipped
+[17:56:35] [eval] P4_D_amp_fp16_s123: done earlier -> skipped
+[17:56:35] [eval] P4_D_amp_fp16_s2026: done earlier -> skipped
+[17:56:35] [eval] P4_D_amp_fp16_s42: done earlier -> skipped
+[17:56:35] [eval] P5_D_amp_bf16_s123: done earlier -> skipped
+[17:56:35] [eval] P5_D_amp_bf16_s2026: done earlier -> skipped
+[17:56:35] [eval] P5_D_amp_bf16_s42: done earlier -> skipped
+[17:56:35] [bench] inference benchmark done earlier -> skipped
+[17:56:35] [bench] train-step benchmark done earlier -> skipped
+[17:57:31] [pipeline] accuracy pass 0/1673 frames (15s)
+[17:59:09] [pipeline] accuracy pass 100/1673 frames (113s)
+[18:00:47] [pipeline] accuracy pass 200/1673 frames (211s)
+[18:03:13] [pipeline] accuracy pass 300/1673 frames (356s)
+[18:05:17] [pipeline] accuracy pass 400/1673 frames (481s)
+[18:06:47] [pipeline] accuracy pass 500/1673 frames (570s)
+[18:08:24] [pipeline] accuracy pass 600/1673 frames (668s)
+[18:09:52] [pipeline] accuracy pass 700/1673 frames (755s)
+[18:11:23] [pipeline] accuracy pass 800/1673 frames (847s)
+[18:12:50] [pipeline] accuracy pass 900/1673 frames (934s)
+[18:14:30] [pipeline] accuracy pass 1000/1673 frames (1034s)
+[18:16:29] [pipeline] accuracy pass 1100/1673 frames (1153s)
+[18:18:14] [pipeline] accuracy pass 1200/1673 frames (1258s)
+[18:19:53] [pipeline] accuracy pass 1300/1673 frames (1357s)
+[18:21:19] [pipeline] accuracy pass 1400/1673 frames (1443s)
+[18:23:05] [pipeline] accuracy pass 1500/1673 frames (1548s)
+[18:24:58] [pipeline] accuracy pass 1600/1673 frames (1662s)
+[18:28:06] [pipeline] C0_all_fp32: 2.23 FPS (excl. decode), OWL share 65%, peak 4581 MB
+[18:29:11] [pipeline] C1_rhinovit_amp_fp16: 2.12 FPS (excl. decode), OWL share 65%, peak 4582 MB
+[18:30:09] [pipeline] C2_detector_amp_fp16: 2.48 FPS (excl. decode), OWL share 64%, peak 4584 MB
+[18:31:07] [pipeline] C3_depth_amp_fp16: 2.49 FPS (excl. decode), OWL share 78%, peak 2650 MB
+[18:31:58] [pipeline] C4_full_mixed_fp16: 2.83 FPS (excl. decode), OWL share 77%, peak 2350 MB
+[18:32:46] [pipeline] C5_round2_reference: 3.11 FPS (excl. decode), OWL share 80%, peak 2323 MB
+[18:33:40] [pipeline] C6_fp16_deployment: 2.56 FPS (excl. decode), OWL share 76%, peak 2285 MB
+fp32: max|dp| vs export-time reference = 0.00e+00, top-1 identical = True -> PASS
+SELFTEST PASS
+[18:33:47] [export] P0_E_fp32_s123 -> deployments/rhinovit_amp  fp16 gate FAIL, selftest PASS
+[18:34:47] [freeze] 151 files hashed; .pth set read-only where the file system allows it
+[18:34:50] [report] reports/RHINOVIT_MIXED_PRECISION_REPORT.md (365 lines, 6 figures)
+[18:34:50] [all] finished
+[18:39:42] process start pid=1 argv=[] python=3.12.3 cwd=/workspace
+[18:39:46] === run_mixed_precision.py (no arguments -> --mode all) | cwd /workspace | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[18:39:54] [smoke] passed earlier -> skipped
+[18:39:54] [eval] r2_D_s123: done earlier -> skipped
+[18:39:54] [eval] r2_E_s123: done earlier -> skipped
+[18:39:54] [train] P0_E_fp32_s123: finished earlier -> skipped
+[18:39:54] [train] P1_E_amp_fp16_s123: finished earlier -> skipped
+[18:39:54] [train] P2_E_amp_bf16_s123: finished earlier -> skipped
+[18:39:54] [train] P3_D_fp32_s123: finished earlier -> skipped
+[18:39:54] [train] P4_D_amp_fp16_s123: finished earlier -> skipped
+[18:39:54] [train] P5_D_amp_bf16_s123: finished earlier -> skipped
+[18:39:54] [train] P0_E_fp32_s42: finished earlier -> skipped
+[18:39:54] [train] P1_E_amp_fp16_s42: finished earlier -> skipped
+[18:39:54] [train] P2_E_amp_bf16_s42: finished earlier -> skipped
+[18:39:54] [train] P3_D_fp32_s42: finished earlier -> skipped
+[18:39:54] [train] P4_D_amp_fp16_s42: finished earlier -> skipped
+[18:39:54] [train] P5_D_amp_bf16_s42: finished earlier -> skipped
+[18:39:54] [train] P0_E_fp32_s2026: finished earlier -> skipped
+[18:39:54] [train] P1_E_amp_fp16_s2026: finished earlier -> skipped
+[18:39:54] [train] P2_E_amp_bf16_s2026: finished earlier -> skipped
+[18:39:54] [train] P3_D_fp32_s2026: finished earlier -> skipped
+[18:39:54] [train] P4_D_amp_fp16_s2026: finished earlier -> skipped
+[18:39:54] [train] P5_D_amp_bf16_s2026: finished earlier -> skipped
+[18:39:54] [eval] P0_E_fp32_s123: done earlier -> skipped
+[18:39:54] [eval] P0_E_fp32_s2026: done earlier -> skipped
+[18:39:54] [eval] P0_E_fp32_s42: done earlier -> skipped
+[18:39:54] [eval] P1_E_amp_fp16_s123: done earlier -> skipped
+[18:39:54] [eval] P1_E_amp_fp16_s2026: done earlier -> skipped
+[18:39:54] [eval] P1_E_amp_fp16_s42: done earlier -> skipped
+[18:39:54] [eval] P2_E_amp_bf16_s123: done earlier -> skipped
+[18:39:54] [eval] P2_E_amp_bf16_s2026: done earlier -> skipped
+[18:39:54] [eval] P2_E_amp_bf16_s42: done earlier -> skipped
+[18:39:54] [eval] P3_D_fp32_s123: done earlier -> skipped
+[18:39:54] [eval] P3_D_fp32_s2026: done earlier -> skipped
+[18:39:54] [eval] P3_D_fp32_s42: done earlier -> skipped
+[18:39:54] [eval] P4_D_amp_fp16_s123: done earlier -> skipped
+[18:39:54] [eval] P4_D_amp_fp16_s2026: done earlier -> skipped
+[18:39:54] [eval] P4_D_amp_fp16_s42: done earlier -> skipped
+[18:39:54] [eval] P5_D_amp_bf16_s123: done earlier -> skipped
+[18:39:54] [eval] P5_D_amp_bf16_s2026: done earlier -> skipped
+[18:39:54] [eval] P5_D_amp_bf16_s42: done earlier -> skipped
+[18:39:54] [bench] inference benchmark done earlier -> skipped
+[18:39:54] [bench] train-step benchmark done earlier -> skipped
+[18:39:54] [pipeline] accuracy pass done earlier -> skipped
+[18:39:54] [pipeline] speed pass done earlier -> skipped
+[18:39:54] [export] deployment exported earlier -> skipped
+[18:40:20] [freeze] 153 files hashed; .pth set read-only where the file system allows it
+[18:40:22] [report] reports/RHINOVIT_MIXED_PRECISION_REPORT.md (371 lines, 6 figures)
+[18:40:22] [all] finished
+[20:28:46] process start pid=1 argv=[] python=3.12.3 cwd=/workspace
+[20:28:51] === run_mixed_precision.py (no arguments -> --mode all) | cwd /workspace | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[20:28:53] [smoke] passed earlier -> skipped
+[20:28:53] [eval] r2_D_s123: done earlier -> skipped
+[20:28:53] [eval] r2_E_s123: done earlier -> skipped
+[20:28:53] [train] P0_E_fp32_s123: finished earlier -> skipped
+[20:28:53] [train] P1_E_amp_fp16_s123: finished earlier -> skipped
+[20:28:53] [train] P2_E_amp_bf16_s123: finished earlier -> skipped
+[20:28:53] [train] P3_D_fp32_s123: finished earlier -> skipped
+[20:28:53] [train] P4_D_amp_fp16_s123: finished earlier -> skipped
+[20:28:53] [train] P5_D_amp_bf16_s123: finished earlier -> skipped
+[20:28:53] [train] P0_E_fp32_s42: finished earlier -> skipped
+[20:28:53] [train] P1_E_amp_fp16_s42: finished earlier -> skipped
+[20:28:53] [train] P2_E_amp_bf16_s42: finished earlier -> skipped
+[20:28:53] [train] P3_D_fp32_s42: finished earlier -> skipped
+[20:28:53] [train] P4_D_amp_fp16_s42: finished earlier -> skipped
+[20:28:53] [train] P5_D_amp_bf16_s42: finished earlier -> skipped
+[20:28:53] [train] P0_E_fp32_s2026: finished earlier -> skipped
+[20:28:53] [train] P1_E_amp_fp16_s2026: finished earlier -> skipped
+[20:28:53] [train] P2_E_amp_bf16_s2026: finished earlier -> skipped
+[20:28:53] [train] P3_D_fp32_s2026: finished earlier -> skipped
+[20:28:53] [train] P4_D_amp_fp16_s2026: finished earlier -> skipped
+[20:28:53] [train] P5_D_amp_bf16_s2026: finished earlier -> skipped
+[20:28:53] [eval] P0_E_fp32_s123: done earlier -> skipped
+[20:28:53] [eval] P0_E_fp32_s2026: done earlier -> skipped
+[20:28:53] [eval] P0_E_fp32_s42: done earlier -> skipped
+[20:28:53] [eval] P1_E_amp_fp16_s123: done earlier -> skipped
+[20:28:53] [eval] P1_E_amp_fp16_s2026: done earlier -> skipped
+[20:28:53] [eval] P1_E_amp_fp16_s42: done earlier -> skipped
+[20:28:53] [eval] P2_E_amp_bf16_s123: done earlier -> skipped
+[20:28:53] [eval] P2_E_amp_bf16_s2026: done earlier -> skipped
+[20:28:53] [eval] P2_E_amp_bf16_s42: done earlier -> skipped
+[20:28:53] [eval] P3_D_fp32_s123: done earlier -> skipped
+[20:28:53] [eval] P3_D_fp32_s2026: done earlier -> skipped
+[20:28:53] [eval] P3_D_fp32_s42: done earlier -> skipped
+[20:28:53] [eval] P4_D_amp_fp16_s123: done earlier -> skipped
+[20:28:53] [eval] P4_D_amp_fp16_s2026: done earlier -> skipped
+[20:28:53] [eval] P4_D_amp_fp16_s42: done earlier -> skipped
+[20:28:53] [eval] P5_D_amp_bf16_s123: done earlier -> skipped
+[20:28:53] [eval] P5_D_amp_bf16_s2026: done earlier -> skipped
+[20:28:53] [eval] P5_D_amp_bf16_s42: done earlier -> skipped
+[20:28:53] [bench] inference benchmark done earlier -> skipped
+[20:28:53] [bench] train-step benchmark done earlier -> skipped
+[20:28:53] [pipeline] accuracy pass done earlier -> skipped
+[20:28:53] [pipeline] speed pass done earlier -> skipped
+[20:28:53] [export] deployment exported earlier -> skipped
+[20:43:22] process start pid=1 argv=[] python=3.12.3 cwd=/workspace
+[20:43:27] === run_mixed_precision.py (no arguments -> --mode all) | cwd /workspace | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[20:43:29] [smoke] passed earlier -> skipped
+[20:43:29] [eval] r2_D_s123: done earlier -> skipped
+[20:43:29] [eval] r2_E_s123: done earlier -> skipped
+[20:43:29] [train] P0_E_fp32_s123: finished earlier -> skipped
+[20:43:29] [train] P1_E_amp_fp16_s123: finished earlier -> skipped
+[20:43:29] [train] P2_E_amp_bf16_s123: finished earlier -> skipped
+[20:43:29] [train] P3_D_fp32_s123: finished earlier -> skipped
+[20:43:29] [train] P4_D_amp_fp16_s123: finished earlier -> skipped
+[20:43:29] [train] P5_D_amp_bf16_s123: finished earlier -> skipped
+[20:43:29] [train] P0_E_fp32_s42: finished earlier -> skipped
+[20:43:29] [train] P1_E_amp_fp16_s42: finished earlier -> skipped
+[20:43:29] [train] P2_E_amp_bf16_s42: finished earlier -> skipped
+[20:43:29] [train] P3_D_fp32_s42: finished earlier -> skipped
+[20:43:29] [train] P4_D_amp_fp16_s42: finished earlier -> skipped
+[20:43:29] [train] P5_D_amp_bf16_s42: finished earlier -> skipped
+[20:43:29] [train] P0_E_fp32_s2026: finished earlier -> skipped
+[20:43:29] [train] P1_E_amp_fp16_s2026: finished earlier -> skipped
+[20:43:29] [train] P2_E_amp_bf16_s2026: finished earlier -> skipped
+[20:43:29] [train] P3_D_fp32_s2026: finished earlier -> skipped
+[20:43:29] [train] P4_D_amp_fp16_s2026: finished earlier -> skipped
+[20:43:29] [train] P5_D_amp_bf16_s2026: finished earlier -> skipped
+[20:43:29] [eval] P0_E_fp32_s123: done earlier -> skipped
+[20:43:29] [eval] P0_E_fp32_s2026: done earlier -> skipped
+[20:43:29] [eval] P0_E_fp32_s42: done earlier -> skipped
+[20:43:29] [eval] P1_E_amp_fp16_s123: done earlier -> skipped
+[20:43:29] [eval] P1_E_amp_fp16_s2026: done earlier -> skipped
+[20:43:29] [eval] P1_E_amp_fp16_s42: done earlier -> skipped
+[20:43:29] [eval] P2_E_amp_bf16_s123: done earlier -> skipped
+[20:43:29] [eval] P2_E_amp_bf16_s2026: done earlier -> skipped
+[20:43:29] [eval] P2_E_amp_bf16_s42: done earlier -> skipped
+[20:43:29] [eval] P3_D_fp32_s123: done earlier -> skipped
+[20:43:29] [eval] P3_D_fp32_s2026: done earlier -> skipped
+[20:43:29] [eval] P3_D_fp32_s42: done earlier -> skipped
+[20:43:29] [eval] P4_D_amp_fp16_s123: done earlier -> skipped
+[20:43:29] [eval] P4_D_amp_fp16_s2026: done earlier -> skipped
+[20:43:29] [eval] P4_D_amp_fp16_s42: done earlier -> skipped
+[20:43:29] [eval] P5_D_amp_bf16_s123: done earlier -> skipped
+[20:43:29] [eval] P5_D_amp_bf16_s2026: done earlier -> skipped
+[20:43:29] [eval] P5_D_amp_bf16_s42: done earlier -> skipped
+[20:43:29] [bench] inference benchmark done earlier -> skipped
+[20:43:29] [bench] train-step benchmark done earlier -> skipped
+[20:43:29] [pipeline] accuracy pass done earlier -> skipped
+[20:43:29] [pipeline] speed pass done earlier -> skipped
+[20:43:29] [export] deployment exported earlier -> skipped
+[20:43:55] [freeze] 153 files hashed; .pth set read-only where the file system allows it
+[20:43:59] [confusion] P0_E_fp32_s123: 3 splits x 4 precisions x 2
+[20:44:03] [confusion] P0_E_fp32_s2026: 3 splits x 4 precisions x 2
+[20:44:06] [confusion] P0_E_fp32_s42: 3 splits x 4 precisions x 2
+[20:44:09] [confusion] P1_E_amp_fp16_s123: 3 splits x 4 precisions x 2
+[20:44:13] [confusion] P1_E_amp_fp16_s2026: 3 splits x 4 precisions x 2
+[20:44:16] [confusion] P1_E_amp_fp16_s42: 3 splits x 4 precisions x 2
+[20:44:20] [confusion] P2_E_amp_bf16_s123: 3 splits x 4 precisions x 2
+[20:44:23] [confusion] P2_E_amp_bf16_s2026: 3 splits x 4 precisions x 2
+[20:44:27] [confusion] P2_E_amp_bf16_s42: 3 splits x 4 precisions x 2
+[20:44:30] [confusion] P3_D_fp32_s123: 3 splits x 4 precisions x 2
+[20:44:33] [confusion] P3_D_fp32_s2026: 3 splits x 4 precisions x 2
+[20:44:37] [confusion] P3_D_fp32_s42: 3 splits x 4 precisions x 2
+[20:44:40] [confusion] P4_D_amp_fp16_s123: 3 splits x 4 precisions x 2
+[20:44:44] [confusion] P4_D_amp_fp16_s2026: 3 splits x 4 precisions x 2
+[20:44:47] [confusion] P4_D_amp_fp16_s42: 3 splits x 4 precisions x 2
+[20:44:50] [confusion] P5_D_amp_bf16_s123: 3 splits x 4 precisions x 2
+[20:44:54] [confusion] P5_D_amp_bf16_s2026: 3 splits x 4 precisions x 2
+[20:44:57] [confusion] P5_D_amp_bf16_s42: 3 splits x 4 precisions x 2
+[20:45:01] [confusion] r2_D_s123: 3 splits x 4 precisions x 2
+[20:45:04] [confusion] r2_E_s123: 3 splits x 4 precisions x 2
+[20:45:06] [confusion] 480 matrices -> results/mixed_precision/figures/confusion
+[20:45:08] [report] reports/RHINOVIT_MIXED_PRECISION_REPORT.md (378 lines, 10 figures)
+[20:45:41] [package] writing 1905 files ...
+[20:49:20] [package] deployments/rhinovit_rtx4060_package.zip: 2.32 GiB, 1907 files
+[20:57:31] [package] self-test PASS (exit 0, 449s)
+[20:57:32] [all] finished

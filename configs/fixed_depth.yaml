@@ -1,0 +1,3 @@
+_base_: base.yaml
+name: C_fixed_alpha          # Model C: Z = E_patch + E_2D + alpha_fixed * E_depth
+model: {pe_mode: hybrid, alpha_learnable: false, alpha_init: 1.0}   # alpha_fixed=1.0 chosen on VAL from {0.1,0.5,1.0} (outputs/alpha_c_search)

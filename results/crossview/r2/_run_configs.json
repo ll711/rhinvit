@@ -1,0 +1,92 @@
+{
+ "r2_A_s123": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model A --seed 123 --k-blocks 4 --exp-id r2_A_s123 --protocol r2"
+ },
+ "r2_A_s2026": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model A --seed 2026 --k-blocks 4 --exp-id r2_A_s2026 --protocol r2"
+ },
+ "r2_A_s42": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model A --seed 42 --k-blocks 4 --exp-id r2_A_s42 --protocol r2"
+ },
+ "r2_B_s123": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model B --seed 123 --k-blocks 4 --exp-id r2_B_s123 --protocol r2"
+ },
+ "r2_B_s2026": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model B --seed 2026 --k-blocks 4 --exp-id r2_B_s2026 --protocol r2"
+ },
+ "r2_B_s42": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model B --seed 42 --k-blocks 4 --exp-id r2_B_s42 --protocol r2"
+ },
+ "r2_C_s123": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model C --seed 123 --k-blocks 4 --exp-id r2_C_s123 --protocol r2"
+ },
+ "r2_C_s2026": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model C --seed 2026 --k-blocks 4 --exp-id r2_C_s2026 --protocol r2"
+ },
+ "r2_C_s42": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model C --seed 42 --k-blocks 4 --exp-id r2_C_s42 --protocol r2"
+ },
+ "r2_D_s123": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model D --seed 123 --k-blocks 4 --exp-id r2_D_s123 --protocol r2"
+ },
+ "r2_D_s2026": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model D --seed 2026 --k-blocks 4 --exp-id r2_D_s2026 --protocol r2"
+ },
+ "r2_D_s42": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model D --seed 42 --k-blocks 4 --exp-id r2_D_s42 --protocol r2"
+ },
+ "r2_E_s123": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model E --seed 123 --k-blocks 4 --exp-id r2_E_s123 --protocol r2"
+ },
+ "r2_E_s2026": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model E --seed 2026 --k-blocks 4 --exp-id r2_E_s2026 --protocol r2"
+ },
+ "r2_E_s42": {
+  "protocol": "r2",
+  "code_sha16": "7d3a59303184c299",
+  "manifest_sha16": "3588c63afe3f1184",
+  "command": "scripts/crossview/train_species.py --model E --seed 42 --k-blocks 4 --exp-id r2_E_s42 --protocol r2"
+ }
+}

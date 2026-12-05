@@ -1,0 +1,140 @@
+Label,Category,Action,Description
+63,Affection,Holding hands,Include palm-on-palm
+65,Affection,Hugging,Include piggybacking
+106,Affection,Showing affection,Exclude other categories in Affection. Include using hands or head to rub the head of its young. 
+1,Aggressive,Attacking,"Animal rushes and leaps on another another with bites, pecks or kicks"
+14,Aggressive,Chasing,"Animal ""runs"" after the fleeing animal, however no biting occurs"
+17,Aggressive,Coiling,Animal (e.g. snake) makes a coil around itself
+18,Aggressive,Competing for dominance,Animal displays dominance (e.g. Bearing teeth) between individuals
+27,Aggressive,Disturbing another animal,Animal distracts / disturbs another animal. Sometimes calling for attention. Milder level as compared to fighting or playing
+47,Aggressive,Fighting,Include wrestling
+62,Aggressive,Hissing,Example: Snake feeling threatened and starts to hiss
+89,Aggressive,Pounding,Animal pounding its chest
+91,Aggressive,Preying,Predator observes (stalking) and waits for opportunate moment to strike its prey
+94,Aggressive,Rattling,Snake rattles its tail
+112,Aggressive,Spitting venom,Snake spits its venom at an object or animal
+137,Aggressive,Wrapping itself around prey,Animal wraps or coils itself around its prey (e.g. snake coils itself around its prey)
+138,Aggressive,Wrapping prey,Animal creates an enclosure around its prey (e.g. spider encasing its prey in spider silk)
+3,Communication,Barking,"Animal barks or roars at another animal, whereby the head movement is different from different types of calling"
+10,Communication,Calling,Other types of calls (e.g. horse neighs) that do not belong to bark / roar or chirp 
+15,Communication,Chirping,
+56,Communication,Giving off light,Animal (e.g. firefly) gives off light
+136,Communication,Waving,"Animal makes a hand movement, waving with its upper limbs"
+21,Death,Dead,Animal is lifeless and does not move
+39,Death,Dying,Animal is dying
+11,Defensive,Camouflaging,"Animal hides by concealing itself by using materials, colours or illumination"
+23,Defensive,Defensive rearing,"Animal suddenly changes its posture and launches itself upright (i.e., stands on its hind legs)"
+26,Defensive,Displaying defensive pose,Any other defensive actions that are not defensive rearing (e.g. primate bearing its teeth to its aggressor)
+29,Defensive,Doing a back kick,Animal kicks another animal with its rear legs (e.g. horses)
+42,Defensive,Escaping,"Animal makes a successful escape from the clutch, grip,or bite by its predator"
+51,Defensive,Fleeing,"Different from escaping, animal 'runs' away from its predator or danger, often with rapid change of direction but without having been caught first"
+96,Defensive,Retaliating,"Animal makes a defending attack (i.e., ""attacks"" its attacker back). Include ramming by goats"
+97,Defensive,Retreating,"Different from fleeing, the animal faces its predator while moving away from its predator. Include withdrawing"
+117,Defensive,Standing in alert,"Animal stands still on its hind legs, observes the situation and is ready to attack or escape"
+120,Defensive,Struggling,"Animal struggles from the clutch, grip, or bite by its predator"
+8,Feeding,Biting,"Animal sinks its teeth into the object or animal, but does not eat / feed / chew on the object or food"
+38,Feeding,Drinking,
+40,Feeding,Eating,"Include feeding, grazing, and gnawing"
+80,Feeding,Pecking,Example: Woodpecker repeatedly pecking on the bark (not food)
+105,Feeding,Sharing food,Animal transfers food / feeds another animal (usually its young or partner)
+50,General,Flapping its ears,Example: Elephant flapping its ears
+53,General,Gasping for air,Example: Fish struggling out of water
+68,General,Keeping still,"Animal makes no or minimal movement (i.e., animals staying still and alert)"
+75,General,Lying on top,Animal lie on top of another animal (e.g. snakes). Different from hugging which is for 4-legged animals
+79,General,Panting,Animal gasps for air
+111,General,Spitting,Animal makes a spitting action or spits out its food. Exclude spitting venom
+118,General,Startled,Animal is visibly shocked by an event or predator. Can include regurgitating / eviscerating
+119,General,Stinging,Example: Bee stinging another animal
+126,General,Tail swishing,Animal 'wags' / moves its tail repeatedly. Similar to elephant flapping its ears
+43,Life cycle,Exiting cocoon,Example: Butterfly emerging from cocoon
+55,Life cycle,Giving birth,Animal gives birth to its young or release its young into the wild
+60,Life cycle,Hatching,"Animal exits its shell, sometimes breaking the egg shell bits by bits"
+71,Life cycle,Laying eggs,
+77,Life cycle,Molting,Animal sheds its outer protective covering
+129,Life cycle,Undergoing chrysalis,Animal undergoes chrysalis but does not exit the cocoon
+22,Maintenance,Defecating,
+31,Maintenance,Doing a chin dip,Animal dips only its chin into the water
+32,Maintenance,Doing a face dip,Animal dips its entire face into the water
+58,Maintenance,Grooming,Animal grooms itself. Include scratching
+73,Maintenance,Licking,Animal licks an object
+82,Maintenance,Performing allo-grooming,Animal grooms (e.g. licks fur) the recipient. The recipient will usually be pre-occupied and may move around while being groomed
+83,Maintenance,Performing allo-preening,"Similar to performing allo-grooming, but exclusively to birds which may also pick its feathers"
+90,Maintenance,Preening,Animal grooms (e.g. licks fur) itself
+99,Maintenance,Rubbing its head,
+103,Maintenance,Shaking,"Rapid movement of its whole body, typically 'rocking' from side-to-side"
+104,Maintenance,Shaking head,"Rapid movement of its head only, typically 'rocking' from side-to-side"
+132,Maintenance,Urinating,
+135,Maintenance,Washing,Animal uses water to wash itself (e.g. splashes water on itself) 
+0,Movement,Abseiling,Animal lowers itself (e.g. spider lowers itself using its spider silk
+16,Movement,Climbing,Animal moves towards a taller structure. Not applicable for the movement of insects (i.e. insect crawling up the branch)
+24,Movement,Detaching as a parasite,Animal parasite exits its host
+25,Movement,Digging,Animal scrapes the ground with its upper / front limbs. Include burrowing
+28,Movement,Diving,"Animal makes a diving action (e.g. bird nosediving in the sky, fish diving back into the water)"
+30,Movement,Doing a backward tilt,"Animal tilts its head backwards, typically followed by rocking its head forward"
+33,Movement,Doing a neck raise,Animal stretches its neck
+34,Movement,Doing a side tilt,Animal tilts its body to its side (e.g. water bird tilting its body to its side on the water surface)
+36,Movement,Doing somersault,Animal flips itself and somersault in the air. Include doing back flip
+37,Movement,Drifting,"Animal threads / 'float' on water, without making any major movements"
+41,Movement,Entering its nest,
+44,Movement,Exiting nest,
+46,Movement,Falling,"Animal falls from a taller or slanted structure, or trips over an object"
+48,Movement,Flapping,Exclude animal flapping its tail. Example: Bird opening and closing its wings
+49,Movement,Flapping tail,Example: Bird flapping only its tail
+52,Movement,Flying,
+57,Movement,Gliding,"Animal is in the air but does not flap its wings, nor does it nosedive"
+59,Movement,Hanging,Animal hangs from a taller structure
+64,Movement,Hopping,Animal makes small jumping movement from one spot to another
+66,Movement,Immobilized,Animal is not moving as it is immobilized (e.g. poisoned) by another predator
+67,Movement,Jumping,"Animal makes large jumping movement from one spot to another (e.g. from lower to higher grounds), or on the same spot"
+69,Movement,Landing,Animal makes a landing (e.g. bird landing on a branch)
+72,Movement,Leaning,Animal leans on an object (e.g. branch)
+70,Movement,Lying down,Animal lying flat on the ground
+74,Movement,Lying on its side,Animal lying on its side
+76,Movement,Manipulating object,Animal holds and 'plays' with the object (e.g. primate picking up a rock and use it as a tool to crack an object)
+78,Movement,Moving,Animal moves from one spot to another. Include insects crawling. Include behaviours that cannot be described in other locomotive terms in the Movement category. 
+93,Movement,Pulling,Animal pulling another object (e.g. crab pulling the kelp towards itself)
+98,Movement,Rolling,Animal rolls over on its back and to its front
+100,Movement,Running,
+101,Movement,Running on water,"Example: Bird ""running"" on the surface of water"
+107,Movement,Sinking,Animal makes its way back into the water with its head upright
+108,Movement,Sitting,Animal sits with its rear limbs on the ground or branch
+113,Movement,Spreading,Animal spreads itself to make itself look bigger (e.g. octopus spreading its tentacles)
+114,Movement,Spreading wings,Example: Bird spreading its wings
+115,Movement,Squatting,Animal lowers its lower body but does not sit on the ground
+116,Movement,Standing,Animal pushes itself up from the ground (e.g. standing up on its fore limbs)
+121,Movement,Surfacing,Animal surfaces onto the water surface
+122,Movement,Swaying,"Animal makes a swaying movement, often from side-to-side"
+123,Movement,Swimming,"Animal swims in the water (e.g. fish), or on the surface of water (e.g. water birds)"
+125,Movement,Swinging,Example: Primate swinging from one branch to another
+128,Movement,Turning around,"Animal turns its body around, typically on the spot"
+130,Movement,Unmounting,Example: Horse unmounts from the back of another horse
+131,Movement,Unrolling,Animal unrolls itself from its rolled state
+133,Movement,Walking,Animal moves from one spot to another in a slow pace
+134,Movement,Walking on water,"Example: Bird ""walking"" on the surface of water"
+7,Prey,Being eaten,
+54,Prey,Getting bullied,Example: Animal is being pushed / passed around from one animal to another.
+88,Prey,Playing dead,Animal keeping still and pretending to be dead
+127,Prey,Trapped,"Animal is caught, sometimes struggling, in a trap created by predator (e.g. trapped in spider web)"
+95,Resting,Resting,"Animal lying on the ground or branch motionlessly, sometimes slowly opening and closing its eyes."
+109,Resting,Sleeping,"Animal lying on the ground or branch motionlessly, typically with its head on the ground or tucked into its body, and with eyes closed. "
+110,Resting,Sleeping in its nest,Similar to sleeping but mostly applied to birds sleeping in its nest
+2,Sensing,Attending,"Animal locates a stimulus of potential interest, and directs its attention (eyes, ears, face) towards it, and often keeping very still to observe the situation"
+45,Sensing,Exploring,"Animal approaches an object, or explores an area in search for something. Include foraging, investigating, or sniffing"
+61,Sensing,Having a flehmen response,Example: Horse curls its lip and flare its nostril
+102,Sensing,Sensing,Different from attending. Attention to the stimulus / stimuli is not fixated. Animal may continuously move its head to scan its surrounding
+19,Sexual,Dancing,"Animal makes calls and large movement with its body parts, sometimes to attend the attention of its potential partner"
+20,Sexual,Dancing on water,"Example: Water birds repeatedly ""dance"" / stand on water"
+35,Sexual,Doing push up,Example: Lizard lifting itself up from the ground or pushing itself away from an object
+84,Sexual,Performing copulatory mounting,"Animal mounts itself onto another animal, typically followed by copulation with another animal"
+81,Sexual,Performing sexual display,Animal makes movement to attract the attention of its partner
+85,Sexual,Performing sexual exploration,Animal explores the body of another animal
+86,Sexual,Performing sexual pursuit,"Animal moves and ""chases"" after its potential partner"
+92,Sexual,Puffing its throat,Example: frogs and toads that puff its throat to attract the attention of another animal
+9,Shelter,Building nest,"Animal builds a nest (e.g. including birds and marine animals such as fishes at ""seabed""). Include birds fluffing its nest to make it look taller"
+87,Social,Playing,"Animal playfully plays (e.g. huddle, jump on, jump over, playfully chase or bite) with another animal (e.g. lions rolling around each other)"
+124,Social,Swimming in circles,"Example: Water birds repeatedly swimming in circles, as part of social interaction or sexual display"
+4,Transport,Being carried,Animal is being carried on the back of another animal(s)
+5,Transport,Being carried in mouth,Animal is being held in the mouth and transported by another animal
+6,Transport,Being dragged,Animal is being held by the mouth of another animal and dragged along
+12,Transport,Carrying,"Animal carries objects, another animal or materials on its back"
+13,Transport,Carrying in mouth,Animal bites and carries an object or animal in its mouth

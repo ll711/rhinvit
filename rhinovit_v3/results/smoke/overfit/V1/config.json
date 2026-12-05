@@ -1,0 +1,81 @@
+{
+ "canvas": [
+  544,
+  960
+ ],
+ "dim": 256,
+ "num_queries": 100,
+ "dec_layers": 3,
+ "heads": 8,
+ "epochs": 16,
+ "batch_size": 8,
+ "imgs_per_epoch": {
+  "wb": 100,
+  "ap": 100
+ },
+ "lr_backbone": 0.0001,
+ "lr": 0.0004,
+ "weight_decay": 0.05,
+ "warmup_iters": 20,
+ "clip": 1.0,
+ "seed": 123,
+ "precision": "amp_fp16",
+ "loss_weights": {
+  "dense_obj": 1.0,
+  "dense_giou": 2.0,
+  "obj": 2.0,
+  "bbox_l1": 5.0,
+  "giou": 2.0,
+  "cls": 1.0,
+  "pose": 0.0
+ },
+ "match_cost": {
+  "obj": 2.0,
+  "bbox_l1": 5.0,
+  "giou": 2.0
+ },
+ "selection": "DA-val class-agnostic AP50:95 (COCO)",
+ "eval_frames": "every 5th annotated frame per WildBox segment (1 frame/s) for DA-val and DA-test; all AP-10K val/test images",
+ "decoder": false,
+ "multiscale": false,
+ "depth": false,
+ "init": "dino",
+ "name": "V1",
+ "role": "ViT + detection head + classification head",
+ "model_info": {
+  "init": "dino",
+  "reused_modules": [
+   "backbone <- timm vit_small_patch16_224.dino (150 tensors; the initialisation source of RhinoViT V1)"
+  ],
+  "new_modules": [
+   "feature pyramid",
+   "dense head",
+   "region projection",
+   "species head"
+  ],
+  "params": {
+   "backbone": 21665664,
+   "neck": 689664,
+   "dense": 1192710,
+   "region_proj": 98688,
+   "species": 10380,
+   "total": 23657106
+  }
+ },
+ "data": {
+  "train": {
+   "wildbox": 200,
+   "ap10k": 200
+  },
+  "val": {
+   "wildbox": 8,
+   "ap10k": 8
+  }
+ },
+ "iters_per_epoch": 25,
+ "total_iters": 400,
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "torch": "2.11.0+cu128",
+ "started": "2026-11-26T18:08:28",
+ "command": "/workspace/rhinovit_v3/rhinovit_v3.py"
+}

@@ -1,0 +1,42 @@
+{
+ "anchor": {
+  "source": "rhinovit_v3/checkpoints/V5/DONE.json",
+  "train_wall_time_h": 1.6652595376968384
+ },
+ "groups": {
+  "Baseline": {
+   "train_h": 1.6652595376968384,
+   "eval_h": 0.08,
+   "gpu_peak_alloc_MB_bs8": 5224.9990234375,
+   "storage_GB": 0.49506674095988273
+  },
+  "A_CvT": {
+   "train_h": 1.8738138011398129,
+   "eval_h": 0.08,
+   "gpu_peak_alloc_MB_bs8": 7099.12109375,
+   "storage_GB": 0.46502241533249616
+  },
+  "B_CvT_DepthInput": {
+   "train_h": 1.9837020487319068,
+   "eval_h": 0.08,
+   "gpu_peak_alloc_MB_bs8": 7332.4541015625,
+   "storage_GB": 0.4679279061406851
+  },
+  "C_CvT_DepthAttn": {
+   "train_h": 2.1237259815319653,
+   "eval_h": 0.08,
+   "gpu_peak_alloc_MB_bs8": 7630.1513671875,
+   "storage_GB": 0.46510329511016607
+  }
+ },
+ "depth_cache": {
+  "images": 29234,
+  "already_cached": 29234,
+  "est_h": 0.0,
+  "est_storage_GB": 1.31553
+ },
+ "ablation_bench_report_h": 0.5,
+ "total_h": 8.466501369100524,
+ "total_storage_GB": 3.20865035754323,
+ "gpu_memory_ok": true
+}

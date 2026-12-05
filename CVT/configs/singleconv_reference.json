@@ -1,0 +1,79 @@
+{
+  "seed": 123,
+  "encoder": {
+    "heads": 4,
+    "layers": 2,
+    "mlp_width": 256,
+    "checkpointing": true
+  },
+  "detection": {
+    "canvas": [
+      224,
+      384
+    ],
+    "dim": 256,
+    "num_queries": 100,
+    "dec_layers": 3,
+    "heads": 8,
+    "decoder": true,
+    "multiscale": true,
+    "depth": false,
+    "loss_weights": {
+      "dense_obj": 1.0,
+      "dense_giou": 2.0,
+      "obj": 2.0,
+      "bbox_l1": 5.0,
+      "giou": 2.0,
+      "cls": 1.0,
+      "pose": 0.0
+    },
+    "match_cost": {
+      "obj": 2.0,
+      "bbox_l1": 5.0,
+      "giou": 2.0
+    }
+  },
+  "pose": {
+    "input_size": 224,
+    "heatmap_size": 56,
+    "split_id": 1,
+    "bbox_padding": 1.25,
+    "sigma": 2.0,
+    "aug": {
+      "flip": 0.5,
+      "scale": [
+        0.75,
+        1.25
+      ],
+      "rot": 15.0,
+      "rot_prob": 0.6,
+      "brightness": 0.2,
+      "contrast": 0.2,
+      "saturation": 0.1
+    }
+  },
+  "initial_heads": {
+    "detection": "rhinovit_v3/checkpoints/V5/best.pth",
+    "pose": "checkpoints/rhinovit/seed123/best.pth"
+  },
+  "training": {
+    "epochs": 3,
+    "images_per_epoch": {
+      "wb": 2304,
+      "ap": 768
+    },
+    "effective_detection_batch": 8,
+    "max_detection_microbatch": 4,
+    "pose_batch": 4,
+    "det_eval_batch": 4,
+    "pose_eval_batch": 4,
+    "workers": 8,
+    "lr_encoder": 0.0005,
+    "lr_heads": 0.0002,
+    "weight_decay": 0.05,
+    "warmup_fraction": 0.05,
+    "grad_clip": 1.0,
+    "checkpoint_every_updates": 50
+  },
+  "design_note": "The 544x960 V3 canvas passed the memory check. Use 224x384 for the single formal run because the measured global-attention training cost at 544x960 was 9.3 times higher per image. The pose path keeps the original 224x224 input. All validation and test rows are retained."
+}

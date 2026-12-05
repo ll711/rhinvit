@@ -1,0 +1,10 @@
+{
+  "physical_cores": 16,
+  "logical_processors": 32,
+  "installed_ram_bytes": 66184880128,
+  "windows_name": "Microsoft Windows 11 家庭版 中文版",
+  "cpu": "AMD Ryzen 9 9955HX3D 16-Core Processor         ",
+  "windows_version": "10.0.26300",
+  "gpu_name_driver_vram_mib": "NVIDIA GeForce RTX 5080 Laptop GPU, 617.42, 16303",
+  "sampled_by": "Windows nvidia-smi + kernel32 GetSystemTimes and GlobalMemoryStatusEx"
+}

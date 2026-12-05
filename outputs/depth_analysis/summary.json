@@ -1,0 +1,10 @@
+{
+  "n_instances": 205,
+  "frac_rhino_closer_than_ring": 0.9121951219512195,
+  "median_fg_minus_ring": 0.2758609528305067,
+  "frac_box_covers_>50pct_image": 0.4195121951219512,
+  "n_images": 160,
+  "frac_images_positive_row_trend": 0.88125,
+  "median_row_trend_spearman": 0.7197361671134173,
+  "nonfinite_total": 0
+}

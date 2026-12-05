@@ -1,0 +1,3682 @@
+[
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 0,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000601.jpg",
+"time_s": 0.0,
+"mode": "detector",
+"bbox_xywh": [
+854.0,
+389.5,
+379.0,
+260.5
+],
+"detector_score": 0.4216,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8787,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 0,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000601.jpg",
+"time_s": 0.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+863.0,
+391.0,
+361.0,
+256.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.883,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 1,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000604.jpg",
+"time_s": 0.1,
+"mode": "detector",
+"bbox_xywh": [
+856.5,
+389.5,
+375.5,
+268.0
+],
+"detector_score": 0.3469,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8796,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 1,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000604.jpg",
+"time_s": 0.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+390.0,
+363.0,
+264.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8827,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 2,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000607.jpg",
+"time_s": 0.2,
+"mode": "detector",
+"bbox_xywh": [
+857.5,
+391.2,
+367.5,
+263.2
+],
+"detector_score": 0.4345,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8836,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 2,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000607.jpg",
+"time_s": 0.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+391.0,
+352.0,
+256.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8795,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 3,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000610.jpg",
+"time_s": 0.3,
+"mode": "detector",
+"bbox_xywh": [
+856.5,
+392.0,
+370.5,
+263.5
+],
+"detector_score": 0.4076,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8828,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 3,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000610.jpg",
+"time_s": 0.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+392.0,
+354.0,
+258.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8851,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 4,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000613.jpg",
+"time_s": 0.4,
+"mode": "detector",
+"bbox_xywh": [
+860.5,
+391.0,
+369.5,
+265.0
+],
+"detector_score": 0.4516,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8779,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 4,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000613.jpg",
+"time_s": 0.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+391.0,
+356.0,
+264.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8823,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 5,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000616.jpg",
+"time_s": 0.5,
+"mode": "detector",
+"bbox_xywh": [
+860.5,
+391.8,
+369.5,
+264.2
+],
+"detector_score": 0.4515,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8685,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 5,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000616.jpg",
+"time_s": 0.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+392.0,
+358.0,
+263.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8757,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 6,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000619.jpg",
+"time_s": 0.6,
+"mode": "detector",
+"bbox_xywh": [
+860.5,
+394.8,
+371.5,
+263.2
+],
+"detector_score": 0.4154,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8736,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 6,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000619.jpg",
+"time_s": 0.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+395.0,
+361.0,
+264.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8694,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 7,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000622.jpg",
+"time_s": 0.7,
+"mode": "detector",
+"bbox_xywh": [
+861.0,
+395.2,
+371.0,
+264.2
+],
+"detector_score": 0.5,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8726,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 7,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000622.jpg",
+"time_s": 0.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+396.0,
+361.0,
+263.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.872,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 8,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000625.jpg",
+"time_s": 0.8,
+"mode": "detector",
+"bbox_xywh": [
+856.5,
+398.0,
+370.5,
+263.5
+],
+"detector_score": 0.4718,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8697,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 8,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000625.jpg",
+"time_s": 0.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+399.0,
+359.0,
+260.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8527,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 9,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000628.jpg",
+"time_s": 0.9,
+"mode": "detector",
+"bbox_xywh": [
+854.5,
+399.2,
+379.5,
+264.8
+],
+"detector_score": 0.4188,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8685,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 9,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000628.jpg",
+"time_s": 0.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+401.0,
+363.0,
+263.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8725,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 10,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000631.jpg",
+"time_s": 1.0,
+"mode": "detector",
+"bbox_xywh": [
+850.5,
+401.0,
+374.5,
+263.5
+],
+"detector_score": 0.3453,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8797,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 10,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000631.jpg",
+"time_s": 1.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+862.0,
+404.0,
+355.0,
+257.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8845,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 11,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000634.jpg",
+"time_s": 1.1,
+"mode": "detector",
+"bbox_xywh": [
+851.0,
+402.8,
+370.0,
+260.8
+],
+"detector_score": 0.2897,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8743,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 11,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000634.jpg",
+"time_s": 1.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+860.0,
+406.0,
+359.0,
+252.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8824,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 12,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000637.jpg",
+"time_s": 1.2,
+"mode": "detector",
+"bbox_xywh": [
+856.5,
+407.8,
+364.5,
+254.2
+],
+"detector_score": 0.2863,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.891,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 12,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000637.jpg",
+"time_s": 1.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+861.0,
+407.0,
+359.0,
+244.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8863,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 13,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000640.jpg",
+"time_s": 1.3,
+"mode": "detector",
+"bbox_xywh": [
+857.0,
+409.5,
+362.0,
+256.0
+],
+"detector_score": 0.3709,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.88,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 13,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000640.jpg",
+"time_s": 1.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+410.0,
+356.0,
+243.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8844,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 14,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000643.jpg",
+"time_s": 1.4,
+"mode": "detector",
+"bbox_xywh": [
+860.5,
+412.5,
+356.5,
+254.0
+],
+"detector_score": 0.3865,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8856,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 14,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000643.jpg",
+"time_s": 1.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+413.0,
+352.0,
+245.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8819,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 15,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000646.jpg",
+"time_s": 1.5,
+"mode": "detector",
+"bbox_xywh": [
+859.5,
+416.0,
+360.5,
+251.5
+],
+"detector_score": 0.4893,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8807,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 15,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000646.jpg",
+"time_s": 1.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+416.0,
+353.0,
+244.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8861,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 16,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000649.jpg",
+"time_s": 1.6,
+"mode": "detector",
+"bbox_xywh": [
+862.0,
+418.2,
+360.0,
+252.2
+],
+"detector_score": 0.4583,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8837,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 16,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000649.jpg",
+"time_s": 1.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+418.0,
+353.0,
+246.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8907,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 17,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000652.jpg",
+"time_s": 1.7,
+"mode": "detector",
+"bbox_xywh": [
+863.5,
+423.2,
+359.5,
+252.2
+],
+"detector_score": 0.4207,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.871,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 17,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000652.jpg",
+"time_s": 1.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+424.0,
+352.0,
+244.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8844,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 18,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000655.jpg",
+"time_s": 1.8,
+"mode": "detector",
+"bbox_xywh": [
+864.0,
+427.2,
+355.0,
+255.2
+],
+"detector_score": 0.3998,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8867,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 18,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000655.jpg",
+"time_s": 1.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+429.0,
+348.0,
+244.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8882,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 19,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000658.jpg",
+"time_s": 1.9,
+"mode": "detector",
+"bbox_xywh": [
+865.5,
+430.8,
+357.5,
+253.2
+],
+"detector_score": 0.4392,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8916,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 19,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000658.jpg",
+"time_s": 1.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+432.0,
+350.0,
+244.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8953,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 20,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000661.jpg",
+"time_s": 2.0,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+433.5,
+350.0,
+255.0
+],
+"detector_score": 0.4122,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8843,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 20,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000661.jpg",
+"time_s": 2.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+435.0,
+345.0,
+246.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.885,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 21,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000664.jpg",
+"time_s": 2.1,
+"mode": "detector",
+"bbox_xywh": [
+865.5,
+439.0,
+346.5,
+257.5
+],
+"detector_score": 0.4549,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8794,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 21,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000664.jpg",
+"time_s": 2.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+869.0,
+441.0,
+343.0,
+246.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8768,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 22,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000667.jpg",
+"time_s": 2.2,
+"mode": "detector",
+"bbox_xywh": [
+859.0,
+447.8,
+354.0,
+253.8
+],
+"detector_score": 0.5415,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8843,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 22,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000667.jpg",
+"time_s": 2.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+869.0,
+446.0,
+341.0,
+245.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8869,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 23,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000670.jpg",
+"time_s": 2.3,
+"mode": "detector",
+"bbox_xywh": [
+860.5,
+451.0,
+352.5,
+252.0
+],
+"detector_score": 0.4264,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8696,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 23,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000670.jpg",
+"time_s": 2.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+450.0,
+343.0,
+245.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8754,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 24,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000673.jpg",
+"time_s": 2.4,
+"mode": "detector",
+"bbox_xywh": [
+858.0,
+453.2,
+349.0,
+253.2
+],
+"detector_score": 0.3501,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8716,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 24,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000673.jpg",
+"time_s": 2.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+454.0,
+341.0,
+249.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8512,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 25,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000676.jpg",
+"time_s": 2.5,
+"mode": "detector",
+"bbox_xywh": [
+851.0,
+457.0,
+355.0,
+254.0
+],
+"detector_score": 0.4078,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8683,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 25,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000676.jpg",
+"time_s": 2.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+862.0,
+458.0,
+341.0,
+250.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.871,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 26,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000679.jpg",
+"time_s": 2.6,
+"mode": "detector",
+"bbox_xywh": [
+858.0,
+462.8,
+347.0,
+260.8
+],
+"detector_score": 0.4087,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8425,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 26,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000679.jpg",
+"time_s": 2.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+464.0,
+334.0,
+246.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8644,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 27,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000682.jpg",
+"time_s": 2.7,
+"mode": "detector",
+"bbox_xywh": [
+860.5,
+467.0,
+339.5,
+263.5
+],
+"detector_score": 0.2651,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8583,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 27,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000682.jpg",
+"time_s": 2.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+468.0,
+326.0,
+245.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8761,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 28,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000685.jpg",
+"time_s": 2.8,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+469.8,
+332.0,
+278.2
+],
+"detector_score": 0.4039,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8665,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 28,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000685.jpg",
+"time_s": 2.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+870.0,
+470.0,
+323.0,
+274.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8503,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 29,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000688.jpg",
+"time_s": 2.9,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+475.8,
+330.0,
+273.8
+],
+"detector_score": 0.3666,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8593,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 29,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000688.jpg",
+"time_s": 2.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+870.0,
+476.0,
+320.0,
+272.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8545,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 30,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000691.jpg",
+"time_s": 3.0,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+478.8,
+328.0,
+277.8
+],
+"detector_score": 0.2557,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8682,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 30,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000691.jpg",
+"time_s": 3.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+870.0,
+480.0,
+317.0,
+275.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8622,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 31,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000694.jpg",
+"time_s": 3.1,
+"mode": "detector",
+"bbox_xywh": [
+865.0,
+484.2,
+329.0,
+277.2
+],
+"detector_score": 0.202,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8544,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 31,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000694.jpg",
+"time_s": 3.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+869.0,
+484.0,
+319.0,
+273.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8489,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 32,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000697.jpg",
+"time_s": 3.2,
+"mode": "detector",
+"bbox_xywh": [
+867.0,
+489.5,
+328.0,
+275.5
+],
+"detector_score": 0.3018,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8579,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 32,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000697.jpg",
+"time_s": 3.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+870.0,
+490.0,
+318.0,
+270.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8498,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 33,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000700.jpg",
+"time_s": 3.3,
+"mode": "detector",
+"bbox_xywh": [
+868.0,
+494.0,
+323.0,
+270.0
+],
+"detector_score": 0.3766,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8305,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 33,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000700.jpg",
+"time_s": 3.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+869.0,
+494.0,
+315.0,
+267.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.7938,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 34,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000703.jpg",
+"time_s": 3.4,
+"mode": "detector",
+"bbox_xywh": [
+862.0,
+498.8,
+326.0,
+272.8
+],
+"detector_score": 0.2595,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8446,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 34,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000703.jpg",
+"time_s": 3.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+497.0,
+312.0,
+271.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8352,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 35,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000706.jpg",
+"time_s": 3.5,
+"mode": "detector",
+"bbox_xywh": [
+863.0,
+503.5,
+324.0,
+273.5
+],
+"detector_score": 0.3461,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8515,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 35,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000706.jpg",
+"time_s": 3.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+503.0,
+312.0,
+273.0
+],
+"detector_score": null,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.8396,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 36,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000709.jpg",
+"time_s": 3.6,
+"mode": "detector",
+"bbox_xywh": [
+861.0,
+511.0,
+317.0,
+271.0
+],
+"detector_score": 0.3208,
+"species": "Elephant",
+"top1_species": "Elephant",
+"confidence": 0.834,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 36,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000709.jpg",
+"time_s": 3.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+509.0,
+305.0,
+270.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.7828,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 37,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000712.jpg",
+"time_s": 3.7,
+"mode": "detector",
+"bbox_xywh": [
+863.0,
+514.0,
+315.0,
+269.0
+],
+"detector_score": 0.4104,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.8049,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 37,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000712.jpg",
+"time_s": 3.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+512.0,
+305.0,
+265.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.7524,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 38,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000715.jpg",
+"time_s": 3.8,
+"mode": "detector",
+"bbox_xywh": [
+862.5,
+514.0,
+315.5,
+270.0
+],
+"detector_score": 0.5291,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.5767,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 38,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000715.jpg",
+"time_s": 3.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+514.0,
+306.0,
+263.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.5032,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 39,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000718.jpg",
+"time_s": 3.9,
+"mode": "detector",
+"bbox_xywh": [
+866.5,
+519.5,
+310.5,
+265.0
+],
+"detector_score": 0.4594,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.3049,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 39,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000718.jpg",
+"time_s": 3.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+869.0,
+520.0,
+305.0,
+260.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3011,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 40,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000721.jpg",
+"time_s": 4.0,
+"mode": "detector",
+"bbox_xywh": [
+865.5,
+522.5,
+307.5,
+261.5
+],
+"detector_score": 0.5878,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.477,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 40,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000721.jpg",
+"time_s": 4.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+869.0,
+522.0,
+302.0,
+257.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3155,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 41,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000724.jpg",
+"time_s": 4.1,
+"mode": "detector",
+"bbox_xywh": [
+862.5,
+522.0,
+307.5,
+261.0
+],
+"detector_score": 0.6477,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5116,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 41,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000724.jpg",
+"time_s": 4.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+522.0,
+301.0,
+257.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4366,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 42,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000727.jpg",
+"time_s": 4.2,
+"mode": "detector",
+"bbox_xywh": [
+863.5,
+520.5,
+301.5,
+254.0
+],
+"detector_score": 0.4685,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6598,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 42,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000727.jpg",
+"time_s": 4.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+519.0,
+299.0,
+255.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5874,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 43,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000730.jpg",
+"time_s": 4.3,
+"mode": "detector",
+"bbox_xywh": [
+867.5,
+517.5,
+298.5,
+258.0
+],
+"detector_score": 0.6594,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4592,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 43,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000730.jpg",
+"time_s": 4.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+869.0,
+517.0,
+296.0,
+253.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3961,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 44,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000733.jpg",
+"time_s": 4.4,
+"mode": "detector",
+"bbox_xywh": [
+869.0,
+515.5,
+296.0,
+255.0
+],
+"detector_score": 0.6536,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4279,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 44,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000733.jpg",
+"time_s": 4.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+872.0,
+514.0,
+292.0,
+247.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4662,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 45,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000736.jpg",
+"time_s": 4.5,
+"mode": "detector",
+"bbox_xywh": [
+860.0,
+512.0,
+299.0,
+263.5
+],
+"detector_score": 0.5507,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.345,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 45,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000736.jpg",
+"time_s": 4.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+508.0,
+293.0,
+256.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5253,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 46,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000739.jpg",
+"time_s": 4.6,
+"mode": "detector",
+"bbox_xywh": [
+862.5,
+504.5,
+298.5,
+264.5
+],
+"detector_score": 0.4203,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4467,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 46,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000739.jpg",
+"time_s": 4.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+502.0,
+293.0,
+257.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5274,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 47,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000742.jpg",
+"time_s": 4.7,
+"mode": "detector",
+"bbox_xywh": [
+863.5,
+497.0,
+296.5,
+261.5
+],
+"detector_score": 0.468,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6398,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 47,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000742.jpg",
+"time_s": 4.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+495.0,
+292.0,
+259.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6536,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 48,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000745.jpg",
+"time_s": 4.8,
+"mode": "detector",
+"bbox_xywh": [
+863.0,
+490.2,
+298.0,
+263.8
+],
+"detector_score": 0.4669,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6769,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 48,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000745.jpg",
+"time_s": 4.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+490.0,
+293.0,
+256.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6709,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 49,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000748.jpg",
+"time_s": 4.9,
+"mode": "detector",
+"bbox_xywh": [
+859.5,
+484.2,
+300.5,
+260.8
+],
+"detector_score": 0.4877,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6432,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 49,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000748.jpg",
+"time_s": 4.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+485.0,
+294.0,
+257.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6083,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 50,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000751.jpg",
+"time_s": 5.0,
+"mode": "detector",
+"bbox_xywh": [
+858.5,
+478.8,
+300.5,
+261.8
+],
+"detector_score": 0.5283,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5418,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 50,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000751.jpg",
+"time_s": 5.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+864.0,
+478.0,
+293.0,
+260.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6078,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 51,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000754.jpg",
+"time_s": 5.1,
+"mode": "detector",
+"bbox_xywh": [
+862.0,
+469.8,
+298.0,
+259.8
+],
+"detector_score": 0.5578,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5656,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 51,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000754.jpg",
+"time_s": 5.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+864.0,
+469.0,
+293.0,
+255.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4707,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 52,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000757.jpg",
+"time_s": 5.2,
+"mode": "detector",
+"bbox_xywh": [
+861.0,
+462.8,
+292.0,
+259.8
+],
+"detector_score": 0.4634,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6164,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 52,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000757.jpg",
+"time_s": 5.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+864.0,
+462.0,
+292.0,
+255.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5982,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 53,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000760.jpg",
+"time_s": 5.3,
+"mode": "detector",
+"bbox_xywh": [
+860.0,
+454.2,
+295.0,
+265.2
+],
+"detector_score": 0.4863,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6837,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 53,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000760.jpg",
+"time_s": 5.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+864.0,
+456.0,
+290.0,
+255.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6443,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 54,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000763.jpg",
+"time_s": 5.4,
+"mode": "detector",
+"bbox_xywh": [
+859.0,
+449.0,
+300.0,
+265.5
+],
+"detector_score": 0.4626,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6888,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 54,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000763.jpg",
+"time_s": 5.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+863.0,
+447.0,
+291.0,
+260.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7713,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 55,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000766.jpg",
+"time_s": 5.5,
+"mode": "detector",
+"bbox_xywh": [
+864.5,
+440.5,
+294.5,
+268.5
+],
+"detector_score": 0.5946,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8168,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 55,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000766.jpg",
+"time_s": 5.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+440.0,
+291.0,
+260.0
+],
+"detector_score": null,
+"species": "Other Animal",
+"top1_species": "Other Animal",
+"confidence": 0.8419,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 56,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000769.jpg",
+"time_s": 5.6,
+"mode": "detector",
+"bbox_xywh": [
+863.0,
+434.5,
+298.0,
+267.0
+],
+"detector_score": 0.4258,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7458,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 56,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000769.jpg",
+"time_s": 5.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+435.0,
+291.0,
+259.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7831,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 57,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000772.jpg",
+"time_s": 5.7,
+"mode": "detector",
+"bbox_xywh": [
+863.0,
+429.5,
+295.0,
+266.0
+],
+"detector_score": 0.416,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.73,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 57,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000772.jpg",
+"time_s": 5.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+430.0,
+287.0,
+257.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7384,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 58,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000775.jpg",
+"time_s": 5.8,
+"mode": "detector",
+"bbox_xywh": [
+862.5,
+425.2,
+296.5,
+268.8
+],
+"detector_score": 0.4388,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7167,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 58,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000775.jpg",
+"time_s": 5.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+866.0,
+426.0,
+285.0,
+258.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6999,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 59,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000778.jpg",
+"time_s": 5.9,
+"mode": "detector",
+"bbox_xywh": [
+862.5,
+419.0,
+296.5,
+275.0
+],
+"detector_score": 0.4355,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7155,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 59,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000778.jpg",
+"time_s": 5.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+419.0,
+286.0,
+263.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.7571,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 60,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000781.jpg",
+"time_s": 6.0,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+416.2,
+294.0,
+284.2
+],
+"detector_score": 0.3678,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5962,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 60,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000781.jpg",
+"time_s": 6.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+416.0,
+288.0,
+274.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6835,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 61,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000784.jpg",
+"time_s": 6.1,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+414.8,
+295.0,
+295.2
+],
+"detector_score": 0.3943,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5765,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 61,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000784.jpg",
+"time_s": 6.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+414.0,
+288.0,
+282.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6964,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 62,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000787.jpg",
+"time_s": 6.2,
+"mode": "detector",
+"bbox_xywh": [
+865.0,
+415.8,
+295.0,
+291.8
+],
+"detector_score": 0.351,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5536,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 62,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000787.jpg",
+"time_s": 6.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+416.0,
+285.0,
+283.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6105,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 63,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000790.jpg",
+"time_s": 6.3,
+"mode": "detector",
+"bbox_xywh": [
+865.5,
+419.2,
+292.5,
+288.8
+],
+"detector_score": 0.4594,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.626,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 63,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000790.jpg",
+"time_s": 6.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+419.0,
+283.0,
+285.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5504,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 64,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000793.jpg",
+"time_s": 6.4,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+428.2,
+287.0,
+287.8
+],
+"detector_score": 0.4194,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6057,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 64,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000793.jpg",
+"time_s": 6.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+428.0,
+284.0,
+287.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.634,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 65,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000796.jpg",
+"time_s": 6.5,
+"mode": "detector",
+"bbox_xywh": [
+868.5,
+442.0,
+286.5,
+291.5
+],
+"detector_score": 0.4214,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4695,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 65,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000796.jpg",
+"time_s": 6.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+870.0,
+442.0,
+281.0,
+287.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5506,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 66,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000799.jpg",
+"time_s": 6.6,
+"mode": "detector",
+"bbox_xywh": [
+864.5,
+449.8,
+284.5,
+290.8
+],
+"detector_score": 0.482,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5147,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 66,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000799.jpg",
+"time_s": 6.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+450.0,
+278.0,
+287.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5308,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 67,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000802.jpg",
+"time_s": 6.7,
+"mode": "detector",
+"bbox_xywh": [
+867.0,
+454.2,
+278.0,
+294.2
+],
+"detector_score": 0.417,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4711,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 67,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000802.jpg",
+"time_s": 6.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+455.0,
+276.0,
+288.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4712,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 68,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000805.jpg",
+"time_s": 6.8,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+456.2,
+276.0,
+298.2
+],
+"detector_score": 0.5177,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5638,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 68,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000805.jpg",
+"time_s": 6.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+869.0,
+458.0,
+272.0,
+290.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5288,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 69,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000808.jpg",
+"time_s": 6.9,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+456.2,
+272.0,
+298.2
+],
+"detector_score": 0.4892,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.6354,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 69,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000808.jpg",
+"time_s": 6.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+458.0,
+267.0,
+288.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.5468,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 70,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000811.jpg",
+"time_s": 7.0,
+"mode": "detector",
+"bbox_xywh": [
+866.0,
+457.2,
+266.0,
+283.2
+],
+"detector_score": 0.445,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4592,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 70,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000811.jpg",
+"time_s": 7.0,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+459.0,
+263.0,
+279.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4455,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 71,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000814.jpg",
+"time_s": 7.1,
+"mode": "detector",
+"bbox_xywh": [
+867.5,
+456.5,
+265.5,
+281.5
+],
+"detector_score": 0.4874,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4483,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 71,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000814.jpg",
+"time_s": 7.1,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+458.0,
+262.0,
+281.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4593,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 72,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000817.jpg",
+"time_s": 7.2,
+"mode": "detector",
+"bbox_xywh": [
+865.5,
+456.0,
+262.5,
+278.5
+],
+"detector_score": 0.3542,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.4384,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 72,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000817.jpg",
+"time_s": 7.2,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+456.0,
+261.0,
+276.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3681,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 73,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000820.jpg",
+"time_s": 7.3,
+"mode": "detector",
+"bbox_xywh": [
+868.0,
+453.0,
+259.0,
+272.5
+],
+"detector_score": 0.3556,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3786,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 73,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000820.jpg",
+"time_s": 7.3,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+455.0,
+257.0,
+267.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3689,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 74,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000823.jpg",
+"time_s": 7.4,
+"mode": "detector",
+"bbox_xywh": [
+865.0,
+452.2,
+262.0,
+260.8
+],
+"detector_score": 0.2417,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.4345,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 74,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000823.jpg",
+"time_s": 7.4,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+454.0,
+256.0,
+257.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.4956,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 75,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000826.jpg",
+"time_s": 7.5,
+"mode": "detector",
+"bbox_xywh": [
+865.5,
+452.2,
+260.5,
+259.8
+],
+"detector_score": 0.3087,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.472,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 75,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000826.jpg",
+"time_s": 7.5,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+454.0,
+254.0,
+256.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.4399,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 76,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000829.jpg",
+"time_s": 7.6,
+"mode": "detector",
+"bbox_xywh": [
+863.0,
+454.8,
+260.0,
+259.8
+],
+"detector_score": 0.3588,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.4195,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 76,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000829.jpg",
+"time_s": 7.6,
+"mode": "gt_boxes",
+"bbox_xywh": [
+868.0,
+455.0,
+253.0,
+256.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.3949,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 77,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000832.jpg",
+"time_s": 7.7,
+"mode": "detector",
+"bbox_xywh": [
+861.5,
+454.8,
+262.5,
+269.2
+],
+"detector_score": 0.2766,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.5075,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 77,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000832.jpg",
+"time_s": 7.7,
+"mode": "gt_boxes",
+"bbox_xywh": [
+865.0,
+455.0,
+255.0,
+260.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.3726,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 78,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000835.jpg",
+"time_s": 7.8,
+"mode": "detector",
+"bbox_xywh": [
+864.5,
+454.2,
+260.5,
+266.2
+],
+"detector_score": 0.2894,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.3261,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 78,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000835.jpg",
+"time_s": 7.8,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+456.0,
+254.0,
+259.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Other Animal",
+"confidence": 0.3173,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 79,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000838.jpg",
+"time_s": 7.9,
+"mode": "detector",
+"bbox_xywh": [
+863.0,
+455.5,
+262.0,
+269.0
+],
+"detector_score": 0.3177,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.6271,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+},
+{
+"segment": "elep1/DJI_20240119151048_0001_V/seg1",
+"frame_index": 79,
+"file": "elep1/DJI_20240119151048_0001_V/seg1/frame_000838.jpg",
+"time_s": 7.9,
+"mode": "gt_boxes",
+"bbox_xywh": [
+867.0,
+457.0,
+254.0,
+258.0
+],
+"detector_score": null,
+"species": "Unknown",
+"top1_species": "Elephant",
+"confidence": 0.4571,
+"unknown_threshold": 0.8136,
+"keypoints_xy_conf": null,
+"behaviour": null,
+"gt_species_in_frame": [
+"Elephant"
+]
+}
+]

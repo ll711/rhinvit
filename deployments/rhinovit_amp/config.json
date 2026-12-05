@@ -1,0 +1,219 @@
+{
+ "name": "RhinoViT mixed-precision deployment",
+ "created": "2026-11-24T18:33:44",
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "torch": "2.11.0+cu128",
+ "model": {
+  "letter": "E",
+  "model_py_experiment": "S1",
+  "uses_depth": true,
+  "pose_head": true,
+  "architecture": "model.py RhinoSpatialModel (ViT-S/16, 384-d, 12 layers, 6 heads, 2D PE, relative depth encoding, PatchHeatmapHead pose head) + SpeciesHead (CLS + attention-pooled patch tokens -> 11 classes)",
+  "spatial_config": {
+   "image_size": [
+    224,
+    224
+   ],
+   "patch_size": 16,
+   "embed_dim": 384,
+   "depth": 12,
+   "num_heads": 6,
+   "mlp_ratio": 4.0,
+   "num_keypoints": 17,
+   "head_channels": 128,
+   "heatmap_size": [
+    56,
+    56
+   ],
+   "depth_mode": "aligned",
+   "depth_alpha_init": 0.1,
+   "depth_clip": 3.0,
+   "dropout": 0.0,
+   "attention_dropout": 0.0,
+   "drop_path": 0.0
+  },
+  "n_params": 22878494
+ },
+ "source": {
+  "source_run": "P0_E_fp32_s123",
+  "source_checkpoint": "checkpoints/mixed_precision/P0_E_fp32_s123/best.pth",
+  "source_sha256": "5d71b53525be9fdb3beb58e41e0ae9870758fbd584bf3a7b036a23902622d660",
+  "training_precision": "fp32",
+  "epoch": 11,
+  "val": {
+   "fine_macroF1": 0.9227797183342953,
+   "fine_acc": 0.9672560576293385,
+   "coarse_balanced_acc": 0.9898275383070118,
+   "coarse_macroF1": 0.9855151013884079,
+   "rhino_recall": 1.0,
+   "rhino_precision": 0.9629629629629629
+  },
+  "selection_rule": "Model E, seed 123; training precision with the highest VALIDATION fine macro-F1 among P0/P1/P2 (tie -> fp32)"
+ },
+ "unknown_threshold": 0.6256768107414246,
+ "unknown_threshold_source": "close_val, fp32, 5th percentile of correct max-probability",
+ "class_mapping": {
+  "fine_classes": [
+   "Rhinoceros",
+   "Elephant",
+   "Hippopotamus",
+   "Buffalo",
+   "Zebra",
+   "Giraffe",
+   "Antelope",
+   "Horse",
+   "Cattle",
+   "Other Animal",
+   "Background"
+  ],
+  "coarse_classes": [
+   "Rhinoceros",
+   "Other Animal",
+   "Background"
+  ],
+  "fine_to_coarse": {
+   "Rhinoceros": "Rhinoceros",
+   "Elephant": "Other Animal",
+   "Hippopotamus": "Other Animal",
+   "Buffalo": "Other Animal",
+   "Zebra": "Other Animal",
+   "Giraffe": "Other Animal",
+   "Antelope": "Other Animal",
+   "Horse": "Other Animal",
+   "Cattle": "Other Animal",
+   "Other Animal": "Other Animal",
+   "Background": "Background"
+  },
+  "fine_to_coarse_index": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "decision": "fine = argmax of 11-way softmax; coarse = argmax of fine probabilities summed per coarse class; 'Unknown' when max fine probability < model's Unknown threshold (VALIDATION 5th percentile of correct max-probability)"
+ },
+ "input": {
+  "size": 224,
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ],
+  "crop": "square crop centred on the box, side 1.5 x max(w, h), warped to 224x224; RGB JPEG q95 + depth PNG uint8 round-trip; centre view with zoom 1.2 (CropDataset eval path)",
+  "depth": "Depth Anything V2 Small (HF depth-anything/Depth-Anything-V2-Small-hf), 518 px high, 2-98 percentile normalised per frame, 1 = near"
+ },
+ "detector": {
+  "model": "google/owlv2-base-patch16-ensemble",
+  "query": "a photo of an animal",
+  "operating_threshold": 0.2
+ },
+ "weights": {
+  "fp32": {
+   "file": "rhinovit_fp32.pth",
+   "sha256": "92d7262682ec6b20c18486fd1a22f33957eb9d81c070f4df498fad57e978402b",
+   "bytes": 91581195
+  },
+  "fp16": null
+ },
+ "training_checkpoint_bytes": {
+  "best.pth (FP32 master weights, no optimizer)": 91581787,
+  "last.pth (weights + AdamW + scheduler + GradScaler + RNG)": 158150921
+ },
+ "fp16_deploy_gate": {
+  "rules": {
+   "min_top1_agreement_fine": 0.999,
+   "min_top1_agreement_coarse": 0.999,
+   "min_unknown_agreement": 0.999,
+   "max_mean_abs_prob_diff": 0.001,
+   "max_abs_prob_diff": 0.05,
+   "max_pck0.1_drop_close_test": 0.005,
+   "all_outputs_finite": true
+  },
+  "checks": {
+   "close_val": {
+    "top1_agreement_fine": true,
+    "top1_agreement_coarse": true,
+    "unknown_agreement": false,
+    "mean_abs_prob_diff": true,
+    "max_abs_prob_diff": true,
+    "finite": true
+   },
+   "close_test": {
+    "top1_agreement_fine": true,
+    "top1_agreement_coarse": true,
+    "unknown_agreement": true,
+    "mean_abs_prob_diff": true,
+    "max_abs_prob_diff": true,
+    "finite": true,
+    "pck0.1_drop": true
+   },
+   "drone_test": {
+    "top1_agreement_fine": true,
+    "top1_agreement_coarse": true,
+    "unknown_agreement": true,
+    "mean_abs_prob_diff": true,
+    "max_abs_prob_diff": true,
+    "finite": true
+   }
+  },
+  "pass": false
+ },
+ "recommended_precision": "fp32",
+ "precision_options": {
+  "fp16": "FP16 weights (model.half() of FP32 weights), FP16 image input, FP32 depth input, no autocast",
+  "fp32": "FP32 weights, FP32 compute, TF32 off",
+  "amp_fp16": "FP32 weights + torch.autocast(float16)"
+ },
+ "reference_metrics": {
+  "close_test": {
+   "fp32": {
+    "coarse_balanced_accuracy": 0.9786162118780752,
+    "fine_macroF1_present_classes": 0.9239826998464674,
+    "rhino_recall": 0.9824561403508771,
+    "rhino_precision": 0.9491525423728814,
+    "unknown_rejection_rate": 0.07266775777414075,
+    "rhino_recall_with_unknown_as_miss": 0.9122807017543859
+   },
+   "fp16_deploy": {
+    "coarse_balanced_accuracy": 0.9786162118780752,
+    "fine_macroF1_present_classes": 0.9239826998464674,
+    "rhino_recall": 0.9824561403508771,
+    "rhino_precision": 0.9491525423728814,
+    "unknown_rejection_rate": 0.07234042553191489,
+    "rhino_recall_with_unknown_as_miss": 0.9122807017543859
+   }
+  },
+  "drone_test": {
+   "fp32": {
+    "coarse_balanced_accuracy": 0.951159907534739,
+    "fine_macroF1_present_classes": 0.9597094659213278,
+    "rhino_recall": 0.8856152512998267,
+    "rhino_precision": 0.9876781831360232,
+    "unknown_rejection_rate": 0.1535266330021176,
+    "rhino_recall_with_unknown_as_miss": 0.766681109185442
+   },
+   "fp16_deploy": {
+    "coarse_balanced_accuracy": 0.9507643713024301,
+    "fine_macroF1_present_classes": 0.9598441740282905,
+    "rhino_recall": 0.8849653379549394,
+    "rhino_precision": 0.9879081015719468,
+    "unknown_rejection_rate": 0.15409675842971168,
+    "rhino_recall_with_unknown_as_miss": 0.7651646447140381
+   }
+  }
+ },
+ "inference_rules": "model.eval(); model.requires_grad_(False); torch.inference_mode()",
+ "export_selftest": "PASS"
+}

@@ -1,0 +1,3 @@
+_base_: rhinovit.yaml
+name: D_ctrl_constant_depth  # control: RhinoViT with a constant depth map (no spatial depth info)
+model: {depth_control: constant}

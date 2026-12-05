@@ -1,0 +1,91 @@
+{
+ "canvas": [
+  544,
+  960
+ ],
+ "dim": 256,
+ "num_queries": 100,
+ "dec_layers": 3,
+ "heads": 8,
+ "epochs": 16,
+ "batch_size": 8,
+ "imgs_per_epoch": {
+  "wb": 100,
+  "ap": 100
+ },
+ "lr_backbone": 0.0001,
+ "lr": 0.0004,
+ "weight_decay": 0.05,
+ "warmup_iters": 20,
+ "clip": 1.0,
+ "seed": 123,
+ "precision": "amp_fp16",
+ "num_workers": 20,
+ "prefetch_factor": 4,
+ "loss_weights": {
+  "dense_obj": 1.0,
+  "dense_giou": 2.0,
+  "obj": 2.0,
+  "bbox_l1": 5.0,
+  "giou": 2.0,
+  "cls": 1.0,
+  "pose": 0.0
+ },
+ "match_cost": {
+  "obj": 2.0,
+  "bbox_l1": 5.0,
+  "giou": 2.0
+ },
+ "selection": "DA-val class-agnostic AP50:95 (COCO)",
+ "eval_frames": "every 5th annotated frame per WildBox segment (1 frame/s) for DA-val and DA-test; all AP-10K val/test images",
+ "backbone": "cvt",
+ "decoder": true,
+ "multiscale": true,
+ "depth": true,
+ "init": "cvt13",
+ "depth_mode": "attn",
+ "name": "C_CvT_DepthAttn",
+ "role": "A + depth-aware attention softmax(QK^T s + lambda B_D)V, B_D = f_theta(D_i - D_j) per head",
+ "model_info": {
+  "init": "cvt13",
+  "encoder": "CvT-13 (no explicit position encoding)",
+  "depth_mode": "attn",
+  "reused_modules": [
+   "backbone <- microsoft/cvt-13 (ImageNet-1k, transformers CvtModel encoder, 455 tensors)"
+  ],
+  "new_modules": [
+   "feature pyramid",
+   "dense head",
+   "region decoder",
+   "region projection",
+   "species head",
+   "13 x DepthBias (per CvT layer)"
+  ],
+  "params": {
+   "backbone": 19611712,
+   "neck": 2315328,
+   "dense": 1192712,
+   "decoder": 3889167,
+   "region_proj": 98688,
+   "species": 10380,
+   "depth_attn": 1189,
+   "total": 27119176
+  }
+ },
+ "data": {
+  "train": {
+   "wildbox": 200,
+   "ap10k": 200
+  },
+  "val": {
+   "wildbox": 8,
+   "ap10k": 8
+  }
+ },
+ "iters_per_epoch": 25,
+ "total_iters": 400,
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "torch": "2.11.0+cu128",
+ "started": "2026-11-27T13:22:00",
+ "command": "/workspace/RhinoViT V3-CvT-D.py"
+}

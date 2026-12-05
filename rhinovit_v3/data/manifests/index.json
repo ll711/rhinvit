@@ -1,0 +1,39 @@
+{
+ "created": "2026-11-26T18:05:06",
+ "sets": {
+  "wb_train": {
+   "n_images": 15760,
+   "n_boxes": 50295
+  },
+  "wb_val": {
+   "n_images": 693,
+   "n_boxes": 1748
+  },
+  "wb_test": {
+   "n_images": 2766,
+   "n_boxes": 11802
+  },
+  "ap_train": {
+   "n_images": 7023,
+   "n_boxes": 9122
+  },
+  "ap_val": {
+   "n_images": 995,
+   "n_boxes": 1272
+  },
+  "ap_test": {
+   "n_images": 1997,
+   "n_boxes": 2634
+  }
+ },
+ "wildbox_frames_outside_da_split_not_used": {
+  "WildBox_train.json": 26727
+ },
+ "wb_full_val_frames": 3461,
+ "wb_full_test_frames": 13810,
+ "rules": {
+  "wildbox": "DA split by flight day (datasets/manifests_crossview/da_split.json); val/test evaluated on every 5th annotated frame per segment",
+  "ap10k": "official split 1",
+  "labels": "RhinoViT fine classes (src/crossview/labels.py)"
+ }
+}

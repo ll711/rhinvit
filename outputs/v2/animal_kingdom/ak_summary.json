@@ -1,0 +1,102 @@
+{
+ "n_clips": 30100,
+ "official_split_counts": {
+  "train": 24004,
+  "test": 6096
+ },
+ "n_action_classes": 139,
+ "action_categories": {
+  "Movement": 46,
+  "Maintenance": 13,
+  "Aggressive": 13,
+  "Defensive": 10,
+  "General": 9,
+  "Sexual": 8,
+  "Life cycle": 6,
+  "Transport": 5,
+  "Communication": 5,
+  "Feeding": 5,
+  "Sensing": 4,
+  "Prey": 4,
+  "Affection": 3,
+  "Resting": 3,
+  "Death": 2,
+  "Social": 2,
+  "Shelter": 1
+ },
+ "animals_in_pairs_without_subclass_entry": 168,
+ "raw_cell_python_types": {
+  "plain": 29689,
+  "double_encoded": 411
+ },
+ "action_sheet_rows_without_label": [
+  {
+   "Label": NaN,
+   "Category": "Resting",
+   "Action": "Yawning",
+   "Description": "Animal makes a yawning action, with its mouth wide open and then closed"
+  }
+ ],
+ "pair_action_names_not_in_action_sheet": {
+  "Yawning": 77
+ },
+ "pair_action_case_variants_normalised": 7096,
+ "clips_where_pair_actions_differ_from_label_ids": 2374,
+ "rhino": {
+  "n_clips": 34,
+  "split": {
+   "test": 19,
+   "train": 15
+  },
+  "species_clip_counts": {
+   "Rhinoceros": 31,
+   "Rhinoceros Young": 1,
+   "White Rhinoceros": 3
+  },
+  "clips_with_other_species": 26,
+  "labels_per_clip": {
+   "count": 34.0,
+   "mean": 1.53,
+   "std": 0.79,
+   "min": 1.0,
+   "25%": 1.0,
+   "50%": 1.0,
+   "75%": 2.0,
+   "max": 4.0
+  },
+  "n_distinct_actions": 9
+ },
+ "large_herbivores": {
+  "subclasses": [
+   "Rhinoceros",
+   "Elephant",
+   "Hippopotamus",
+   "Giraffe",
+   "Zebra",
+   "Horse",
+   "Tapir",
+   "Cow / Buffalo / Bison",
+   "Deer / Antelope / Caribou / Moose",
+   "Goat / Sheep / Ibex",
+   "Alpaca / Camel"
+  ],
+  "n_unique_clips": 1085,
+  "clips_per_subclass": {
+   "Horse": 436,
+   "Deer / Antelope / Caribou / Moose": 259,
+   "Goat / Sheep / Ibex": 96,
+   "Elephant": 82,
+   "Giraffe": 76,
+   "Cow / Buffalo / Bison": 62,
+   "Rhinoceros": 34,
+   "Zebra": 28,
+   "Hippopotamus": 12,
+   "Tapir": 11,
+   "Alpaca / Camel": 1
+  },
+  "split": {
+   "train": 912,
+   "test": 173
+  }
+ }
+}

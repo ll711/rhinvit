@@ -1,0 +1,261 @@
+{
+ "started": "2026-11-26T18:26:57",
+ "checks": {
+  "data": {
+   "boxes_inside_canvas_and_valid": true,
+   "eval_letterbox_roundtrip_max_abs_px": 6.103515625e-05,
+   "pass": true,
+   "images": [
+    "data_check_0",
+    "data_check_1",
+    "data_check_2",
+    "data_check_3",
+    "data_check_4",
+    "data_check_5",
+    "data_check_6",
+    "data_check_7"
+   ]
+  },
+  "hungarian": {
+   "pass": true
+  },
+  "variants": {
+   "V1": {
+    "loss": {
+     "dense_obj": 1.185544490814209,
+     "dense_giou": 0.9323309659957886,
+     "cls": 2.3933029174804688,
+     "pose": 0.0,
+     "total": 5.443509101867676
+    },
+    "loss_finite": true,
+    "grads_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 2,
+     "amp_scale_used": 16384.0
+    },
+    "reused_modules": [
+     "backbone <- timm vit_small_patch16_224.dino (150 tensors; the initialisation source of RhinoViT V1)"
+    ],
+    "params": 23657106,
+    "peak_MB_bs2": 2145.1845703125,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "V2": {
+    "loss": {
+     "dense_obj": 1.1821352243423462,
+     "dense_giou": 0.9129679799079895,
+     "obj": 3.5269274711608887,
+     "bbox_l1": 0.6213807463645935,
+     "giou": 3.550349712371826,
+     "cls": 2.3842341899871826,
+     "pose": 0.0,
+     "total": 22.653764724731445
+    },
+    "loss_finite": true,
+    "grads_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 2,
+     "amp_scale_used": 16384.0
+    },
+    "reused_modules": [
+     "backbone <- timm vit_small_patch16_224.dino (150 tensors; the initialisation source of RhinoViT V1)"
+    ],
+    "params": 27545761,
+    "peak_MB_bs2": 2274.626953125,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "V3": {
+    "loss": {
+     "dense_obj": 1.0873589515686035,
+     "dense_giou": 0.9475806951522827,
+     "obj": 3.0326924324035645,
+     "bbox_l1": 0.5842708945274353,
+     "giou": 2.6755378246307373,
+     "cls": 2.484952926635742,
+     "pose": 0.0,
+     "total": 19.805288314819336
+    },
+    "loss_finite": true,
+    "grads_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 2,
+     "amp_scale_used": 16384.0
+    },
+    "reused_modules": [
+     "backbone <- timm vit_small_patch16_224.dino (150 tensors; the initialisation source of RhinoViT V1)"
+    ],
+    "params": 29171939,
+    "peak_MB_bs2": 3109.91455078125,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "V4": {
+    "loss": {
+     "dense_obj": 1.0566126108169556,
+     "dense_giou": 0.9467437863349915,
+     "obj": 2.885819911956787,
+     "bbox_l1": 0.6394706964492798,
+     "giou": 2.755063533782959,
+     "cls": 2.1441962718963623,
+     "pose": 0.0,
+     "total": 19.573415756225586
+    },
+    "loss_finite": true,
+    "grads_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 3,
+     "amp_scale_used": 8192.0
+    },
+    "reused_modules": [
+     "backbone <- timm vit_small_patch16_224.dino (150 tensors; the initialisation source of RhinoViT V1)"
+    ],
+    "params": 29322852,
+    "peak_MB_bs2": 3140.89208984375,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "V5": {
+    "loss": {
+     "dense_obj": 1.0483639240264893,
+     "dense_giou": 0.9292697310447693,
+     "obj": 2.998746633529663,
+     "bbox_l1": 0.6212670207023621,
+     "giou": 2.77274227142334,
+     "cls": 2.430741786956787,
+     "pose": 0.0,
+     "total": 19.986957550048828
+    },
+    "loss_finite": true,
+    "grads_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 3,
+     "amp_scale_used": 8192.0
+    },
+    "reused_modules": [
+     "backbone <- RhinoViT deployment deployments/rhinovit_amp/rhinovit_fp32.pth spatial.backbone.* (150 tensors)",
+     "species head <- RhinoViT species_head.* (6 tensors; attn + LayerNorm + Linear)"
+    ],
+    "params": 29171939,
+    "peak_MB_bs2": 3107.97998046875,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "V5_depth": {
+    "loss": {
+     "dense_obj": 1.0906161069869995,
+     "dense_giou": 0.9597834944725037,
+     "obj": 2.7954623699188232,
+     "bbox_l1": 0.451621949672699,
+     "giou": 2.1336464881896973,
+     "cls": 1.909182071685791,
+     "pose": 0.0,
+     "total": 17.03569221496582
+    },
+    "loss_finite": true,
+    "grads_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 2,
+     "amp_scale_used": 16384.0
+    },
+    "reused_modules": [
+     "backbone <- RhinoViT deployment deployments/rhinovit_amp/rhinovit_fp32.pth spatial.backbone.* (150 tensors)",
+     "species head <- RhinoViT species_head.* (6 tensors; attn + LayerNorm + Linear)",
+     "depth encoder <- RhinoViT spatial.depth_encoder.* (3 tensors; alpha = 0.1514)"
+    ],
+    "params": 29322852,
+    "peak_MB_bs2": 3140.89208984375,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   },
+   "V5_r1280": {
+    "loss": {
+     "dense_obj": 1.0443642139434814,
+     "dense_giou": 0.9627475738525391,
+     "obj": 3.3459525108337402,
+     "bbox_l1": 0.597285270690918,
+     "giou": 2.7030091285705566,
+     "cls": 2.0321998596191406,
+     "pose": 0.0,
+     "total": 20.086408615112305
+    },
+    "loss_finite": true,
+    "grads_finite": true,
+    "grad_check": {
+     "fp32_grads_finite": true,
+     "amp_grads_finite_after_backoff": true,
+     "amp_initial_scale": 65536.0,
+     "amp_skipped_steps": 3,
+     "amp_scale_used": 8192.0
+    },
+    "reused_modules": [
+     "backbone <- RhinoViT deployment deployments/rhinovit_amp/rhinovit_fp32.pth spatial.backbone.* (150 tensors)",
+     "species head <- RhinoViT species_head.* (6 tensors; attn + LayerNorm + Linear)"
+    ],
+    "params": 29171939,
+    "peak_MB_bs2": 5288.6171875,
+    "postprocess_boxes": [
+     100,
+     100
+    ]
+   }
+  },
+  "overfit": {
+   "V1": {
+    "train_AP50": 0.9922741866837874,
+    "train_AP50:95": 0.8377837913775017,
+    "species_acc_tp@0.3": 1.0,
+    "multi_object_images": 12,
+    "pass": true,
+    "reused_from_previous_attempt": true
+   },
+   "V3": {
+    "train_AP50": 1.0,
+    "train_AP50:95": 0.7465329021044225,
+    "species_acc_tp@0.3": 1.0,
+    "multi_object_images": 12,
+    "pass": true,
+    "reused_from_previous_attempt": true
+   }
+  }
+ },
+ "pass": true,
+ "gate": {
+  "overfit_ap50_min": 0.9,
+  "finite": true,
+  "grads": "FP32 gradients finite, and FP16-AMP gradients finite after the GradScaler back-off used in training (attempt 1 required finite gradients at the initial scale 65536 in a single step, which FP16 overflow makes fail by design; see smoke_report_attempt1.json)"
+ },
+ "finished": "2026-11-26T18:27:56"
+}

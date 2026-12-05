@@ -1,0 +1,7389 @@
+{
+ "run_id": "P3_D_fp32_s42",
+ "checkpoint": "checkpoints/mixed_precision/P3_D_fp32_s42/best.pth",
+ "checkpoint_sha256": "3db3fe6ae41270d67d3c35e448d1fb51f898089a1bc599226bad67011f8b4db8",
+ "unknown_threshold": 0.8255866169929504,
+ "unknown_threshold_note": "fixed for every inference precision (from the run's own VALIDATION pass)",
+ "precisions": [
+  "fp32",
+  "amp_fp16",
+  "amp_bf16",
+  "fp16_deploy"
+ ],
+ "policy": {
+  "fp32": "FP32 weights, FP32 compute, TF32 off",
+  "amp_fp16": "FP32 master weights, torch.autocast(float16), GradScaler (training)",
+  "amp_bf16": "FP32 master weights, torch.autocast(bfloat16), no GradScaler",
+  "fp16_deploy": "FP16 weights (model.half() of FP32 weights), FP16 image input, FP32 depth input, no autocast"
+ },
+ "splits": {
+  "close_val": {
+   "fp32": {
+    "n": 1527,
+    "counts_coarse": {
+     "Rhinoceros": 26,
+     "Other Animal": 1282,
+     "Background": 219
+    },
+    "coarse_accuracy": 0.9954158480681073,
+    "coarse_balanced_accuracy": 0.9692727435124802,
+    "coarse_macroF1": 0.9819438112735811,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "support": 26
+     },
+     "Other Animal": {
+      "precision": 0.9961089494163424,
+      "recall": 0.9984399375975039,
+      "f1": 0.9972730814179976,
+      "support": 1282
+     },
+     "Background": {
+      "precision": 0.9908256880733946,
+      "recall": 0.9863013698630136,
+      "f1": 0.988558352402746,
+      "support": 219
+     }
+    },
+    "rhino_recall": 0.9230769230769231,
+    "rhino_precision": 1.0,
+    "false_positive_rate_rhino": 0.0,
+    "other_animal_as_rhino_rate": 0.0,
+    "other_animal_as_background_rate": 0.0015600624024961,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.06548788474132286,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.07692307692307693,
+     "Other Animal": 0.07020280811232449,
+     "Background": 0.0365296803652968
+    },
+    "rhino_recall_with_unknown_as_miss": 0.9230769230769231,
+    "accepted_coarse_accuracy": 0.9985984583041345,
+    "fine_accuracy": 0.9803536345776032,
+    "fine_macroF1_present_classes": 0.9501996649910158,
+    "fine_balanced_accuracy": 0.9465797045456146,
+    "confusion_coarse": [
+     [
+      24,
+      2,
+      0
+     ],
+     [
+      0,
+      1280,
+      2
+     ],
+     [
+      0,
+      3,
+      216
+     ]
+    ],
+    "confusion_fine": [
+     [
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      27,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      22,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      29,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      25,
+      3,
+      0
+     ],
+     [
+      0,
+      1,
+      3,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      1018,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      217
+     ]
+    ],
+    "by_box_px": {
+     "other_animal_0-64": {
+      "n": 6,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_64-128": {
+      "n": 54,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "rhino_128-256": {
+      "n": 6,
+      "pred_rhino_rate": 0.8333333333333334,
+      "correct_coarse": 0.8333333333333334
+     },
+     "other_animal_128-256": {
+      "n": 227,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "rhino_256-inf": {
+      "n": 20,
+      "pred_rhino_rate": 0.95,
+      "correct_coarse": 0.95
+     },
+     "other_animal_256-inf": {
+      "n": 995,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9979899497487437
+     }
+    },
+    "by_species_raw": {
+     "Gorilla": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "alouatta": {
+      "n": 6,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "antelope": {
+      "n": 35,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9142857142857143
+     },
+     "argali sheep": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "background": {
+      "n": 219,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.0136986301369863,
+       "Background": 0.9863013698630136
+      },
+      "fine_correct": 0.9908675799086758
+     },
+     "beaver": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8947368421052632
+     },
+     "bison": {
+      "n": 34,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9705882352941176
+     },
+     "black bear": {
+      "n": 5,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "bobcat": {
+      "n": 23,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "brown bear": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "buffalo": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.88
+     },
+     "cat": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cheetah": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "chimpanzee": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9583333333333334
+     },
+     "cow": {
+      "n": 31,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8064516129032258
+     },
+     "deer": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9333333333333333
+     },
+     "dog": {
+      "n": 110,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.990909090909091
+     },
+     "elephant": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "fox": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "giraffe": {
+      "n": 31,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "gorilla": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hamster": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hippo": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9310344827586207
+     },
+     "horse": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9666666666666667
+     },
+     "jaguar": {
+      "n": 28,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9642857142857143
+     },
+     "leopard": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "lion": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "marmot": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "monkey": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "moose": {
+      "n": 27,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "mouse": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9473684210526315,
+       "Background": 0.05263157894736842
+      },
+      "fine_correct": 0.9473684210526315
+     },
+     "noisy night monkey": {
+      "n": 16,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "otter": {
+      "n": 27,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panda": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panther": {
+      "n": 15,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "pig": {
+      "n": 34,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "polar bear": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.95
+     },
+     "rabbit": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "raccoon": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rat": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.96,
+       "Background": 0.04
+      },
+      "fine_correct": 0.96
+     },
+     "rhino": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.9230769230769231,
+       "Other Animal": 0.07692307692307693,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9615384615384616
+     },
+     "sheep": {
+      "n": 40,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "skunk": {
+      "n": 23,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "snow leopard": {
+      "n": 8,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "spider monkey": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "squirrel": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "tiger": {
+      "n": 21,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "uakari": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "weasel": {
+      "n": 35,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "wolf": {
+      "n": 28,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "zebra": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9722222222222222
+     }
+    },
+    "by_source": {
+     "ap10k": {
+      "n": 1272,
+      "coarse_acc": 0.9968553459119497
+     },
+     "ap10k_bg": {
+      "n": 203,
+      "coarse_acc": 0.9852216748768473
+     },
+     "nestler": {
+      "n": 36,
+      "coarse_acc": 1.0
+     },
+     "nestler_bg": {
+      "n": 16,
+      "coarse_acc": 1.0
+     }
+    },
+    "ap10k_by_visible_keypoints": {
+     "1-10": {
+      "n": 702,
+      "coarse_acc": 0.9971509971509972
+     },
+     "11-14": {
+      "n": 308,
+      "coarse_acc": 0.9967532467532467
+     },
+     "15-17": {
+      "n": 262,
+      "coarse_acc": 0.9961832061068703
+     }
+    },
+    "outputs_finite": true,
+    "pose": {
+     "PCK@0.05": 0.46205842117968937,
+     "PCK@0.1": 0.6576808562002092,
+     "PCK@0.2": 0.8194254445964432,
+     "rhino_PCK@0.05": 0.7024539877300614,
+     "rhino_PCK@0.1": 0.8895705521472392,
+     "rhino_PCK@0.2": 0.9693251533742331,
+     "mean_error_px": 21.011490454099672,
+     "n_instances": 1272,
+     "n_visible_keypoints": 12427,
+     "normaliser_px": 179.20000000000002
+    }
+   },
+   "amp_fp16": {
+    "n": 1527,
+    "counts_coarse": {
+     "Rhinoceros": 26,
+     "Other Animal": 1282,
+     "Background": 219
+    },
+    "coarse_accuracy": 0.9954158480681073,
+    "coarse_balanced_accuracy": 0.9692727435124802,
+    "coarse_macroF1": 0.9819438112735811,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "support": 26
+     },
+     "Other Animal": {
+      "precision": 0.9961089494163424,
+      "recall": 0.9984399375975039,
+      "f1": 0.9972730814179976,
+      "support": 1282
+     },
+     "Background": {
+      "precision": 0.9908256880733946,
+      "recall": 0.9863013698630136,
+      "f1": 0.988558352402746,
+      "support": 219
+     }
+    },
+    "rhino_recall": 0.9230769230769231,
+    "rhino_precision": 1.0,
+    "false_positive_rate_rhino": 0.0,
+    "other_animal_as_rhino_rate": 0.0,
+    "other_animal_as_background_rate": 0.0015600624024961,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.06548788474132286,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.07692307692307693,
+     "Other Animal": 0.07020280811232449,
+     "Background": 0.0365296803652968
+    },
+    "rhino_recall_with_unknown_as_miss": 0.9230769230769231,
+    "accepted_coarse_accuracy": 0.9985984583041345,
+    "fine_accuracy": 0.9803536345776032,
+    "fine_macroF1_present_classes": 0.9501996649910158,
+    "fine_balanced_accuracy": 0.9465797045456146,
+    "confusion_coarse": [
+     [
+      24,
+      2,
+      0
+     ],
+     [
+      0,
+      1280,
+      2
+     ],
+     [
+      0,
+      3,
+      216
+     ]
+    ],
+    "confusion_fine": [
+     [
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      27,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      22,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      29,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      25,
+      3,
+      0
+     ],
+     [
+      0,
+      1,
+      3,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      1018,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      217
+     ]
+    ],
+    "by_box_px": {
+     "other_animal_0-64": {
+      "n": 6,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_64-128": {
+      "n": 54,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "rhino_128-256": {
+      "n": 6,
+      "pred_rhino_rate": 0.8333333333333334,
+      "correct_coarse": 0.8333333333333334
+     },
+     "other_animal_128-256": {
+      "n": 227,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "rhino_256-inf": {
+      "n": 20,
+      "pred_rhino_rate": 0.95,
+      "correct_coarse": 0.95
+     },
+     "other_animal_256-inf": {
+      "n": 995,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9979899497487437
+     }
+    },
+    "by_species_raw": {
+     "Gorilla": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "alouatta": {
+      "n": 6,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "antelope": {
+      "n": 35,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9142857142857143
+     },
+     "argali sheep": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "background": {
+      "n": 219,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.0136986301369863,
+       "Background": 0.9863013698630136
+      },
+      "fine_correct": 0.9908675799086758
+     },
+     "beaver": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8947368421052632
+     },
+     "bison": {
+      "n": 34,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9705882352941176
+     },
+     "black bear": {
+      "n": 5,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "bobcat": {
+      "n": 23,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "brown bear": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "buffalo": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.88
+     },
+     "cat": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cheetah": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "chimpanzee": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9583333333333334
+     },
+     "cow": {
+      "n": 31,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8064516129032258
+     },
+     "deer": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9333333333333333
+     },
+     "dog": {
+      "n": 110,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.990909090909091
+     },
+     "elephant": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "fox": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "giraffe": {
+      "n": 31,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "gorilla": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hamster": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hippo": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9310344827586207
+     },
+     "horse": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9666666666666667
+     },
+     "jaguar": {
+      "n": 28,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9642857142857143
+     },
+     "leopard": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "lion": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "marmot": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "monkey": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "moose": {
+      "n": 27,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "mouse": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9473684210526315,
+       "Background": 0.05263157894736842
+      },
+      "fine_correct": 0.9473684210526315
+     },
+     "noisy night monkey": {
+      "n": 16,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "otter": {
+      "n": 27,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panda": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panther": {
+      "n": 15,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "pig": {
+      "n": 34,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "polar bear": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.95
+     },
+     "rabbit": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "raccoon": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rat": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.96,
+       "Background": 0.04
+      },
+      "fine_correct": 0.96
+     },
+     "rhino": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.9230769230769231,
+       "Other Animal": 0.07692307692307693,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9615384615384616
+     },
+     "sheep": {
+      "n": 40,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "skunk": {
+      "n": 23,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "snow leopard": {
+      "n": 8,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "spider monkey": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "squirrel": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "tiger": {
+      "n": 21,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "uakari": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "weasel": {
+      "n": 35,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "wolf": {
+      "n": 28,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "zebra": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9722222222222222
+     }
+    },
+    "by_source": {
+     "ap10k": {
+      "n": 1272,
+      "coarse_acc": 0.9968553459119497
+     },
+     "ap10k_bg": {
+      "n": 203,
+      "coarse_acc": 0.9852216748768473
+     },
+     "nestler": {
+      "n": 36,
+      "coarse_acc": 1.0
+     },
+     "nestler_bg": {
+      "n": 16,
+      "coarse_acc": 1.0
+     }
+    },
+    "ap10k_by_visible_keypoints": {
+     "1-10": {
+      "n": 702,
+      "coarse_acc": 0.9971509971509972
+     },
+     "11-14": {
+      "n": 308,
+      "coarse_acc": 0.9967532467532467
+     },
+     "15-17": {
+      "n": 262,
+      "coarse_acc": 0.9961832061068703
+     }
+    },
+    "outputs_finite": true,
+    "pose": {
+     "PCK@0.05": 0.4614951315683592,
+     "PCK@0.1": 0.657439446366782,
+     "PCK@0.2": 0.818862154985113,
+     "rhino_PCK@0.05": 0.7024539877300614,
+     "rhino_PCK@0.1": 0.8895705521472392,
+     "rhino_PCK@0.2": 0.9693251533742331,
+     "mean_error_px": 21.047218237578818,
+     "n_instances": 1272,
+     "n_visible_keypoints": 12427,
+     "normaliser_px": 179.20000000000002
+    }
+   },
+   "amp_bf16": {
+    "n": 1527,
+    "counts_coarse": {
+     "Rhinoceros": 26,
+     "Other Animal": 1282,
+     "Background": 219
+    },
+    "coarse_accuracy": 0.9954158480681073,
+    "coarse_balanced_accuracy": 0.9692727435124802,
+    "coarse_macroF1": 0.9819438112735811,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "support": 26
+     },
+     "Other Animal": {
+      "precision": 0.9961089494163424,
+      "recall": 0.9984399375975039,
+      "f1": 0.9972730814179976,
+      "support": 1282
+     },
+     "Background": {
+      "precision": 0.9908256880733946,
+      "recall": 0.9863013698630136,
+      "f1": 0.988558352402746,
+      "support": 219
+     }
+    },
+    "rhino_recall": 0.9230769230769231,
+    "rhino_precision": 1.0,
+    "false_positive_rate_rhino": 0.0,
+    "other_animal_as_rhino_rate": 0.0,
+    "other_animal_as_background_rate": 0.0015600624024961,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.06548788474132286,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.07692307692307693,
+     "Other Animal": 0.07020280811232449,
+     "Background": 0.0365296803652968
+    },
+    "rhino_recall_with_unknown_as_miss": 0.9230769230769231,
+    "accepted_coarse_accuracy": 0.9985984583041345,
+    "fine_accuracy": 0.9803536345776032,
+    "fine_macroF1_present_classes": 0.9501996649910158,
+    "fine_balanced_accuracy": 0.9465797045456146,
+    "confusion_coarse": [
+     [
+      24,
+      2,
+      0
+     ],
+     [
+      0,
+      1280,
+      2
+     ],
+     [
+      0,
+      3,
+      216
+     ]
+    ],
+    "confusion_fine": [
+     [
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      27,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      22,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      29,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      25,
+      3,
+      0
+     ],
+     [
+      0,
+      1,
+      3,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      1018,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      217
+     ]
+    ],
+    "by_box_px": {
+     "other_animal_0-64": {
+      "n": 6,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_64-128": {
+      "n": 54,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "rhino_128-256": {
+      "n": 6,
+      "pred_rhino_rate": 0.8333333333333334,
+      "correct_coarse": 0.8333333333333334
+     },
+     "other_animal_128-256": {
+      "n": 227,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "rhino_256-inf": {
+      "n": 20,
+      "pred_rhino_rate": 0.95,
+      "correct_coarse": 0.95
+     },
+     "other_animal_256-inf": {
+      "n": 995,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9979899497487437
+     }
+    },
+    "by_species_raw": {
+     "Gorilla": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "alouatta": {
+      "n": 6,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "antelope": {
+      "n": 35,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9142857142857143
+     },
+     "argali sheep": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "background": {
+      "n": 219,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.0136986301369863,
+       "Background": 0.9863013698630136
+      },
+      "fine_correct": 0.9908675799086758
+     },
+     "beaver": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8947368421052632
+     },
+     "bison": {
+      "n": 34,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9705882352941176
+     },
+     "black bear": {
+      "n": 5,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "bobcat": {
+      "n": 23,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "brown bear": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "buffalo": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.88
+     },
+     "cat": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cheetah": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "chimpanzee": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9583333333333334
+     },
+     "cow": {
+      "n": 31,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8064516129032258
+     },
+     "deer": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9333333333333333
+     },
+     "dog": {
+      "n": 110,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.990909090909091
+     },
+     "elephant": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "fox": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "giraffe": {
+      "n": 31,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "gorilla": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hamster": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hippo": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9310344827586207
+     },
+     "horse": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9666666666666667
+     },
+     "jaguar": {
+      "n": 28,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9642857142857143
+     },
+     "leopard": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "lion": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "marmot": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "monkey": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "moose": {
+      "n": 27,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "mouse": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9473684210526315,
+       "Background": 0.05263157894736842
+      },
+      "fine_correct": 0.9473684210526315
+     },
+     "noisy night monkey": {
+      "n": 16,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "otter": {
+      "n": 27,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panda": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panther": {
+      "n": 15,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "pig": {
+      "n": 34,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "polar bear": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.95
+     },
+     "rabbit": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "raccoon": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rat": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.96,
+       "Background": 0.04
+      },
+      "fine_correct": 0.96
+     },
+     "rhino": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.9230769230769231,
+       "Other Animal": 0.07692307692307693,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9615384615384616
+     },
+     "sheep": {
+      "n": 40,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "skunk": {
+      "n": 23,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "snow leopard": {
+      "n": 8,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "spider monkey": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "squirrel": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "tiger": {
+      "n": 21,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "uakari": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "weasel": {
+      "n": 35,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "wolf": {
+      "n": 28,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "zebra": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9722222222222222
+     }
+    },
+    "by_source": {
+     "ap10k": {
+      "n": 1272,
+      "coarse_acc": 0.9968553459119497
+     },
+     "ap10k_bg": {
+      "n": 203,
+      "coarse_acc": 0.9852216748768473
+     },
+     "nestler": {
+      "n": 36,
+      "coarse_acc": 1.0
+     },
+     "nestler_bg": {
+      "n": 16,
+      "coarse_acc": 1.0
+     }
+    },
+    "ap10k_by_visible_keypoints": {
+     "1-10": {
+      "n": 702,
+      "coarse_acc": 0.9971509971509972
+     },
+     "11-14": {
+      "n": 308,
+      "coarse_acc": 0.9967532467532467
+     },
+     "15-17": {
+      "n": 262,
+      "coarse_acc": 0.9961832061068703
+     }
+    },
+    "outputs_finite": true,
+    "pose": {
+     "PCK@0.05": 0.46117325179045626,
+     "PCK@0.1": 0.657761326144685,
+     "PCK@0.2": 0.8193449746519675,
+     "rhino_PCK@0.05": 0.7055214723926381,
+     "rhino_PCK@0.1": 0.8834355828220859,
+     "rhino_PCK@0.2": 0.9693251533742331,
+     "mean_error_px": 21.026996947860848,
+     "n_instances": 1272,
+     "n_visible_keypoints": 12427,
+     "normaliser_px": 179.20000000000002
+    }
+   },
+   "fp16_deploy": {
+    "n": 1527,
+    "counts_coarse": {
+     "Rhinoceros": 26,
+     "Other Animal": 1282,
+     "Background": 219
+    },
+    "coarse_accuracy": 0.9954158480681073,
+    "coarse_balanced_accuracy": 0.9692727435124802,
+    "coarse_macroF1": 0.9819438112735811,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "support": 26
+     },
+     "Other Animal": {
+      "precision": 0.9961089494163424,
+      "recall": 0.9984399375975039,
+      "f1": 0.9972730814179976,
+      "support": 1282
+     },
+     "Background": {
+      "precision": 0.9908256880733946,
+      "recall": 0.9863013698630136,
+      "f1": 0.988558352402746,
+      "support": 219
+     }
+    },
+    "rhino_recall": 0.9230769230769231,
+    "rhino_precision": 1.0,
+    "false_positive_rate_rhino": 0.0,
+    "other_animal_as_rhino_rate": 0.0,
+    "other_animal_as_background_rate": 0.0015600624024961,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.06548788474132286,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.07692307692307693,
+     "Other Animal": 0.07020280811232449,
+     "Background": 0.0365296803652968
+    },
+    "rhino_recall_with_unknown_as_miss": 0.9230769230769231,
+    "accepted_coarse_accuracy": 0.9985984583041345,
+    "fine_accuracy": 0.9803536345776032,
+    "fine_macroF1_present_classes": 0.9501996649910158,
+    "fine_balanced_accuracy": 0.9465797045456146,
+    "confusion_coarse": [
+     [
+      24,
+      2,
+      0
+     ],
+     [
+      0,
+      1280,
+      2
+     ],
+     [
+      0,
+      3,
+      216
+     ]
+    ],
+    "confusion_fine": [
+     [
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      27,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      22,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      29,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      25,
+      3,
+      0
+     ],
+     [
+      0,
+      1,
+      3,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      1018,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      217
+     ]
+    ],
+    "by_box_px": {
+     "other_animal_0-64": {
+      "n": 6,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_64-128": {
+      "n": 54,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "rhino_128-256": {
+      "n": 6,
+      "pred_rhino_rate": 0.8333333333333334,
+      "correct_coarse": 0.8333333333333334
+     },
+     "other_animal_128-256": {
+      "n": 227,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "rhino_256-inf": {
+      "n": 20,
+      "pred_rhino_rate": 0.95,
+      "correct_coarse": 0.95
+     },
+     "other_animal_256-inf": {
+      "n": 995,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9979899497487437
+     }
+    },
+    "by_species_raw": {
+     "Gorilla": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "alouatta": {
+      "n": 6,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "antelope": {
+      "n": 35,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9142857142857143
+     },
+     "argali sheep": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "background": {
+      "n": 219,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.0136986301369863,
+       "Background": 0.9863013698630136
+      },
+      "fine_correct": 0.9908675799086758
+     },
+     "beaver": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8947368421052632
+     },
+     "bison": {
+      "n": 34,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9705882352941176
+     },
+     "black bear": {
+      "n": 5,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "bobcat": {
+      "n": 23,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "brown bear": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "buffalo": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.88
+     },
+     "cat": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cheetah": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "chimpanzee": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9583333333333334
+     },
+     "cow": {
+      "n": 31,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8064516129032258
+     },
+     "deer": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9333333333333333
+     },
+     "dog": {
+      "n": 110,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.990909090909091
+     },
+     "elephant": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "fox": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "giraffe": {
+      "n": 31,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "gorilla": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hamster": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hippo": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9310344827586207
+     },
+     "horse": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9666666666666667
+     },
+     "jaguar": {
+      "n": 28,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9642857142857143
+     },
+     "leopard": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "lion": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "marmot": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "monkey": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "moose": {
+      "n": 27,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "mouse": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9473684210526315,
+       "Background": 0.05263157894736842
+      },
+      "fine_correct": 0.9473684210526315
+     },
+     "noisy night monkey": {
+      "n": 16,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "otter": {
+      "n": 27,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panda": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panther": {
+      "n": 15,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "pig": {
+      "n": 34,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "polar bear": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.95
+     },
+     "rabbit": {
+      "n": 22,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "raccoon": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rat": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.96,
+       "Background": 0.04
+      },
+      "fine_correct": 0.96
+     },
+     "rhino": {
+      "n": 26,
+      "pred_coarse": {
+       "Rhinoceros": 0.9230769230769231,
+       "Other Animal": 0.07692307692307693,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9615384615384616
+     },
+     "sheep": {
+      "n": 40,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "skunk": {
+      "n": 23,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "snow leopard": {
+      "n": 8,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "spider monkey": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "squirrel": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "tiger": {
+      "n": 21,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "uakari": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "weasel": {
+      "n": 35,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "wolf": {
+      "n": 28,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "zebra": {
+      "n": 36,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9722222222222222
+     }
+    },
+    "by_source": {
+     "ap10k": {
+      "n": 1272,
+      "coarse_acc": 0.9968553459119497
+     },
+     "ap10k_bg": {
+      "n": 203,
+      "coarse_acc": 0.9852216748768473
+     },
+     "nestler": {
+      "n": 36,
+      "coarse_acc": 1.0
+     },
+     "nestler_bg": {
+      "n": 16,
+      "coarse_acc": 1.0
+     }
+    },
+    "ap10k_by_visible_keypoints": {
+     "1-10": {
+      "n": 702,
+      "coarse_acc": 0.9971509971509972
+     },
+     "11-14": {
+      "n": 308,
+      "coarse_acc": 0.9967532467532467
+     },
+     "15-17": {
+      "n": 262,
+      "coarse_acc": 0.9961832061068703
+     }
+    },
+    "outputs_finite": true,
+    "pose": {
+     "PCK@0.05": 0.4614146616238835,
+     "PCK@0.1": 0.6570370966444034,
+     "PCK@0.2": 0.8187816850406373,
+     "rhino_PCK@0.05": 0.7024539877300614,
+     "rhino_PCK@0.1": 0.8865030674846626,
+     "rhino_PCK@0.2": 0.9693251533742331,
+     "mean_error_px": 21.043163077652892,
+     "n_instances": 1272,
+     "n_visible_keypoints": 12427,
+     "normaliser_px": 179.20000000000002
+    }
+   }
+  },
+  "close_test": {
+   "fp32": {
+    "n": 3055,
+    "counts_coarse": {
+     "Rhinoceros": 57,
+     "Other Animal": 2602,
+     "Background": 396
+    },
+    "coarse_accuracy": 0.9941080196399346,
+    "coarse_balanced_accuracy": 0.9855514365304406,
+    "coarse_macroF1": 0.9862484756039903,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 0.9824561403508771,
+      "recall": 0.9824561403508771,
+      "f1": 0.9824561403508771,
+      "support": 57
+     },
+     "Other Animal": {
+      "precision": 0.9961597542242704,
+      "recall": 0.9969254419677172,
+      "f1": 0.996542451018056,
+      "support": 2602
+     },
+     "Background": {
+      "precision": 0.9822335025380711,
+      "recall": 0.9772727272727273,
+      "f1": 0.979746835443038,
+      "support": 396
+     }
+    },
+    "rhino_recall": 0.9824561403508771,
+    "rhino_precision": 0.9824561403508771,
+    "false_positive_rate_rhino": 0.000333555703802535,
+    "other_animal_as_rhino_rate": 0.0003843197540353574,
+    "other_animal_as_background_rate": 0.002690238278247502,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.08085106382978724,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.2807017543859649,
+     "Other Animal": 0.08186010760953114,
+     "Background": 0.045454545454545456
+    },
+    "rhino_recall_with_unknown_as_miss": 0.7192982456140351,
+    "accepted_coarse_accuracy": 0.9989316239316239,
+    "fine_accuracy": 0.979050736497545,
+    "fine_macroF1_present_classes": 0.9615324788365943,
+    "fine_balanced_accuracy": 0.9655683904689966,
+    "confusion_coarse": [
+     [
+      56,
+      1,
+      0
+     ],
+     [
+      1,
+      2594,
+      7
+     ],
+     [
+      0,
+      9,
+      387
+     ]
+    ],
+    "confusion_fine": [
+     [
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      63,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      62,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      71,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      79,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      52,
+      0,
+      7,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      58,
+      6,
+      0
+     ],
+     [
+      1,
+      0,
+      4,
+      0,
+      0,
+      2,
+      15,
+      0,
+      6,
+      2018,
+      6
+     ],
+     [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      388
+     ]
+    ],
+    "by_box_px": {
+     "other_animal_0-64": {
+      "n": 16,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_64-128": {
+      "n": 169,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9940828402366864
+     },
+     "rhino_128-256": {
+      "n": 9,
+      "pred_rhino_rate": 1.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_128-256": {
+      "n": 511,
+      "pred_rhino_rate": 0.0019569471624266144,
+      "correct_coarse": 0.9902152641878669
+     },
+     "rhino_256-inf": {
+      "n": 48,
+      "pred_rhino_rate": 0.9791666666666666,
+      "correct_coarse": 0.9791666666666666
+     },
+     "other_animal_256-inf": {
+      "n": 1906,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9989506820566632
+     }
+    },
+    "by_species_raw": {
+     "Gorilla": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "alouatta": {
+      "n": 13,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "antelope": {
+      "n": 75,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.96
+     },
+     "argali sheep": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.95
+     },
+     "background": {
+      "n": 396,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.022727272727272728,
+       "Background": 0.9772727272727273
+      },
+      "fine_correct": 0.9797979797979798
+     },
+     "beaver": {
+      "n": 37,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9459459459459459,
+       "Background": 0.05405405405405406
+      },
+      "fine_correct": 0.918918918918919
+     },
+     "bison": {
+      "n": 67,
+      "pred_coarse": {
+       "Rhinoceros": 0.014925373134328358,
+       "Other Animal": 0.9850746268656716,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9701492537313433
+     },
+     "black bear": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "bobcat": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9767441860465116,
+       "Background": 0.023255813953488372
+      },
+      "fine_correct": 0.9767441860465116
+     },
+     "brown bear": {
+      "n": 46,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9782608695652174
+     },
+     "buffalo": {
+      "n": 74,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9864864864864865,
+       "Background": 0.013513513513513514
+      },
+      "fine_correct": 0.9594594594594594
+     },
+     "cat": {
+      "n": 85,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cheetah": {
+      "n": 44,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "chimpanzee": {
+      "n": 55,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cow": {
+      "n": 64,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.90625
+     },
+     "deer": {
+      "n": 97,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9896907216494846,
+       "Background": 0.010309278350515464
+      },
+      "fine_correct": 0.845360824742268
+     },
+     "dog": {
+      "n": 225,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9955555555555555
+     },
+     "elephant": {
+      "n": 64,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.984375
+     },
+     "fox": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "giraffe": {
+      "n": 72,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "gorilla": {
+      "n": 49,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hamster": {
+      "n": 48,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hippo": {
+      "n": 63,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9841269841269841
+     },
+     "horse": {
+      "n": 59,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8813559322033898
+     },
+     "jaguar": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "king cheetah": {
+      "n": 6,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8333333333333334
+     },
+     "leopard": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "lion": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9814814814814815,
+       "Background": 0.018518518518518517
+      },
+      "fine_correct": 0.9814814814814815
+     },
+     "marmot": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "monkey": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "moose": {
+      "n": 46,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9782608695652174
+     },
+     "mouse": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "noisy night monkey": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "otter": {
+      "n": 52,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9615384615384616
+     },
+     "panda": {
+      "n": 47,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panther": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "pig": {
+      "n": 66,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9696969696969697
+     },
+     "polar bear": {
+      "n": 45,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rabbit": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "raccoon": {
+      "n": 45,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rat": {
+      "n": 48,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rhino": {
+      "n": 57,
+      "pred_coarse": {
+       "Rhinoceros": 0.9824561403508771,
+       "Other Animal": 0.017543859649122806,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9824561403508771
+     },
+     "sheep": {
+      "n": 97,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9896907216494846,
+       "Background": 0.010309278350515464
+      },
+      "fine_correct": 0.9690721649484536
+     },
+     "skunk": {
+      "n": 39,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "snow leopard": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "spider monkey": {
+      "n": 63,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "squirrel": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "tiger": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "uakari": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "weasel": {
+      "n": 57,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "wolf": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "zebra": {
+      "n": 79,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     }
+    },
+    "by_source": {
+     "ap10k": {
+      "n": 2634,
+      "coarse_acc": 0.9965831435079726
+     },
+     "ap10k_bg": {
+      "n": 382,
+      "coarse_acc": 0.9764397905759162
+     },
+     "nestler": {
+      "n": 25,
+      "coarse_acc": 1.0
+     },
+     "nestler_bg": {
+      "n": 14,
+      "coarse_acc": 1.0
+     }
+    },
+    "ap10k_by_visible_keypoints": {
+     "1-10": {
+      "n": 1405,
+      "coarse_acc": 0.9950177935943061
+     },
+     "11-14": {
+      "n": 658,
+      "coarse_acc": 0.9984802431610942
+     },
+     "15-17": {
+      "n": 571,
+      "coarse_acc": 0.9982486865148862
+     }
+    },
+    "outputs_finite": true,
+    "pose": {
+     "PCK@0.05": 0.46665651644336176,
+     "PCK@0.1": 0.665347137637028,
+     "PCK@0.2": 0.8190088306942753,
+     "rhino_PCK@0.05": 0.7124277456647399,
+     "rhino_PCK@0.1": 0.8930635838150289,
+     "rhino_PCK@0.2": 0.9725433526011561,
+     "mean_error_px": 20.861377752037267,
+     "n_instances": 2634,
+     "n_visible_keypoints": 26272,
+     "normaliser_px": 179.20000000000002
+    }
+   },
+   "amp_fp16": {
+    "n": 3055,
+    "counts_coarse": {
+     "Rhinoceros": 57,
+     "Other Animal": 2602,
+     "Background": 396
+    },
+    "coarse_accuracy": 0.9941080196399346,
+    "coarse_balanced_accuracy": 0.9855514365304406,
+    "coarse_macroF1": 0.9862484756039903,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 0.9824561403508771,
+      "recall": 0.9824561403508771,
+      "f1": 0.9824561403508771,
+      "support": 57
+     },
+     "Other Animal": {
+      "precision": 0.9961597542242704,
+      "recall": 0.9969254419677172,
+      "f1": 0.996542451018056,
+      "support": 2602
+     },
+     "Background": {
+      "precision": 0.9822335025380711,
+      "recall": 0.9772727272727273,
+      "f1": 0.979746835443038,
+      "support": 396
+     }
+    },
+    "rhino_recall": 0.9824561403508771,
+    "rhino_precision": 0.9824561403508771,
+    "false_positive_rate_rhino": 0.000333555703802535,
+    "other_animal_as_rhino_rate": 0.0003843197540353574,
+    "other_animal_as_background_rate": 0.002690238278247502,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.08117839607201309,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.2807017543859649,
+     "Other Animal": 0.08224442736356649,
+     "Background": 0.045454545454545456
+    },
+    "rhino_recall_with_unknown_as_miss": 0.7192982456140351,
+    "accepted_coarse_accuracy": 0.9989312433202707,
+    "fine_accuracy": 0.979050736497545,
+    "fine_macroF1_present_classes": 0.9615324788365943,
+    "fine_balanced_accuracy": 0.9655683904689966,
+    "confusion_coarse": [
+     [
+      56,
+      1,
+      0
+     ],
+     [
+      1,
+      2594,
+      7
+     ],
+     [
+      0,
+      9,
+      387
+     ]
+    ],
+    "confusion_fine": [
+     [
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      63,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      62,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      71,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      79,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      52,
+      0,
+      7,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      58,
+      6,
+      0
+     ],
+     [
+      1,
+      0,
+      4,
+      0,
+      0,
+      2,
+      15,
+      0,
+      6,
+      2018,
+      6
+     ],
+     [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      388
+     ]
+    ],
+    "by_box_px": {
+     "other_animal_0-64": {
+      "n": 16,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_64-128": {
+      "n": 169,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9940828402366864
+     },
+     "rhino_128-256": {
+      "n": 9,
+      "pred_rhino_rate": 1.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_128-256": {
+      "n": 511,
+      "pred_rhino_rate": 0.0019569471624266144,
+      "correct_coarse": 0.9902152641878669
+     },
+     "rhino_256-inf": {
+      "n": 48,
+      "pred_rhino_rate": 0.9791666666666666,
+      "correct_coarse": 0.9791666666666666
+     },
+     "other_animal_256-inf": {
+      "n": 1906,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9989506820566632
+     }
+    },
+    "by_species_raw": {
+     "Gorilla": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "alouatta": {
+      "n": 13,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "antelope": {
+      "n": 75,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.96
+     },
+     "argali sheep": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.95
+     },
+     "background": {
+      "n": 396,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.022727272727272728,
+       "Background": 0.9772727272727273
+      },
+      "fine_correct": 0.9797979797979798
+     },
+     "beaver": {
+      "n": 37,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9459459459459459,
+       "Background": 0.05405405405405406
+      },
+      "fine_correct": 0.918918918918919
+     },
+     "bison": {
+      "n": 67,
+      "pred_coarse": {
+       "Rhinoceros": 0.014925373134328358,
+       "Other Animal": 0.9850746268656716,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9701492537313433
+     },
+     "black bear": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "bobcat": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9767441860465116,
+       "Background": 0.023255813953488372
+      },
+      "fine_correct": 0.9767441860465116
+     },
+     "brown bear": {
+      "n": 46,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9782608695652174
+     },
+     "buffalo": {
+      "n": 74,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9864864864864865,
+       "Background": 0.013513513513513514
+      },
+      "fine_correct": 0.9594594594594594
+     },
+     "cat": {
+      "n": 85,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cheetah": {
+      "n": 44,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "chimpanzee": {
+      "n": 55,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cow": {
+      "n": 64,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.90625
+     },
+     "deer": {
+      "n": 97,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9896907216494846,
+       "Background": 0.010309278350515464
+      },
+      "fine_correct": 0.845360824742268
+     },
+     "dog": {
+      "n": 225,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9955555555555555
+     },
+     "elephant": {
+      "n": 64,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.984375
+     },
+     "fox": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "giraffe": {
+      "n": 72,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "gorilla": {
+      "n": 49,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hamster": {
+      "n": 48,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hippo": {
+      "n": 63,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9841269841269841
+     },
+     "horse": {
+      "n": 59,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8813559322033898
+     },
+     "jaguar": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "king cheetah": {
+      "n": 6,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8333333333333334
+     },
+     "leopard": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "lion": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9814814814814815,
+       "Background": 0.018518518518518517
+      },
+      "fine_correct": 0.9814814814814815
+     },
+     "marmot": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "monkey": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "moose": {
+      "n": 46,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9782608695652174
+     },
+     "mouse": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "noisy night monkey": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "otter": {
+      "n": 52,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9615384615384616
+     },
+     "panda": {
+      "n": 47,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panther": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "pig": {
+      "n": 66,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9696969696969697
+     },
+     "polar bear": {
+      "n": 45,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rabbit": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "raccoon": {
+      "n": 45,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rat": {
+      "n": 48,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rhino": {
+      "n": 57,
+      "pred_coarse": {
+       "Rhinoceros": 0.9824561403508771,
+       "Other Animal": 0.017543859649122806,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9824561403508771
+     },
+     "sheep": {
+      "n": 97,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9896907216494846,
+       "Background": 0.010309278350515464
+      },
+      "fine_correct": 0.9690721649484536
+     },
+     "skunk": {
+      "n": 39,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "snow leopard": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "spider monkey": {
+      "n": 63,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "squirrel": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "tiger": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "uakari": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "weasel": {
+      "n": 57,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "wolf": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "zebra": {
+      "n": 79,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     }
+    },
+    "by_source": {
+     "ap10k": {
+      "n": 2634,
+      "coarse_acc": 0.9965831435079726
+     },
+     "ap10k_bg": {
+      "n": 382,
+      "coarse_acc": 0.9764397905759162
+     },
+     "nestler": {
+      "n": 25,
+      "coarse_acc": 1.0
+     },
+     "nestler_bg": {
+      "n": 14,
+      "coarse_acc": 1.0
+     }
+    },
+    "ap10k_by_visible_keypoints": {
+     "1-10": {
+      "n": 1405,
+      "coarse_acc": 0.9950177935943061
+     },
+     "11-14": {
+      "n": 658,
+      "coarse_acc": 0.9984802431610942
+     },
+     "15-17": {
+      "n": 571,
+      "coarse_acc": 0.9982486865148862
+     }
+    },
+    "outputs_finite": true,
+    "pose": {
+     "PCK@0.05": 0.46661845310596833,
+     "PCK@0.1": 0.6656897076735688,
+     "PCK@0.2": 0.8190468940316687,
+     "rhino_PCK@0.05": 0.7138728323699421,
+     "rhino_PCK@0.1": 0.8930635838150289,
+     "rhino_PCK@0.2": 0.9725433526011561,
+     "mean_error_px": 20.86473653025434,
+     "n_instances": 2634,
+     "n_visible_keypoints": 26272,
+     "normaliser_px": 179.20000000000002
+    }
+   },
+   "amp_bf16": {
+    "n": 3055,
+    "counts_coarse": {
+     "Rhinoceros": 57,
+     "Other Animal": 2602,
+     "Background": 396
+    },
+    "coarse_accuracy": 0.9944353518821604,
+    "coarse_balanced_accuracy": 0.9849658988580465,
+    "coarse_macroF1": 0.9867109458773244,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 0.9824561403508771,
+      "recall": 0.9824561403508771,
+      "f1": 0.9824561403508771,
+      "support": 57
+     },
+     "Other Animal": {
+      "precision": 0.9957805907172996,
+      "recall": 0.9976940814757879,
+      "f1": 0.9967364177385295,
+      "support": 2602
+     },
+     "Background": {
+      "precision": 0.9872122762148338,
+      "recall": 0.9747474747474747,
+      "f1": 0.9809402795425667,
+      "support": 396
+     }
+    },
+    "rhino_recall": 0.9824561403508771,
+    "rhino_precision": 0.9824561403508771,
+    "false_positive_rate_rhino": 0.000333555703802535,
+    "other_animal_as_rhino_rate": 0.0003843197540353574,
+    "other_animal_as_background_rate": 0.001921598770176787,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.08085106382978724,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.2807017543859649,
+     "Other Animal": 0.08186010760953114,
+     "Background": 0.045454545454545456
+    },
+    "rhino_recall_with_unknown_as_miss": 0.7192982456140351,
+    "accepted_coarse_accuracy": 0.9989316239316239,
+    "fine_accuracy": 0.9787234042553191,
+    "fine_macroF1_present_classes": 0.9607673165812859,
+    "fine_balanced_accuracy": 0.9655240877931149,
+    "confusion_coarse": [
+     [
+      56,
+      1,
+      0
+     ],
+     [
+      1,
+      2596,
+      5
+     ],
+     [
+      0,
+      10,
+      386
+     ]
+    ],
+    "confusion_fine": [
+     [
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      63,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      62,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      71,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      79,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      52,
+      0,
+      7,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      58,
+      6,
+      0
+     ],
+     [
+      1,
+      0,
+      5,
+      0,
+      0,
+      2,
+      15,
+      0,
+      6,
+      2017,
+      6
+     ],
+     [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      388
+     ]
+    ],
+    "by_box_px": {
+     "other_animal_0-64": {
+      "n": 16,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_64-128": {
+      "n": 169,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9940828402366864
+     },
+     "rhino_128-256": {
+      "n": 9,
+      "pred_rhino_rate": 1.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_128-256": {
+      "n": 511,
+      "pred_rhino_rate": 0.0019569471624266144,
+      "correct_coarse": 0.9941291585127201
+     },
+     "rhino_256-inf": {
+      "n": 48,
+      "pred_rhino_rate": 0.9791666666666666,
+      "correct_coarse": 0.9791666666666666
+     },
+     "other_animal_256-inf": {
+      "n": 1906,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9989506820566632
+     }
+    },
+    "by_species_raw": {
+     "Gorilla": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "alouatta": {
+      "n": 13,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "antelope": {
+      "n": 75,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.96
+     },
+     "argali sheep": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.95
+     },
+     "background": {
+      "n": 396,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.025252525252525252,
+       "Background": 0.9747474747474747
+      },
+      "fine_correct": 0.9797979797979798
+     },
+     "beaver": {
+      "n": 37,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9459459459459459,
+       "Background": 0.05405405405405406
+      },
+      "fine_correct": 0.918918918918919
+     },
+     "bison": {
+      "n": 67,
+      "pred_coarse": {
+       "Rhinoceros": 0.014925373134328358,
+       "Other Animal": 0.9850746268656716,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9701492537313433
+     },
+     "black bear": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "bobcat": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9767441860465116,
+       "Background": 0.023255813953488372
+      },
+      "fine_correct": 0.9767441860465116
+     },
+     "brown bear": {
+      "n": 46,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9782608695652174
+     },
+     "buffalo": {
+      "n": 74,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9864864864864865,
+       "Background": 0.013513513513513514
+      },
+      "fine_correct": 0.9594594594594594
+     },
+     "cat": {
+      "n": 85,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cheetah": {
+      "n": 44,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "chimpanzee": {
+      "n": 55,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9818181818181818
+     },
+     "cow": {
+      "n": 64,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.90625
+     },
+     "deer": {
+      "n": 97,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.845360824742268
+     },
+     "dog": {
+      "n": 225,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9955555555555555
+     },
+     "elephant": {
+      "n": 64,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.984375
+     },
+     "fox": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "giraffe": {
+      "n": 72,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "gorilla": {
+      "n": 49,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hamster": {
+      "n": 48,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hippo": {
+      "n": 63,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9841269841269841
+     },
+     "horse": {
+      "n": 59,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8813559322033898
+     },
+     "jaguar": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "king cheetah": {
+      "n": 6,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8333333333333334
+     },
+     "leopard": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "lion": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9814814814814815
+     },
+     "marmot": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "monkey": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "moose": {
+      "n": 46,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9782608695652174
+     },
+     "mouse": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "noisy night monkey": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "otter": {
+      "n": 52,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9615384615384616
+     },
+     "panda": {
+      "n": 47,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panther": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "pig": {
+      "n": 66,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9696969696969697
+     },
+     "polar bear": {
+      "n": 45,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rabbit": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "raccoon": {
+      "n": 45,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rat": {
+      "n": 48,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rhino": {
+      "n": 57,
+      "pred_coarse": {
+       "Rhinoceros": 0.9824561403508771,
+       "Other Animal": 0.017543859649122806,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9824561403508771
+     },
+     "sheep": {
+      "n": 97,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9896907216494846,
+       "Background": 0.010309278350515464
+      },
+      "fine_correct": 0.9690721649484536
+     },
+     "skunk": {
+      "n": 39,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "snow leopard": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "spider monkey": {
+      "n": 63,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "squirrel": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "tiger": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "uakari": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "weasel": {
+      "n": 57,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "wolf": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "zebra": {
+      "n": 79,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     }
+    },
+    "by_source": {
+     "ap10k": {
+      "n": 2634,
+      "coarse_acc": 0.9973424449506454
+     },
+     "ap10k_bg": {
+      "n": 382,
+      "coarse_acc": 0.9738219895287958
+     },
+     "nestler": {
+      "n": 25,
+      "coarse_acc": 1.0
+     },
+     "nestler_bg": {
+      "n": 14,
+      "coarse_acc": 1.0
+     }
+    },
+    "ap10k_by_visible_keypoints": {
+     "1-10": {
+      "n": 1405,
+      "coarse_acc": 0.995729537366548
+     },
+     "11-14": {
+      "n": 658,
+      "coarse_acc": 1.0
+     },
+     "15-17": {
+      "n": 571,
+      "coarse_acc": 0.9982486865148862
+     }
+    },
+    "outputs_finite": true,
+    "pose": {
+     "PCK@0.05": 0.4662378197320341,
+     "PCK@0.1": 0.6652710109622412,
+     "PCK@0.2": 0.819161084043849,
+     "rhino_PCK@0.05": 0.7109826589595376,
+     "rhino_PCK@0.1": 0.8930635838150289,
+     "rhino_PCK@0.2": 0.9725433526011561,
+     "mean_error_px": 20.85581277601178,
+     "n_instances": 2634,
+     "n_visible_keypoints": 26272,
+     "normaliser_px": 179.20000000000002
+    }
+   },
+   "fp16_deploy": {
+    "n": 3055,
+    "counts_coarse": {
+     "Rhinoceros": 57,
+     "Other Animal": 2602,
+     "Background": 396
+    },
+    "coarse_accuracy": 0.9941080196399346,
+    "coarse_balanced_accuracy": 0.9855514365304406,
+    "coarse_macroF1": 0.9862484756039903,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 0.9824561403508771,
+      "recall": 0.9824561403508771,
+      "f1": 0.9824561403508771,
+      "support": 57
+     },
+     "Other Animal": {
+      "precision": 0.9961597542242704,
+      "recall": 0.9969254419677172,
+      "f1": 0.996542451018056,
+      "support": 2602
+     },
+     "Background": {
+      "precision": 0.9822335025380711,
+      "recall": 0.9772727272727273,
+      "f1": 0.979746835443038,
+      "support": 396
+     }
+    },
+    "rhino_recall": 0.9824561403508771,
+    "rhino_precision": 0.9824561403508771,
+    "false_positive_rate_rhino": 0.000333555703802535,
+    "other_animal_as_rhino_rate": 0.0003843197540353574,
+    "other_animal_as_background_rate": 0.002690238278247502,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.08117839607201309,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.2807017543859649,
+     "Other Animal": 0.08224442736356649,
+     "Background": 0.045454545454545456
+    },
+    "rhino_recall_with_unknown_as_miss": 0.7192982456140351,
+    "accepted_coarse_accuracy": 0.9989312433202707,
+    "fine_accuracy": 0.979050736497545,
+    "fine_macroF1_present_classes": 0.9615324788365943,
+    "fine_balanced_accuracy": 0.9655683904689966,
+    "confusion_coarse": [
+     [
+      56,
+      1,
+      0
+     ],
+     [
+      1,
+      2594,
+      7
+     ],
+     [
+      0,
+      9,
+      387
+     ]
+    ],
+    "confusion_fine": [
+     [
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      63,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      62,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      71,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      79,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      72,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      52,
+      0,
+      7,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      58,
+      6,
+      0
+     ],
+     [
+      1,
+      0,
+      4,
+      0,
+      0,
+      2,
+      15,
+      0,
+      6,
+      2018,
+      6
+     ],
+     [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      388
+     ]
+    ],
+    "by_box_px": {
+     "other_animal_0-64": {
+      "n": 16,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_64-128": {
+      "n": 169,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9940828402366864
+     },
+     "rhino_128-256": {
+      "n": 9,
+      "pred_rhino_rate": 1.0,
+      "correct_coarse": 1.0
+     },
+     "other_animal_128-256": {
+      "n": 511,
+      "pred_rhino_rate": 0.0019569471624266144,
+      "correct_coarse": 0.9902152641878669
+     },
+     "rhino_256-inf": {
+      "n": 48,
+      "pred_rhino_rate": 0.9791666666666666,
+      "correct_coarse": 0.9791666666666666
+     },
+     "other_animal_256-inf": {
+      "n": 1906,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9989506820566632
+     }
+    },
+    "by_species_raw": {
+     "Gorilla": {
+      "n": 25,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "alouatta": {
+      "n": 13,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "antelope": {
+      "n": 75,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.96
+     },
+     "argali sheep": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.95
+     },
+     "background": {
+      "n": 396,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.022727272727272728,
+       "Background": 0.9772727272727273
+      },
+      "fine_correct": 0.9797979797979798
+     },
+     "beaver": {
+      "n": 37,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9459459459459459,
+       "Background": 0.05405405405405406
+      },
+      "fine_correct": 0.918918918918919
+     },
+     "bison": {
+      "n": 67,
+      "pred_coarse": {
+       "Rhinoceros": 0.014925373134328358,
+       "Other Animal": 0.9850746268656716,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9701492537313433
+     },
+     "black bear": {
+      "n": 10,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "bobcat": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9767441860465116,
+       "Background": 0.023255813953488372
+      },
+      "fine_correct": 0.9767441860465116
+     },
+     "brown bear": {
+      "n": 46,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9782608695652174
+     },
+     "buffalo": {
+      "n": 74,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9864864864864865,
+       "Background": 0.013513513513513514
+      },
+      "fine_correct": 0.9594594594594594
+     },
+     "cat": {
+      "n": 85,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cheetah": {
+      "n": 44,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "chimpanzee": {
+      "n": 55,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "cow": {
+      "n": 64,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.90625
+     },
+     "deer": {
+      "n": 97,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9896907216494846,
+       "Background": 0.010309278350515464
+      },
+      "fine_correct": 0.845360824742268
+     },
+     "dog": {
+      "n": 225,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9955555555555555
+     },
+     "elephant": {
+      "n": 64,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.984375
+     },
+     "fox": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "giraffe": {
+      "n": 72,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "gorilla": {
+      "n": 49,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hamster": {
+      "n": 48,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "hippo": {
+      "n": 63,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9841269841269841
+     },
+     "horse": {
+      "n": 59,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8813559322033898
+     },
+     "jaguar": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "king cheetah": {
+      "n": 6,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.8333333333333334
+     },
+     "leopard": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "lion": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9814814814814815,
+       "Background": 0.018518518518518517
+      },
+      "fine_correct": 0.9814814814814815
+     },
+     "marmot": {
+      "n": 24,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "monkey": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "moose": {
+      "n": 46,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9782608695652174
+     },
+     "mouse": {
+      "n": 42,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "noisy night monkey": {
+      "n": 29,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "otter": {
+      "n": 52,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9615384615384616
+     },
+     "panda": {
+      "n": 47,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "panther": {
+      "n": 30,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "pig": {
+      "n": 66,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9696969696969697
+     },
+     "polar bear": {
+      "n": 45,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rabbit": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "raccoon": {
+      "n": 45,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rat": {
+      "n": 48,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "rhino": {
+      "n": 57,
+      "pred_coarse": {
+       "Rhinoceros": 0.9824561403508771,
+       "Other Animal": 0.017543859649122806,
+       "Background": 0.0
+      },
+      "fine_correct": 0.9824561403508771
+     },
+     "sheep": {
+      "n": 97,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9896907216494846,
+       "Background": 0.010309278350515464
+      },
+      "fine_correct": 0.9690721649484536
+     },
+     "skunk": {
+      "n": 39,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "snow leopard": {
+      "n": 20,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "spider monkey": {
+      "n": 63,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "squirrel": {
+      "n": 41,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "tiger": {
+      "n": 43,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "uakari": {
+      "n": 19,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "weasel": {
+      "n": 57,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "wolf": {
+      "n": 54,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "zebra": {
+      "n": 79,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     }
+    },
+    "by_source": {
+     "ap10k": {
+      "n": 2634,
+      "coarse_acc": 0.9965831435079726
+     },
+     "ap10k_bg": {
+      "n": 382,
+      "coarse_acc": 0.9764397905759162
+     },
+     "nestler": {
+      "n": 25,
+      "coarse_acc": 1.0
+     },
+     "nestler_bg": {
+      "n": 14,
+      "coarse_acc": 1.0
+     }
+    },
+    "ap10k_by_visible_keypoints": {
+     "1-10": {
+      "n": 1405,
+      "coarse_acc": 0.9950177935943061
+     },
+     "11-14": {
+      "n": 658,
+      "coarse_acc": 0.9984802431610942
+     },
+     "15-17": {
+      "n": 571,
+      "coarse_acc": 0.9982486865148862
+     }
+    },
+    "outputs_finite": true,
+    "pose": {
+     "PCK@0.05": 0.4666945797807552,
+     "PCK@0.1": 0.6653852009744214,
+     "PCK@0.2": 0.8190849573690622,
+     "rhino_PCK@0.05": 0.7124277456647399,
+     "rhino_PCK@0.1": 0.8930635838150289,
+     "rhino_PCK@0.2": 0.9725433526011561,
+     "mean_error_px": 20.86513987329829,
+     "n_instances": 2634,
+     "n_visible_keypoints": 26272,
+     "normaliser_px": 179.20000000000002
+    }
+   }
+  },
+  "drone_test": {
+   "fp32": {
+    "n": 12278,
+    "counts_coarse": {
+     "Rhinoceros": 4616,
+     "Other Animal": 4954,
+     "Background": 2708
+    },
+    "coarse_accuracy": 0.8333604821632188,
+    "coarse_balanced_accuracy": 0.8529166492044312,
+    "coarse_macroF1": 0.8451603214770174,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 1.0,
+      "recall": 0.5957538994800693,
+      "f1": 0.7466739071409177,
+      "support": 4616
+     },
+     "Other Animal": {
+      "precision": 0.7215342796738146,
+      "recall": 0.9644731530076706,
+      "f1": 0.8255010366275052,
+      "support": 4954
+     },
+     "Background": {
+      "precision": 0.930488644184446,
+      "recall": 0.9985228951255539,
+      "f1": 0.9633060206626292,
+      "support": 2708
+     }
+    },
+    "rhino_recall": 0.5957538994800693,
+    "rhino_precision": 1.0,
+    "false_positive_rate_rhino": 0.0,
+    "other_animal_as_rhino_rate": 0.0,
+    "other_animal_as_background_rate": 0.03552684699232943,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.4392409187164033,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.7424176776429809,
+     "Other Animal": 0.39301574485264434,
+     "Background": 0.007016248153618907
+    },
+    "rhino_recall_with_unknown_as_miss": 0.22638648180242635,
+    "accepted_coarse_accuracy": 0.9648511256354394,
+    "fine_accuracy": 0.8309985339631862,
+    "fine_macroF1_present_classes": 0.9051775165835974,
+    "fine_balanced_accuracy": 0.8765809764422116,
+    "confusion_coarse": [
+     [
+      2750,
+      1840,
+      26
+     ],
+     [
+      0,
+      4778,
+      176
+     ],
+     [
+      0,
+      4,
+      2704
+     ]
+    ],
+    "confusion_fine": [
+     [
+      3294,
+      11,
+      31,
+      45,
+      0,
+      0,
+      6,
+      4,
+      5,
+      1161,
+      59
+     ],
+     [
+      11,
+      1388,
+      1,
+      34,
+      0,
+      0,
+      1,
+      2,
+      0,
+      185,
+      89
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      7,
+      3,
+      0,
+      10,
+      1545,
+      0,
+      3,
+      5,
+      0,
+      35,
+      8
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      36,
+      0,
+      14,
+      0,
+      1,
+      1260,
+      0,
+      0,
+      185,
+      112
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2705
+     ]
+    ],
+    "by_box_px": {
+     "rhino_0-64": {
+      "n": 30,
+      "pred_rhino_rate": 0.26666666666666666,
+      "correct_coarse": 0.26666666666666666
+     },
+     "other_animal_0-64": {
+      "n": 410,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.8219512195121951
+     },
+     "rhino_64-128": {
+      "n": 1398,
+      "pred_rhino_rate": 0.4413447782546495,
+      "correct_coarse": 0.4413447782546495
+     },
+     "other_animal_64-128": {
+      "n": 1878,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9568690095846646
+     },
+     "rhino_128-256": {
+      "n": 1819,
+      "pred_rhino_rate": 0.65695437053326,
+      "correct_coarse": 0.65695437053326
+     },
+     "other_animal_128-256": {
+      "n": 1961,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9892911779704232
+     },
+     "rhino_256-inf": {
+      "n": 1369,
+      "pred_rhino_rate": 0.6793279766252739,
+      "correct_coarse": 0.6793279766252739
+     },
+     "other_animal_256-inf": {
+      "n": 705,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9985815602836879
+     }
+    },
+    "by_species_raw": {
+     "background": {
+      "n": 2708,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.0014771048744460858,
+       "Background": 0.9985228951255539
+      },
+      "fine_correct": 0.9988921713441654
+     },
+     "elephant": {
+      "n": 1711,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9544126241963764,
+       "Background": 0.04558737580362361
+      },
+      "fine_correct": 0.8112215078901227
+     },
+     "gazelle": {
+      "n": 1616,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9436881188118812,
+       "Background": 0.05631188118811881
+      },
+      "fine_correct": 0.7797029702970297
+     },
+     "giraffe": {
+      "n": 11,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "grevys_zebra": {
+      "n": 350,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9942857142857143,
+       "Background": 0.005714285714285714
+      },
+      "fine_correct": 0.8457142857142858
+     },
+     "plains_zebra": {
+      "n": 1266,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9960505529225908,
+       "Background": 0.0039494470774091624
+      },
+      "fine_correct": 0.9865718799368088
+     },
+     "rhino": {
+      "n": 4616,
+      "pred_coarse": {
+       "Rhinoceros": 0.5957538994800693,
+       "Other Animal": 0.3986135181975737,
+       "Background": 0.005632582322357019
+      },
+      "fine_correct": 0.7136048526863085
+     }
+    },
+    "by_source": {
+     "wildbox": {
+      "n": 9570,
+      "coarse_acc": 0.7866248693834901
+     },
+     "wildbox_bg": {
+      "n": 2708,
+      "coarse_acc": 0.9985228951255539
+     }
+    },
+    "outputs_finite": true
+   },
+   "amp_fp16": {
+    "n": 12278,
+    "counts_coarse": {
+     "Rhinoceros": 4616,
+     "Other Animal": 4954,
+     "Background": 2708
+    },
+    "coarse_accuracy": 0.833441928652875,
+    "coarse_balanced_accuracy": 0.8529888617983077,
+    "coarse_macroF1": 0.845240803026963,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 1.0,
+      "recall": 0.5959705372616985,
+      "f1": 0.746844034206597,
+      "support": 4616
+     },
+     "Other Animal": {
+      "precision": 0.721643256305694,
+      "recall": 0.9644731530076706,
+      "f1": 0.8255723542116631,
+      "support": 4954
+     },
+     "Background": {
+      "precision": 0.930488644184446,
+      "recall": 0.9985228951255539,
+      "f1": 0.9633060206626292,
+      "support": 2708
+     }
+    },
+    "rhino_recall": 0.5959705372616985,
+    "rhino_precision": 1.0,
+    "false_positive_rate_rhino": 0.0,
+    "other_animal_as_rhino_rate": 0.0,
+    "other_animal_as_background_rate": 0.03552684699232943,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.4390780257370907,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.74263431542461,
+     "Other Animal": 0.39241017359709324,
+     "Background": 0.007016248153618907
+    },
+    "rhino_recall_with_unknown_as_miss": 0.22616984402079723,
+    "accepted_coarse_accuracy": 0.9648613329461304,
+    "fine_accuracy": 0.8311614269424987,
+    "fine_macroF1_present_classes": 0.9052705083650325,
+    "fine_balanced_accuracy": 0.876714491661807,
+    "confusion_coarse": [
+     [
+      2751,
+      1839,
+      26
+     ],
+     [
+      0,
+      4778,
+      176
+     ],
+     [
+      0,
+      4,
+      2704
+     ]
+    ],
+    "confusion_fine": [
+     [
+      3295,
+      12,
+      31,
+      46,
+      0,
+      0,
+      6,
+      4,
+      5,
+      1159,
+      58
+     ],
+     [
+      11,
+      1389,
+      1,
+      34,
+      0,
+      0,
+      1,
+      2,
+      0,
+      185,
+      88
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      7,
+      3,
+      0,
+      10,
+      1545,
+      0,
+      3,
+      5,
+      0,
+      35,
+      8
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      36,
+      0,
+      14,
+      0,
+      1,
+      1260,
+      0,
+      0,
+      185,
+      112
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2705
+     ]
+    ],
+    "by_box_px": {
+     "rhino_0-64": {
+      "n": 30,
+      "pred_rhino_rate": 0.26666666666666666,
+      "correct_coarse": 0.26666666666666666
+     },
+     "other_animal_0-64": {
+      "n": 410,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.8219512195121951
+     },
+     "rhino_64-128": {
+      "n": 1398,
+      "pred_rhino_rate": 0.4413447782546495,
+      "correct_coarse": 0.4413447782546495
+     },
+     "other_animal_64-128": {
+      "n": 1878,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9568690095846646
+     },
+     "rhino_128-256": {
+      "n": 1819,
+      "pred_rhino_rate": 0.657504123144585,
+      "correct_coarse": 0.657504123144585
+     },
+     "other_animal_128-256": {
+      "n": 1961,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9892911779704232
+     },
+     "rhino_256-inf": {
+      "n": 1369,
+      "pred_rhino_rate": 0.6793279766252739,
+      "correct_coarse": 0.6793279766252739
+     },
+     "other_animal_256-inf": {
+      "n": 705,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9985815602836879
+     }
+    },
+    "by_species_raw": {
+     "background": {
+      "n": 2708,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.0014771048744460858,
+       "Background": 0.9985228951255539
+      },
+      "fine_correct": 0.9988921713441654
+     },
+     "elephant": {
+      "n": 1711,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9544126241963764,
+       "Background": 0.04558737580362361
+      },
+      "fine_correct": 0.8118059614260666
+     },
+     "gazelle": {
+      "n": 1616,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9436881188118812,
+       "Background": 0.05631188118811881
+      },
+      "fine_correct": 0.7797029702970297
+     },
+     "giraffe": {
+      "n": 11,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "grevys_zebra": {
+      "n": 350,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9942857142857143,
+       "Background": 0.005714285714285714
+      },
+      "fine_correct": 0.8457142857142858
+     },
+     "plains_zebra": {
+      "n": 1266,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9960505529225908,
+       "Background": 0.0039494470774091624
+      },
+      "fine_correct": 0.9865718799368088
+     },
+     "rhino": {
+      "n": 4616,
+      "pred_coarse": {
+       "Rhinoceros": 0.5959705372616985,
+       "Other Animal": 0.39839688041594457,
+       "Background": 0.005632582322357019
+      },
+      "fine_correct": 0.7138214904679376
+     }
+    },
+    "by_source": {
+     "wildbox": {
+      "n": 9570,
+      "coarse_acc": 0.7867293625914316
+     },
+     "wildbox_bg": {
+      "n": 2708,
+      "coarse_acc": 0.9985228951255539
+     }
+    },
+    "outputs_finite": true
+   },
+   "amp_bf16": {
+    "n": 12278,
+    "counts_coarse": {
+     "Rhinoceros": 4616,
+     "Other Animal": 4954,
+     "Background": 2708
+    },
+    "coarse_accuracy": 0.8336048216321876,
+    "coarse_balanced_accuracy": 0.8531283600872452,
+    "coarse_macroF1": 0.8454122988903848,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 1.0,
+      "recall": 0.5961871750433275,
+      "f1": 0.747014115092291,
+      "support": 4616
+     },
+     "Other Animal": {
+      "precision": 0.7217942908926144,
+      "recall": 0.9646750100928543,
+      "f1": 0.8257451403887689,
+      "support": 4954
+     },
+     "Background": {
+      "precision": 0.9308089500860586,
+      "recall": 0.9985228951255539,
+      "f1": 0.9634776411900944,
+      "support": 2708
+     }
+    },
+    "rhino_recall": 0.5961871750433275,
+    "rhino_precision": 1.0,
+    "false_positive_rate_rhino": 0.0,
+    "other_animal_as_rhino_rate": 0.0,
+    "other_animal_as_background_rate": 0.03532498990714574,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.43704186349568336,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.7376516464471404,
+     "Other Animal": 0.39220831651190957,
+     "Background": 0.0066469719350073855
+    },
+    "rhino_recall_with_unknown_as_miss": 0.22898613518197575,
+    "accepted_coarse_accuracy": 0.9636863425925926,
+    "fine_accuracy": 0.8308356409838736,
+    "fine_macroF1_present_classes": 0.9048670037215318,
+    "fine_balanced_accuracy": 0.8761850715471174,
+    "confusion_coarse": [
+     [
+      2752,
+      1838,
+      26
+     ],
+     [
+      0,
+      4779,
+      175
+     ],
+     [
+      0,
+      4,
+      2704
+     ]
+    ],
+    "confusion_fine": [
+     [
+      3297,
+      11,
+      33,
+      45,
+      0,
+      0,
+      7,
+      4,
+      5,
+      1157,
+      57
+     ],
+     [
+      11,
+      1386,
+      1,
+      34,
+      0,
+      0,
+      1,
+      2,
+      0,
+      187,
+      89
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      6,
+      4,
+      0,
+      9,
+      1545,
+      0,
+      3,
+      4,
+      0,
+      37,
+      8
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      37,
+      0,
+      14,
+      0,
+      1,
+      1257,
+      0,
+      0,
+      187,
+      112
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2705
+     ]
+    ],
+    "by_box_px": {
+     "rhino_0-64": {
+      "n": 30,
+      "pred_rhino_rate": 0.26666666666666666,
+      "correct_coarse": 0.26666666666666666
+     },
+     "other_animal_0-64": {
+      "n": 410,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.8219512195121951
+     },
+     "rhino_64-128": {
+      "n": 1398,
+      "pred_rhino_rate": 0.438483547925608,
+      "correct_coarse": 0.438483547925608
+     },
+     "other_animal_64-128": {
+      "n": 1878,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9568690095846646
+     },
+     "rhino_128-256": {
+      "n": 1819,
+      "pred_rhino_rate": 0.6591533809785597,
+      "correct_coarse": 0.6591533809785597
+     },
+     "other_animal_128-256": {
+      "n": 1961,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9898011218765935
+     },
+     "rhino_256-inf": {
+      "n": 1369,
+      "pred_rhino_rate": 0.6807888970051132,
+      "correct_coarse": 0.6807888970051132
+     },
+     "other_animal_256-inf": {
+      "n": 705,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9985815602836879
+     }
+    },
+    "by_species_raw": {
+     "background": {
+      "n": 2708,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.0014771048744460858,
+       "Background": 0.9985228951255539
+      },
+      "fine_correct": 0.9988921713441654
+     },
+     "elephant": {
+      "n": 1711,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9549970777323202,
+       "Background": 0.04500292226767972
+      },
+      "fine_correct": 0.8100526008182349
+     },
+     "gazelle": {
+      "n": 1616,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9436881188118812,
+       "Background": 0.05631188118811881
+      },
+      "fine_correct": 0.7778465346534653
+     },
+     "giraffe": {
+      "n": 11,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "grevys_zebra": {
+      "n": 350,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9942857142857143,
+       "Background": 0.005714285714285714
+      },
+      "fine_correct": 0.8457142857142858
+     },
+     "plains_zebra": {
+      "n": 1266,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9960505529225908,
+       "Background": 0.0039494470774091624
+      },
+      "fine_correct": 0.9865718799368088
+     },
+     "rhino": {
+      "n": 4616,
+      "pred_coarse": {
+       "Rhinoceros": 0.5961871750433275,
+       "Other Animal": 0.39818024263431545,
+       "Background": 0.005632582322357019
+      },
+      "fine_correct": 0.7142547660311959
+     }
+    },
+    "by_source": {
+     "wildbox": {
+      "n": 9570,
+      "coarse_acc": 0.7869383490073145
+     },
+     "wildbox_bg": {
+      "n": 2708,
+      "coarse_acc": 0.9985228951255539
+     }
+    },
+    "outputs_finite": true
+   },
+   "fp16_deploy": {
+    "n": 12278,
+    "counts_coarse": {
+     "Rhinoceros": 4616,
+     "Other Animal": 4954,
+     "Background": 2708
+    },
+    "coarse_accuracy": 0.8333604821632188,
+    "coarse_balanced_accuracy": 0.8529215761032464,
+    "coarse_macroF1": 0.8451497928282395,
+    "coarse_per_class": {
+     "Rhinoceros": {
+      "precision": 1.0,
+      "recall": 0.5959705372616985,
+      "f1": 0.746844034206597,
+      "support": 4616
+     },
+     "Other Animal": {
+      "precision": 0.7216012084592145,
+      "recall": 0.9642712959224868,
+      "f1": 0.8254708830136512,
+      "support": 4954
+     },
+     "Background": {
+      "precision": 0.9301685586515308,
+      "recall": 0.9985228951255539,
+      "f1": 0.9631344612644702,
+      "support": 2708
+     }
+    },
+    "rhino_recall": 0.5959705372616985,
+    "rhino_precision": 1.0,
+    "false_positive_rate_rhino": 0.0,
+    "other_animal_as_rhino_rate": 0.0,
+    "other_animal_as_background_rate": 0.03572870407751312,
+    "background_as_rhino_rate": 0.0,
+    "unknown_threshold": 0.8255866169929504,
+    "unknown_rejection_rate": 0.4390780257370907,
+    "unknown_rate_by_coarse_class": {
+     "Rhinoceros": 0.7424176776429809,
+     "Other Animal": 0.39261203068227696,
+     "Background": 0.007016248153618907
+    },
+    "rhino_recall_with_unknown_as_miss": 0.22616984402079723,
+    "accepted_coarse_accuracy": 0.964716131842602,
+    "fine_accuracy": 0.8313243199218113,
+    "fine_macroF1_present_classes": 0.9053196208257912,
+    "fine_balanced_accuracy": 0.8767867042556835,
+    "confusion_coarse": [
+     [
+      2751,
+      1839,
+      26
+     ],
+     [
+      0,
+      4777,
+      177
+     ],
+     [
+      0,
+      4,
+      2704
+     ]
+    ],
+    "confusion_fine": [
+     [
+      3297,
+      12,
+      31,
+      46,
+      0,
+      0,
+      6,
+      4,
+      5,
+      1157,
+      58
+     ],
+     [
+      11,
+      1389,
+      1,
+      34,
+      0,
+      0,
+      1,
+      2,
+      0,
+      185,
+      88
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      7,
+      3,
+      0,
+      10,
+      1545,
+      0,
+      3,
+      5,
+      0,
+      35,
+      8
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      36,
+      0,
+      14,
+      0,
+      1,
+      1260,
+      0,
+      0,
+      185,
+      112
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2705
+     ]
+    ],
+    "by_box_px": {
+     "rhino_0-64": {
+      "n": 30,
+      "pred_rhino_rate": 0.26666666666666666,
+      "correct_coarse": 0.26666666666666666
+     },
+     "other_animal_0-64": {
+      "n": 410,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.8219512195121951
+     },
+     "rhino_64-128": {
+      "n": 1398,
+      "pred_rhino_rate": 0.4413447782546495,
+      "correct_coarse": 0.4413447782546495
+     },
+     "other_animal_64-128": {
+      "n": 1878,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9568690095846646
+     },
+     "rhino_128-256": {
+      "n": 1819,
+      "pred_rhino_rate": 0.657504123144585,
+      "correct_coarse": 0.657504123144585
+     },
+     "other_animal_128-256": {
+      "n": 1961,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9887812340642529
+     },
+     "rhino_256-inf": {
+      "n": 1369,
+      "pred_rhino_rate": 0.6793279766252739,
+      "correct_coarse": 0.6793279766252739
+     },
+     "other_animal_256-inf": {
+      "n": 705,
+      "pred_rhino_rate": 0.0,
+      "correct_coarse": 0.9985815602836879
+     }
+    },
+    "by_species_raw": {
+     "background": {
+      "n": 2708,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.0014771048744460858,
+       "Background": 0.9985228951255539
+      },
+      "fine_correct": 0.9988921713441654
+     },
+     "elephant": {
+      "n": 1711,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9538281706604325,
+       "Background": 0.046171829339567504
+      },
+      "fine_correct": 0.8118059614260666
+     },
+     "gazelle": {
+      "n": 1616,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9436881188118812,
+       "Background": 0.05631188118811881
+      },
+      "fine_correct": 0.7797029702970297
+     },
+     "giraffe": {
+      "n": 11,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 1.0,
+       "Background": 0.0
+      },
+      "fine_correct": 1.0
+     },
+     "grevys_zebra": {
+      "n": 350,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9942857142857143,
+       "Background": 0.005714285714285714
+      },
+      "fine_correct": 0.8457142857142858
+     },
+     "plains_zebra": {
+      "n": 1266,
+      "pred_coarse": {
+       "Rhinoceros": 0.0,
+       "Other Animal": 0.9960505529225908,
+       "Background": 0.0039494470774091624
+      },
+      "fine_correct": 0.9865718799368088
+     },
+     "rhino": {
+      "n": 4616,
+      "pred_coarse": {
+       "Rhinoceros": 0.5959705372616985,
+       "Other Animal": 0.39839688041594457,
+       "Background": 0.005632582322357019
+      },
+      "fine_correct": 0.7142547660311959
+     }
+    },
+    "by_source": {
+     "wildbox": {
+      "n": 9570,
+      "coarse_acc": 0.7866248693834901
+     },
+     "wildbox_bg": {
+      "n": 2708,
+      "coarse_acc": 0.9985228951255539
+     }
+    },
+    "outputs_finite": true
+   }
+  }
+ },
+ "fp16_deploy_dtype_audit": {
+  "parameter_elements_by_dtype": {
+   "torch.float16": 22878494
+  },
+  "buffers": {
+   "f2c": "torch.int64",
+   "spatial.depth_encoder.frequencies": "torch.float16"
+  }
+ },
+ "unknown_threshold_recalibrated_on_close_val_per_precision": {
+  "values": {
+   "fp32": 0.8255866169929504,
+   "amp_fp16": 0.825282871723175,
+   "amp_bf16": 0.8253664970397949,
+   "fp16_deploy": 0.8252801299095154
+  },
+  "use": "analysis only - every reported metric uses the fixed threshold above"
+ }
+}

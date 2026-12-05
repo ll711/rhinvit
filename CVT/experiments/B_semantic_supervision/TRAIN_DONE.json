@@ -1,0 +1,72 @@
+{
+  "model": "B",
+  "epochs": 2,
+  "optimizer_steps": 384,
+  "best_epoch": 1,
+  "best_wb_val_ap": 0.10079532243642504,
+  "weight_sha256": "576d81a9c5304364d6e5e98e6d55af05bf45966858a22af5370c736ccdac8fdb",
+  "last_sha256": "16154e5315a74b34a7c44850555afd52d252e20d7067e8c301119a1b8fd3e960",
+  "elapsed_this_invocation_s": 236.6655764579773,
+  "new_tensors": [
+    "backbone.extractors.appearance_rgb.0.bias",
+    "backbone.extractors.appearance_rgb.0.weight",
+    "backbone.extractors.appearance_rgb.1.bias",
+    "backbone.extractors.appearance_rgb.1.weight",
+    "backbone.extractors.body_xy.0.bias",
+    "backbone.extractors.body_xy.0.weight",
+    "backbone.extractors.body_xy.1.bias",
+    "backbone.extractors.body_xy.1.weight",
+    "backbone.extractors.context_rgb.0.bias",
+    "backbone.extractors.context_rgb.0.weight",
+    "backbone.extractors.context_rgb.1.bias",
+    "backbone.extractors.context_rgb.1.weight",
+    "backbone.extractors.head_drop.0.bias",
+    "backbone.extractors.head_drop.0.weight",
+    "backbone.extractors.head_drop.1.bias",
+    "backbone.extractors.head_drop.1.weight",
+    "backbone.extractors.head_xy.0.bias",
+    "backbone.extractors.head_xy.0.weight",
+    "backbone.extractors.head_xy.1.bias",
+    "backbone.extractors.head_xy.1.weight"
+  ],
+  "reused_tensors": 219,
+  "source_initial_sha256": "aee2b7db58605f02f3196539ec4a1ed2fac4d5ff32c3d2b1dc162efa29a96e94",
+  "parameter_dtype": "torch.float32",
+  "optimizer_state_dtypes": [
+    "torch.float32"
+  ],
+  "epochs_detail": [
+    {
+      "epoch": 1,
+      "train_s": 105.94490881399997,
+      "val_s": 10.909675454000535,
+      "peak_allocated_mib": 546.8525390625,
+      "val_wb_box_ap": 0.10079532243642504,
+      "val_wb_box_ap50": 0.3764613911418406,
+      "detector_loss": 5.8091020826250315,
+      "pose_loss": 0.0010592684446540563,
+      "gradient_norm": 7.9836605588595075,
+      "aux_head_xy": 0.18130555029711104,
+      "aux_head_drop": 0.11441444463683403,
+      "aux_body_xy": 0.1671057138761777,
+      "aux_context_rgb": 0.09373993701410654,
+      "aux_appearance_rgb": 0.08844741019872042
+    },
+    {
+      "epoch": 2,
+      "train_s": 106.2282050620006,
+      "val_s": 10.955820307999602,
+      "peak_allocated_mib": 546.8525390625,
+      "val_wb_box_ap": 0.09672326734464405,
+      "val_wb_box_ap50": 0.36021401770906125,
+      "detector_loss": 5.572073303163052,
+      "pose_loss": 0.0010385621541596872,
+      "gradient_norm": 7.602265102167924,
+      "aux_head_xy": 0.16917065966117661,
+      "aux_head_drop": 0.07555682193133133,
+      "aux_body_xy": 0.14651982710832576,
+      "aux_context_rgb": 0.07402173645376327,
+      "aux_appearance_rgb": 0.08679731852392554
+    }
+  ]
+}

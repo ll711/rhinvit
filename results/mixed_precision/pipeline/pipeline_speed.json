@@ -1,0 +1,651 @@
+{
+ "model": "r2_E_s123",
+ "frames": [
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000031.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000037.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000043.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000049.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000055.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000061.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000067.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000073.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000079.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000085.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000091.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000097.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000103.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000109.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000115.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000121.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000127.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000133.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000139.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000145.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000151.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000157.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000163.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000169.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000175.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000181.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000187.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000193.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000199.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000205.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000211.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000217.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000223.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000229.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000235.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000241.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000247.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000253.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000259.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000265.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000271.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000277.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000283.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000289.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000295.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000301.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000307.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000313.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000319.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000325.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000331.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000337.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000343.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000349.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000355.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000361.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000367.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000373.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000379.jpg",
+  "datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1/frame_000385.jpg"
+ ],
+ "warmup_frames": 5,
+ "operating_threshold": 0.2,
+ "protocol": "sequential per-frame pipeline (decode -> OWLv2 -> depth -> crops -> RhinoViT -> decision), every stage synchronised; models of one configuration loaded fresh; peak memory over the timed frames; no sampling thread while timing, power / energy from a second pass over the same frames",
+ "configs": {
+  "C0_all_fp32": {
+   "detector": "fp32",
+   "depth": "fp32",
+   "rhinovit": "fp32",
+   "stages": {
+    "owl_preprocess_cpu": {
+     "mean_ms": 153.87380596666463,
+     "median_ms": 145.6844330000422,
+     "p95_ms": 185.5627432998517,
+     "n": 60
+    },
+    "owl_forward_gpu": {
+     "mean_ms": 137.10523726666298,
+     "median_ms": 136.59468850005396,
+     "p95_ms": 142.4513445000457,
+     "n": 60
+    },
+    "owl_postprocess": {
+     "mean_ms": 0.9986586833292677,
+     "median_ms": 0.9622574999639255,
+     "p95_ms": 1.1571689499646707,
+     "n": 60
+    },
+    "decode": {
+     "mean_ms": 40.608758383314125,
+     "median_ms": 37.473438000006354,
+     "p95_ms": 53.50599539993934,
+     "n": 60
+    },
+    "owl_total": {
+     "mean_ms": 292.0719405833438,
+     "median_ms": 283.70920249994924,
+     "p95_ms": 325.68624599997514,
+     "n": 60
+    },
+    "depth": {
+     "mean_ms": 114.36988531665595,
+     "median_ms": 116.21260300000813,
+     "p95_ms": 121.46519219988932,
+     "n": 60
+    },
+    "crop_preparation": {
+     "mean_ms": 32.816881450003166,
+     "median_ms": 28.412328500053263,
+     "p95_ms": 33.31610259989474,
+     "n": 60
+    },
+    "rhinovit": {
+     "mean_ms": 9.032383083335088,
+     "median_ms": 8.014926499981812,
+     "p95_ms": 12.322798500156296,
+     "n": 60
+    },
+    "total_excl_decode": {
+     "mean_ms": 448.3318221000104,
+     "median_ms": 434.9626609999859,
+     "p95_ms": 484.3734585500101,
+     "n": 60
+    },
+    "total_incl_decode": {
+     "mean_ms": 488.94058048332454,
+     "median_ms": 472.71610749999127,
+     "p95_ms": 536.5529591001405,
+     "n": 60
+    }
+   },
+   "fps_excl_decode": 2.23049078987065,
+   "fps_incl_decode": 2.045238296668863,
+   "owl_share_of_total_excl_decode": 0.6514637734507961,
+   "mean_detections_per_frame": 5.8,
+   "gpu_peak_alloc_MB": 4580.9091796875,
+   "gpu_peak_reserved_MB": 6460.0,
+   "weights_MB": {
+    "owlv2": 592.43212890625,
+    "depth_anything_v2_small": 94.55615234375,
+    "rhinovit": 91.3525390625
+   },
+   "cpu_rss_MB": 3638.9296875,
+   "gpu_power_mean_W": 76.67222222222222,
+   "sm_clock_MHz_mean": 1201.121212121212,
+   "energy_per_frame_J": 36.53585716910138,
+   "energy_source": "mean_power_x_time"
+  },
+  "C1_rhinovit_amp_fp16": {
+   "detector": "fp32",
+   "depth": "fp32",
+   "rhinovit": "amp_fp16",
+   "stages": {
+    "owl_preprocess_cpu": {
+     "mean_ms": 165.5362097666663,
+     "median_ms": 149.05400100008137,
+     "p95_ms": 297.57636439993576,
+     "n": 60
+    },
+    "owl_forward_gpu": {
+     "mean_ms": 137.51747405001043,
+     "median_ms": 136.87927750004292,
+     "p95_ms": 144.0638400998182,
+     "n": 60
+    },
+    "owl_postprocess": {
+     "mean_ms": 1.1542387333292936,
+     "median_ms": 1.0110750000649205,
+     "p95_ms": 1.792889849889434,
+     "n": 60
+    },
+    "decode": {
+     "mean_ms": 42.838956466653144,
+     "median_ms": 37.788702499938154,
+     "p95_ms": 74.92569309991944,
+     "n": 60
+    },
+    "owl_total": {
+     "mean_ms": 304.30990486666667,
+     "median_ms": 287.0388284999308,
+     "p95_ms": 438.94671015011676,
+     "n": 60
+    },
+    "depth": {
+     "mean_ms": 115.82980928333959,
+     "median_ms": 114.98074850010198,
+     "p95_ms": 132.20740374996464,
+     "n": 60
+    },
+    "crop_preparation": {
+     "mean_ms": 39.2850878833201,
+     "median_ms": 29.034066999997776,
+     "p95_ms": 134.21601639985278,
+     "n": 60
+    },
+    "rhinovit": {
+     "mean_ms": 11.395888816665925,
+     "median_ms": 9.329352999884577,
+     "p95_ms": 32.26306579997526,
+     "n": 60
+    },
+    "total_excl_decode": {
+     "mean_ms": 470.86628893334444,
+     "median_ms": 440.4368094999427,
+     "p95_ms": 769.8040474500203,
+     "n": 60
+    },
+    "total_incl_decode": {
+     "mean_ms": 513.7052453999975,
+     "median_ms": 478.47602399986044,
+     "p95_ms": 845.3967547499358,
+     "n": 60
+    }
+   },
+   "fps_excl_decode": 2.1237451554777995,
+   "fps_incl_decode": 1.946641598376805,
+   "owl_share_of_total_excl_decode": 0.6462766862244933,
+   "mean_detections_per_frame": 5.8,
+   "gpu_peak_alloc_MB": 4581.51171875,
+   "gpu_peak_reserved_MB": 6474.0,
+   "weights_MB": {
+    "owlv2": 1.75,
+    "depth_anything_v2_small": 94.55615234375,
+    "rhinovit": 91.03125
+   },
+   "cpu_rss_MB": 3706.53515625,
+   "gpu_power_mean_W": 75.12707070707073,
+   "sm_clock_MHz_mean": 1206.4242424242425,
+   "energy_per_frame_J": 35.74634541837012,
+   "energy_source": "mean_power_x_time"
+  },
+  "C2_detector_amp_fp16": {
+   "detector": "amp_fp16",
+   "depth": "fp32",
+   "rhinovit": "fp32",
+   "stages": {
+    "owl_preprocess_cpu": {
+     "mean_ms": 152.16840296667064,
+     "median_ms": 148.34702950008705,
+     "p95_ms": 176.6933623500222,
+     "n": 60
+    },
+    "owl_forward_gpu": {
+     "mean_ms": 103.31152871666897,
+     "median_ms": 103.48489700004393,
+     "p95_ms": 107.82206289987926,
+     "n": 60
+    },
+    "owl_postprocess": {
+     "mean_ms": 0.970935650013871,
+     "median_ms": 0.9614319999400323,
+     "p95_ms": 1.0932901501405465,
+     "n": 60
+    },
+    "decode": {
+     "mean_ms": 37.295443016667676,
+     "median_ms": 37.28517100000772,
+     "p95_ms": 38.33596475014929,
+     "n": 60
+    },
+    "owl_total": {
+     "mean_ms": 256.5394119333405,
+     "median_ms": 253.74242249995405,
+     "p95_ms": 281.3323690499715,
+     "n": 60
+    },
+    "depth": {
+     "mean_ms": 110.37713661665218,
+     "median_ms": 112.12110350004423,
+     "p95_ms": 115.92329864998874,
+     "n": 60
+    },
+    "crop_preparation": {
+     "mean_ms": 28.332681750017247,
+     "median_ms": 28.74407499996323,
+     "p95_ms": 31.546885699992796,
+     "n": 60
+    },
+    "rhinovit": {
+     "mean_ms": 8.554058650004967,
+     "median_ms": 8.106923000013921,
+     "p95_ms": 11.286502200175613,
+     "n": 60
+    },
+    "total_excl_decode": {
+     "mean_ms": 403.84323486666744,
+     "median_ms": 400.97907850008596,
+     "p95_ms": 428.4923968001749,
+     "n": 60
+    },
+    "total_incl_decode": {
+     "mean_ms": 441.1386778833351,
+     "median_ms": 438.4576610000295,
+     "p95_ms": 466.03762180013746,
+     "n": 60
+    }
+   },
+   "fps_excl_decode": 2.4762083740988237,
+   "fps_incl_decode": 2.2668608538208095,
+   "owl_share_of_total_excl_decode": 0.6352450401157255,
+   "mean_detections_per_frame": 5.833333333333333,
+   "gpu_peak_alloc_MB": 4584.14892578125,
+   "gpu_peak_reserved_MB": 5574.0,
+   "weights_MB": {
+    "owlv2": 1.9501953125,
+    "depth_anything_v2_small": 94.55615234375,
+    "rhinovit": 91.03125
+   },
+   "cpu_rss_MB": 3754.94921875,
+   "gpu_power_mean_W": 70.40571428571428,
+   "sm_clock_MHz_mean": 1302.6593406593406,
+   "energy_per_frame_J": 30.97608761078666,
+   "energy_source": "mean_power_x_time"
+  },
+  "C3_depth_amp_fp16": {
+   "detector": "fp32",
+   "depth": "amp_fp16",
+   "rhinovit": "fp32",
+   "stages": {
+    "owl_preprocess_cpu": {
+     "mean_ms": 170.9080472666642,
+     "median_ms": 149.05886100018506,
+     "p95_ms": 316.72939074987875,
+     "n": 60
+    },
+    "owl_forward_gpu": {
+     "mean_ms": 138.92455071662653,
+     "median_ms": 138.07319350007674,
+     "p95_ms": 143.6175238501164,
+     "n": 60
+    },
+    "owl_postprocess": {
+     "mean_ms": 1.2844438166932073,
+     "median_ms": 1.0155140000733809,
+     "p95_ms": 1.9039683500977835,
+     "n": 60
+    },
+    "decode": {
+     "mean_ms": 59.31998668330607,
+     "median_ms": 38.13957150009628,
+     "p95_ms": 194.79240340001525,
+     "n": 60
+    },
+    "owl_total": {
+     "mean_ms": 311.22211915000736,
+     "median_ms": 289.34207099996456,
+     "p95_ms": 471.01996975020484,
+     "n": 60
+    },
+    "depth": {
+     "mean_ms": 34.84903563333243,
+     "median_ms": 31.25998299992716,
+     "p95_ms": 62.26961919985569,
+     "n": 60
+    },
+    "crop_preparation": {
+     "mean_ms": 45.82099501667093,
+     "median_ms": 29.560328499883326,
+     "p95_ms": 141.73067190038182,
+     "n": 60
+    },
+    "rhinovit": {
+     "mean_ms": 8.961674449998705,
+     "median_ms": 8.456422500103145,
+     "p95_ms": 11.809520399765459,
+     "n": 60
+    },
+    "total_excl_decode": {
+     "mean_ms": 400.9016523000355,
+     "median_ms": 356.85837599999104,
+     "p95_ms": 676.990902600005,
+     "n": 60
+    },
+    "total_incl_decode": {
+     "mean_ms": 460.22163898334156,
+     "median_ms": 394.9183094998716,
+     "p95_ms": 894.824312600144,
+     "n": 60
+    }
+   },
+   "fps_excl_decode": 2.4943773473190833,
+   "fps_incl_decode": 2.1728661047078592,
+   "owl_share_of_total_excl_decode": 0.7763054039924191,
+   "mean_detections_per_frame": 5.8,
+   "gpu_peak_alloc_MB": 2650.49072265625,
+   "gpu_peak_reserved_MB": 3324.0,
+   "weights_MB": {
+    "owlv2": 0.9501953125,
+    "depth_anything_v2_small": 94.55615234375,
+    "rhinovit": 90.78125
+   },
+   "cpu_rss_MB": 3787.26953125,
+   "gpu_power_mean_W": 64.09741176470587,
+   "sm_clock_MHz_mean": 852.0117647058823,
+   "energy_per_frame_J": 27.279137335152097,
+   "energy_source": "mean_power_x_time"
+  },
+  "C4_full_mixed_fp16": {
+   "detector": "amp_fp16",
+   "depth": "amp_fp16",
+   "rhinovit": "amp_fp16",
+   "stages": {
+    "owl_preprocess_cpu": {
+     "mean_ms": 166.71660749999924,
+     "median_ms": 147.04747500013582,
+     "p95_ms": 318.2541775998061,
+     "n": 60
+    },
+    "owl_forward_gpu": {
+     "mean_ms": 104.96418233334073,
+     "median_ms": 104.06878050002888,
+     "p95_ms": 113.0619416500849,
+     "n": 60
+    },
+    "owl_postprocess": {
+     "mean_ms": 1.1446426333198663,
+     "median_ms": 0.9748400000262336,
+     "p95_ms": 1.7536717999746487,
+     "n": 60
+    },
+    "decode": {
+     "mean_ms": 49.70504106665885,
+     "median_ms": 37.84771749997162,
+     "p95_ms": 80.71511059986268,
+     "n": 60
+    },
+    "owl_total": {
+     "mean_ms": 272.92540154999944,
+     "median_ms": 252.92821800007914,
+     "p95_ms": 429.64594950019546,
+     "n": 60
+    },
+    "depth": {
+     "mean_ms": 33.90746646666685,
+     "median_ms": 31.253648500069175,
+     "p95_ms": 57.870644999888995,
+     "n": 60
+    },
+    "crop_preparation": {
+     "mean_ms": 37.310815000015886,
+     "median_ms": 28.95427049998034,
+     "p95_ms": 84.30207360001972,
+     "n": 60
+    },
+    "rhinovit": {
+     "mean_ms": 9.209895999970286,
+     "median_ms": 9.06112950019633,
+     "p95_ms": 14.354109800046897,
+     "n": 60
+    },
+    "total_excl_decode": {
+     "mean_ms": 353.3960816666422,
+     "median_ms": 321.5820855000402,
+     "p95_ms": 631.5973054501909,
+     "n": 60
+    },
+    "total_incl_decode": {
+     "mean_ms": 403.10112273330105,
+     "median_ms": 358.7135914999635,
+     "p95_ms": 764.9602314001867,
+     "n": 60
+    }
+   },
+   "fps_excl_decode": 2.829686156348779,
+   "fps_incl_decode": 2.4807670919379152,
+   "owl_share_of_total_excl_decode": 0.7722932304819651,
+   "mean_detections_per_frame": 5.833333333333333,
+   "gpu_peak_alloc_MB": 2349.56298828125,
+   "gpu_peak_reserved_MB": 3016.0,
+   "weights_MB": {
+    "owlv2": 0.0498046875,
+    "depth_anything_v2_small": 94.55615234375,
+    "rhinovit": 91.03125
+   },
+   "cpu_rss_MB": 3825.5234375,
+   "gpu_power_mean_W": 56.57293333333334,
+   "sm_clock_MHz_mean": 996.44,
+   "energy_per_frame_J": 20.14020647896644,
+   "energy_source": "mean_power_x_time"
+  },
+  "C5_round2_reference": {
+   "detector": "amp_fp16",
+   "depth": "fp16_weights",
+   "rhinovit": "amp_bf16",
+   "stages": {
+    "owl_preprocess_cpu": {
+     "mean_ms": 152.0508820166318,
+     "median_ms": 148.3756334998816,
+     "p95_ms": 171.24070739969284,
+     "n": 60
+    },
+    "owl_forward_gpu": {
+     "mean_ms": 102.77532661668829,
+     "median_ms": 102.50760550002269,
+     "p95_ms": 106.24275115003456,
+     "n": 60
+    },
+    "owl_postprocess": {
+     "mean_ms": 0.9623800333353453,
+     "median_ms": 0.9567690001404117,
+     "p95_ms": 1.130559149646615,
+     "n": 60
+    },
+    "decode": {
+     "mean_ms": 37.595657449984785,
+     "median_ms": 37.433315499811215,
+     "p95_ms": 38.70179004970851,
+     "n": 60
+    },
+    "owl_total": {
+     "mean_ms": 255.88533151667437,
+     "median_ms": 253.27874900017378,
+     "p95_ms": 275.60059649974846,
+     "n": 60
+    },
+    "depth": {
+     "mean_ms": 28.817448999999822,
+     "median_ms": 28.369962999704512,
+     "p95_ms": 31.975641199778686,
+     "n": 60
+    },
+    "crop_preparation": {
+     "mean_ms": 28.68464313332121,
+     "median_ms": 28.664117000062106,
+     "p95_ms": 32.410778250164185,
+     "n": 60
+    },
+    "rhinovit": {
+     "mean_ms": 8.314179349993841,
+     "median_ms": 8.858932499833827,
+     "p95_ms": 10.416883300149491,
+     "n": 60
+    },
+    "total_excl_decode": {
+     "mean_ms": 321.7409286667058,
+     "median_ms": 317.8684520000843,
+     "p95_ms": 346.8989959000282,
+     "n": 60
+    },
+    "total_incl_decode": {
+     "mean_ms": 359.3365861166907,
+     "median_ms": 354.84928100004254,
+     "p95_ms": 385.06702490005864,
+     "n": 60
+    }
+   },
+   "fps_excl_decode": 3.108090736680593,
+   "fps_incl_decode": 2.7829061627341805,
+   "owl_share_of_total_excl_decode": 0.7953148285394182,
+   "mean_detections_per_frame": 5.833333333333333,
+   "gpu_peak_alloc_MB": 2323.25439453125,
+   "gpu_peak_reserved_MB": 2938.0,
+   "weights_MB": {
+    "owlv2": 1.5,
+    "depth_anything_v2_small": 65.39501953125,
+    "rhinovit": 91.62109375
+   },
+   "cpu_rss_MB": 3855.59375,
+   "gpu_power_mean_W": 56.69040540540541,
+   "sm_clock_MHz_mean": 991.7567567567568,
+   "energy_per_frame_J": 20.09726877415362,
+   "energy_source": "mean_power_x_time"
+  },
+  "C6_fp16_deployment": {
+   "detector": "amp_fp16",
+   "depth": "fp16_weights",
+   "rhinovit": "fp16_deploy",
+   "stages": {
+    "owl_preprocess_cpu": {
+     "mean_ms": 190.19178166668098,
+     "median_ms": 154.6509390002484,
+     "p95_ms": 364.1292142499424,
+     "n": 60
+    },
+    "owl_forward_gpu": {
+     "mean_ms": 105.80567728331971,
+     "median_ms": 104.42894700008765,
+     "p95_ms": 117.32539769993764,
+     "n": 60
+    },
+    "owl_postprocess": {
+     "mean_ms": 1.2853069333383853,
+     "median_ms": 1.0297134997472313,
+     "p95_ms": 1.9618053502881587,
+     "n": 60
+    },
+    "decode": {
+     "mean_ms": 70.7851370500066,
+     "median_ms": 39.37802199993712,
+     "p95_ms": 232.41061859985166,
+     "n": 60
+    },
+    "owl_total": {
+     "mean_ms": 297.39346743331225,
+     "median_ms": 259.74460349993933,
+     "p95_ms": 475.3083957499939,
+     "n": 60
+    },
+    "depth": {
+     "mean_ms": 34.47822098334351,
+     "median_ms": 29.1332849999435,
+     "p95_ms": 58.68557715004953,
+     "n": 60
+    },
+    "crop_preparation": {
+     "mean_ms": 50.386074200014264,
+     "median_ms": 29.37475250018906,
+     "p95_ms": 142.14831814999792,
+     "n": 60
+    },
+    "rhinovit": {
+     "mean_ms": 8.51911701665055,
+     "median_ms": 8.261093000101027,
+     "p95_ms": 12.220291500216263,
+     "n": 60
+    },
+    "total_excl_decode": {
+     "mean_ms": 390.8316816999938,
+     "median_ms": 325.4866544998549,
+     "p95_ms": 669.0363016000447,
+     "n": 60
+    },
+    "total_incl_decode": {
+     "mean_ms": 461.6168187500004,
+     "median_ms": 365.30021599969587,
+     "p95_ms": 857.4437972500617,
+     "n": 60
+    }
+   },
+   "fps_excl_decode": 2.558646207109714,
+   "fps_incl_decode": 2.1662988855299354,
+   "owl_share_of_total_excl_decode": 0.7609246674674506,
+   "mean_detections_per_frame": 5.833333333333333,
+   "gpu_peak_alloc_MB": 2285.1455078125,
+   "gpu_peak_reserved_MB": 2346.0,
+   "weights_MB": {
+    "owlv2": 1.7001953125,
+    "depth_anything_v2_small": 65.69482421875,
+    "rhinovit": 49.4765625
+   },
+   "cpu_rss_MB": 3892.4140625,
+   "gpu_power_mean_W": 55.53945945945946,
+   "sm_clock_MHz_mean": 990.2972972972973,
+   "energy_per_frame_J": 19.66266984265634,
+   "energy_source": "mean_power_x_time"
+  }
+ }
+}

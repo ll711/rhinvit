@@ -1,0 +1,4 @@
+{
+ "pass": true,
+ "output": "fp32: max|dp| vs export-time reference = 0.00e+00, top-1 identical = True -> PASS\nSELFTEST PASS\n"
+}

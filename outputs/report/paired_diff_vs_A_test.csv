@@ -1,0 +1,21 @@
+model,metric,per-seed diff vs A,mean diff,seeds better than A
+B  depth-only PE,AP,"[-0.3027, -0.3452, -0.3104]",-0.3194,0/3
+B  depth-only PE,AP50,"[-0.188, -0.217, -0.1284]",-0.1778,0/3
+B  depth-only PE,AP75,"[-0.3974, -0.5489, -0.4462]",-0.4642,0/3
+B  depth-only PE,AR,"[-0.2807, -0.3228, -0.3175]",-0.307,0/3
+C  2D + fixed-α depth,AP,"[-0.0142, -0.0173, 0.0046]",-0.009,1/3
+C  2D + fixed-α depth,AP50,"[-0.023, 0.002, 0.037]",0.0053,2/3
+C  2D + fixed-α depth,AP75,"[0.0584, -0.0385, -0.0204]",-0.0002,1/3
+C  2D + fixed-α depth,AR,"[-0.0018, -0.0123, -0.0035]",-0.0058,0/3
+D  RhinoViT (learnable α),AP,"[-0.016, -0.0114, -0.063]",-0.0301,0/3
+D  RhinoViT (learnable α),AP50,"[-0.0368, -0.0357, -0.003]",-0.0252,0/3
+D  RhinoViT (learnable α),AP75,"[0.0355, 0.0183, -0.0071]",0.0156,2/3
+D  RhinoViT (learnable α),AR,"[0.0, -0.0053, -0.0632]",-0.0228,0/3
+D-ctrl constant depth,AP,"[-0.0245, -0.0042, -0.0246]",-0.0178,0/3
+D-ctrl constant depth,AP50,"[-0.0343, -0.0117, -0.0258]",-0.0239,0/3
+D-ctrl constant depth,AP75,"[0.0032, -0.0315, -0.0401]",-0.0228,1/3
+D-ctrl constant depth,AR,"[-0.007, 0.0035, -0.0193]",-0.0076,1/3
+D-ctrl shuffled depth,AP,"[-0.0664, -0.0275, 0.0123]",-0.0272,1/3
+D-ctrl shuffled depth,AP50,"[-0.0814, -0.016, 0.0222]",-0.025,1/3
+D-ctrl shuffled depth,AP75,"[0.0158, -0.0119, 0.0168]",0.0069,2/3
+D-ctrl shuffled depth,AR,"[-0.0491, -0.0123, 0.0]",-0.0205,0/3

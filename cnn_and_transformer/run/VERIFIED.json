@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "updates": 1152,
+  "epochs": 3,
+  "best_epoch": 3,
+  "checkpoint_sha256": {
+    "best.pth": "aee2b7db58605f02f3196539ec4a1ed2fac4d5ff32c3d2b1dc162efa29a96e94",
+    "last.pth": "1c2c7c5f121aab94437b248d2925e7339d5f061c8ed9007fd1641282d50a777d"
+  },
+  "pose_affine_roundtrip_max_abs_px": 3.627368391789787e-05,
+  "distinct_training_detector_images": {
+    "wb": 5979,
+    "ap": 2063
+  },
+  "detector_image_exposures": 9216,
+  "pose_crop_exposures": 4608
+}

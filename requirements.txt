@@ -1,0 +1,31 @@
+
+# Computer Vision
+opencv-python-headless==4.12.0.88
+numpy==2.2.6
+Pillow>=10,<13
+
+# Vision Transformer
+timm>=1.0,<2
+transformers>=4.55,<5
+einops>=0.8,<1
+accelerate>=1.0,<2
+safetensors>=0.5,<1
+
+# Scientific Computing
+scipy>=1.14,<2
+scikit-learn>=1.5,<2
+pandas>=2.2,<3
+
+# Visualization and Training
+matplotlib>=3.9,<4
+tensorboard>=2.18,<3
+tqdm>=4.66,<5
+
+# Utilities
+PyYAML>=6,<7
+pytest>=8,<10
+
+# Evaluation (OKS keypoint AP, AP-10K-compatible COCOeval)
+pycocotools>=2.0.8,<3
+# RhinoViT V2 dataset tooling (Animal Kingdom AR_metadata.xlsx)
+openpyxl>=3.1,<4

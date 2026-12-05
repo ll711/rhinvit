@@ -1,0 +1,20 @@
+{
+ "fine_macroF1": 0.9956684825549965,
+ "fine_acc": 0.9975429975429976,
+ "coarse_balanced_acc": 0.9964497639087808,
+ "coarse_macroF1": 0.9962827648425395,
+ "rhino_recall": 0.9981308411214953,
+ "rhino_precision": 1.0,
+ "unknown_threshold": 0.8157075643539429,
+ "unknown_threshold_source": "DA-val",
+ "best_epoch": 3,
+ "zero_shot_daval": {
+  "fine_macroF1": 0.9177176912734296,
+  "fine_acc": 0.9582309582309583,
+  "coarse_balanced_acc": 0.9362764485870079,
+  "coarse_macroF1": 0.922220864997918,
+  "rhino_recall": 0.8205607476635514,
+  "rhino_precision": 0.9977272727272727
+ },
+ "train_time_s": 72.82789039611816
+}

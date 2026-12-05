@@ -1,0 +1,31 @@
+# RhinoViT V3 deployment / training environment (same image and package versions as the RhinoViT project).
+# Run from rhinovit_v3/docker:   docker compose run --rm rhinovit-v3
+# The project root is mounted at /workspace so that the datasets (read-only use) and the V0 baseline code are reachable;
+# rhinovit_v3.py writes only inside /workspace/rhinovit_v3.
+services:
+  rhinovit-v3:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: rhino-vit:cu128
+    working_dir: /workspace
+    volumes:
+      - ../..:/workspace
+      - hf_cache:/root/.cache/huggingface
+      - torch_cache:/root/.cache/torch
+    environment:
+      PYTHONUNBUFFERED: "1"
+      TOKENIZERS_PARALLELISM: "false"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    shm_size: "8gb"
+    command: python rhinovit_v3/rhinovit_v3.py
+
+volumes:
+  hf_cache:
+  torch_cache:

@@ -1,0 +1,183 @@
+{
+ "annotated_rate_hz_from_paper": 10.0,
+ "problems": [],
+ "metadata_crosscheck": {
+  "segments_audit": 100,
+  "segments_meta": 100,
+  "merged": 100,
+  "n_frames_mismatch": 0,
+  "n_annotations_mismatch": 0,
+  "n_tracks_mismatch": 0,
+  "tracks_audit": 259,
+  "tracks_meta": 259
+ },
+ "sessions": {
+  "n_sessions": 12,
+  "sessions_spanning_train_and_val": [
+   [
+    {
+     "split": "val",
+     "video": "DJI_20250218175311_0031_D",
+     "start": "2025-02-18 17:53:11"
+    },
+    {
+     "split": "val",
+     "video": "DJI_20250218175613_0032_D",
+     "start": "2025-02-18 17:56:13"
+    },
+    {
+     "split": "train",
+     "video": "DJI_20250218175916_0033_D",
+     "start": "2025-02-18 17:59:16"
+    },
+    {
+     "split": "train",
+     "video": "DJI_20250218180030_0034_D",
+     "start": "2025-02-18 18:00:30"
+    }
+   ],
+   [
+    {
+     "split": "train",
+     "video": "DJI_20250225095936_0004_D",
+     "start": "2025-02-25 09:59:36"
+    },
+    {
+     "split": "val",
+     "video": "DJI_20250225100239_0005_D",
+     "start": "2025-02-25 10:02:39"
+    }
+   ]
+  ]
+ },
+ "dates": {
+  "train": [
+   "2025-02-17",
+   "2025-02-18",
+   "2025-02-24",
+   "2025-02-25",
+   "2025-02-28",
+   "2025-03-03",
+   "2025-03-04",
+   "2025-03-05",
+   "2025-03-12"
+  ],
+  "val": [
+   "2025-02-18",
+   "2025-02-25"
+  ]
+ },
+ "train": {
+  "videos": 15,
+  "segments": 72,
+  "frames": 13221,
+  "rhino_instances(boxes)": 28381,
+  "tracks": 161,
+  "track_len_frames": {
+   "count": 161.0,
+   "mean": 176.3,
+   "std": 45.7,
+   "min": 13.0,
+   "25%": 175.0,
+   "50%": 200.0,
+   "75%": 200.0,
+   "max": 200.0
+  },
+  "max_rhinos_per_frame": 5,
+  "frames_without_rhino": 0,
+  "duration_min_at_10Hz": 22.04
+ },
+ "val": {
+  "videos": 4,
+  "segments": 28,
+  "frames": 4960,
+  "rhino_instances(boxes)": 17632,
+  "tracks": 98,
+  "track_len_frames": {
+   "count": 98.0,
+   "mean": 179.9,
+   "std": 47.6,
+   "min": 59.0,
+   "25%": 200.0,
+   "50%": 200.0,
+   "75%": 200.0,
+   "max": 200.0
+  },
+  "max_rhinos_per_frame": 5,
+  "frames_without_rhino": 0,
+  "duration_min_at_10Hz": 8.27
+ },
+ "frame_step_distribution_native_frames": {
+  "6": 18079,
+  "108": 1,
+  "138": 1
+ },
+ "segment_step_modes": {
+  "6": 100
+ },
+ "segments_with_gaps": 2,
+ "tracks_with_internal_gaps": 9,
+ "bbox_source_counts": {
+  "sam3": 46003,
+  "vggt": 10
+ },
+ "provenance_counts": {
+  "corrected": 100
+ },
+ "motion": {
+  "camera_rot_deg_per_s_median_over_segments": 0.7115189813519235,
+  "tracks_cam_induced_gt_animal_induced": 0.3861003861003861,
+  "track_median_cam_px_s": 26.27765215968198,
+  "track_median_animal_px_s": 40.90329212247202,
+  "track_median_obs_px_s": 43.70246138018832,
+  "animal_speed_BL_s_quantiles": {
+   "0.1": 0.134,
+   "0.25": 0.202,
+   "0.5": 0.316,
+   "0.75": 0.512,
+   "0.9": 0.647
+  }
+ },
+ "clips_len8": {
+  "train": {
+   "step1_nonoverlap": 3517,
+   "step2_nonoverlap": 1691,
+   "step1_hop1_sliding": 27167,
+   "tracks_long_enough_step1": 161
+  },
+  "val": {
+   "step1_nonoverlap": 2196,
+   "step2_nonoverlap": 1055,
+   "step1_hop1_sliding": 16946,
+   "tracks_long_enough_step1": 98
+  }
+ },
+ "clips_len16": {
+  "train": {
+   "step1_nonoverlap": 1690,
+   "step2_nonoverlap": 831,
+   "step1_hop1_sliding": 25796,
+   "tracks_long_enough_step1": 159
+  },
+  "val": {
+   "step1_nonoverlap": 1050,
+   "step2_nonoverlap": 520,
+   "step1_hop1_sliding": 16162,
+   "tracks_long_enough_step1": 98
+  }
+ },
+ "clips_len32": {
+  "train": {
+   "step1_nonoverlap": 831,
+   "step2_nonoverlap": 402,
+   "step1_hop1_sliding": 23120,
+   "tracks_long_enough_step1": 159
+  },
+  "val": {
+   "step1_nonoverlap": 520,
+   "step2_nonoverlap": 256,
+   "step1_hop1_sliding": 14594,
+   "tracks_long_enough_step1": 98
+  }
+ }
+}

@@ -1,0 +1,1649 @@
+{
+ "n_frames": 1365,
+ "operating_threshold": 0.2,
+ "n_detections": 4342,
+ "n_matched_detections": 3982,
+ "n_gt_by_species": {
+  "Elephant": 878,
+  "Antelope": 816,
+  "Giraffe": 6,
+  "Rhinoceros": 2319,
+  "Zebra": 814
+ },
+ "detector_recall_ceiling_by_species": {
+  "Elephant": 0.23234624145785876,
+  "Antelope": 0.9583333333333334,
+  "Giraffe": 0.0,
+  "Rhinoceros": 0.9702457956015524,
+  "Zebra": 0.9164619164619164
+ },
+ "runs": {
+  "A_s123": {
+   "unknown_threshold": 0.8190176486968994,
+   "unknown_rate_all_detections": 0.6093965914325196,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9979035639412998,
+     "recall": 0.2052608883139284,
+     "tp": 476,
+     "n_pred": 477,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9736842105263158,
+     "recall": 0.04214123006833713,
+     "tp": 37,
+     "n_pred": 38,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9607843137254902,
+     "recall": 0.8427518427518428,
+     "tp": 686,
+     "n_pred": 714,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9487179487179487,
+     "recall": 0.27205882352941174,
+     "tp": 222,
+     "n_pred": 234,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9821295606850335,
+     "recall": 0.56877964639931,
+     "tp": 1319,
+     "n_pred": 1343,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.47417840375586856,
+     "recall": 0.11503416856492027,
+     "tp": 101,
+     "n_pred": 213,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9551451187335093,
+     "recall": 0.8894348894348895,
+     "tp": 724,
+     "n_pred": 758,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9274193548387096,
+     "recall": 0.7046568627450981,
+     "tp": 575,
+     "n_pred": 620,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0008888888888888889,
+    "Other Animal": 0.07244444444444445,
+    "Rhinoceros": 0.21155555555555555,
+    "Unknown": 0.7151111111111111
+   },
+   "coarse_rhino": {
+    "precision": 0.9916512059369202,
+    "recall": 0.46097455799913756,
+    "matched_nonrhino_animals_called_rhino": 0.0017321016166281756,
+    "unmatched_detections_called_rhino": 0.016666666666666666
+   }
+  },
+  "A_s2026": {
+   "unknown_threshold": 0.7985615134239197,
+   "unknown_rate_all_detections": 0.5718562874251497,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9975490196078431,
+     "recall": 0.1755066839154808,
+     "tp": 407,
+     "n_pred": 408,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9795918367346939,
+     "recall": 0.05466970387243736,
+     "tp": 48,
+     "n_pred": 49,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9590163934426229,
+     "recall": 0.8624078624078624,
+     "tp": 702,
+     "n_pred": 732,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9518413597733711,
+     "recall": 0.4117647058823529,
+     "tp": 336,
+     "n_pred": 353,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9789227166276346,
+     "recall": 0.5407503234152652,
+     "tp": 1254,
+     "n_pred": 1281,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.49572649572649574,
+     "recall": 0.13211845102505695,
+     "tp": 116,
+     "n_pred": 234,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.953519256308101,
+     "recall": 0.8820638820638821,
+     "tp": 718,
+     "n_pred": 753,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9388714733542319,
+     "recall": 0.7340686274509803,
+     "tp": 599,
+     "n_pred": 638,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 1,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0008888888888888889,
+    "Other Animal": 0.10622222222222222,
+    "Rhinoceros": 0.18088888888888888,
+    "Unknown": 0.712
+   },
+   "coarse_rhino": {
+    "precision": 0.9901574803149606,
+    "recall": 0.4338076757222941,
+    "matched_nonrhino_animals_called_rhino": 0.0017321016166281756,
+    "unmatched_detections_called_rhino": 0.019444444444444445
+   }
+  },
+  "A_s42": {
+   "unknown_threshold": 0.7810772657394409,
+   "unknown_rate_all_detections": 0.6034085674804238,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 1.0,
+     "recall": 0.2186287192755498,
+     "tp": 507,
+     "n_pred": 507,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9807692307692307,
+     "recall": 0.05808656036446469,
+     "tp": 51,
+     "n_pred": 52,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9573590096286108,
+     "recall": 0.855036855036855,
+     "tp": 696,
+     "n_pred": 727,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9597989949748744,
+     "recall": 0.2340686274509804,
+     "tp": 191,
+     "n_pred": 199,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9819694868238558,
+     "recall": 0.610608020698577,
+     "tp": 1416,
+     "n_pred": 1442,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.4811715481171548,
+     "recall": 0.13097949886104784,
+     "tp": 115,
+     "n_pred": 239,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9547872340425532,
+     "recall": 0.8820638820638821,
+     "tp": 718,
+     "n_pred": 752,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9356617647058824,
+     "recall": 0.6237745098039216,
+     "tp": 509,
+     "n_pred": 544,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 1,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0013333333333333333,
+    "Other Animal": 0.06355555555555556,
+    "Rhinoceros": 0.22533333333333333,
+    "Unknown": 0.7097777777777777
+   },
+   "coarse_rhino": {
+    "precision": 0.9937050359712231,
+    "recall": 0.4764984907287624,
+    "matched_nonrhino_animals_called_rhino": 0.0011547344110854503,
+    "unmatched_detections_called_rhino": 0.013888888888888888
+   }
+  },
+  "B_s123": {
+   "unknown_threshold": 0.8136124610900879,
+   "unknown_rate_all_detections": 0.5815292491939199,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9982517482517482,
+     "recall": 0.24622682190599396,
+     "tp": 571,
+     "n_pred": 572,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9761904761904762,
+     "recall": 0.04669703872437358,
+     "tp": 41,
+     "n_pred": 42,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9572413793103448,
+     "recall": 0.8525798525798526,
+     "tp": 694,
+     "n_pred": 725,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.956,
+     "recall": 0.2928921568627451,
+     "tp": 239,
+     "n_pred": 250,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.976928147659855,
+     "recall": 0.6390685640362225,
+     "tp": 1482,
+     "n_pred": 1517,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.5,
+     "recall": 0.11389521640091116,
+     "tp": 100,
+     "n_pred": 200,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9548472775564409,
+     "recall": 0.8832923832923832,
+     "tp": 719,
+     "n_pred": 753,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9375,
+     "recall": 0.6985294117647058,
+     "tp": 570,
+     "n_pred": 608,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 1,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0017777777777777779,
+    "Other Animal": 0.064,
+    "Rhinoceros": 0.25377777777777777,
+    "Unknown": 0.6804444444444444
+   },
+   "coarse_rhino": {
+    "precision": 0.9920948616600791,
+    "recall": 0.5411815437688658,
+    "matched_nonrhino_animals_called_rhino": 0.0005773672055427252,
+    "unmatched_detections_called_rhino": 0.025
+   }
+  },
+  "B_s2026": {
+   "unknown_threshold": 0.8194339275360107,
+   "unknown_rate_all_detections": 0.573929064947029,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 1.0,
+     "recall": 0.19534282018111254,
+     "tp": 453,
+     "n_pred": 453,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.98,
+     "recall": 0.05580865603644647,
+     "tp": 49,
+     "n_pred": 50,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9577656675749319,
+     "recall": 0.8636363636363636,
+     "tp": 703,
+     "n_pred": 734,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9495798319327731,
+     "recall": 0.41544117647058826,
+     "tp": 339,
+     "n_pred": 357,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9786293294030951,
+     "recall": 0.5726606295817163,
+     "tp": 1328,
+     "n_pred": 1357,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.5040650406504065,
+     "recall": 0.14123006833712984,
+     "tp": 124,
+     "n_pred": 246,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9560585885486018,
+     "recall": 0.8820638820638821,
+     "tp": 718,
+     "n_pred": 751,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9315476190476191,
+     "recall": 0.7671568627450981,
+     "tp": 626,
+     "n_pred": 672,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0017777777777777779,
+    "Other Animal": 0.08888888888888889,
+    "Rhinoceros": 0.20133333333333334,
+    "Unknown": 0.708
+   },
+   "coarse_rhino": {
+    "precision": 0.9936479128856625,
+    "recall": 0.4721862871927555,
+    "matched_nonrhino_animals_called_rhino": 0.0,
+    "unmatched_detections_called_rhino": 0.019444444444444445
+   }
+  },
+  "B_s42": {
+   "unknown_threshold": 0.8125642538070679,
+   "unknown_rate_all_detections": 0.5619530170428374,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9981684981684982,
+     "recall": 0.23501509271237603,
+     "tp": 545,
+     "n_pred": 546,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9811320754716981,
+     "recall": 0.05922551252847381,
+     "tp": 52,
+     "n_pred": 53,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9576502732240437,
+     "recall": 0.8611793611793612,
+     "tp": 701,
+     "n_pred": 732,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9592476489028213,
+     "recall": 0.375,
+     "tp": 306,
+     "n_pred": 319,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9776536312849162,
+     "recall": 0.6037084950409659,
+     "tp": 1400,
+     "n_pred": 1432,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.5370370370370371,
+     "recall": 0.13211845102505695,
+     "tp": 116,
+     "n_pred": 216,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9549668874172186,
+     "recall": 0.8857493857493858,
+     "tp": 721,
+     "n_pred": 755,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9488448844884488,
+     "recall": 0.7046568627450981,
+     "tp": 575,
+     "n_pred": 606,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0008888888888888889,
+    "Other Animal": 0.07022222222222223,
+    "Rhinoceros": 0.24222222222222223,
+    "Unknown": 0.6866666666666666
+   },
+   "coarse_rhino": {
+    "precision": 0.9905172413793103,
+    "recall": 0.49547218628719275,
+    "matched_nonrhino_animals_called_rhino": 0.0005773672055427252,
+    "unmatched_detections_called_rhino": 0.027777777777777776
+   }
+  },
+  "C_s123": {
+   "unknown_threshold": 0.8163016438484192,
+   "unknown_rate_all_detections": 0.6105481345002303,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9962546816479401,
+     "recall": 0.22940922811556705,
+     "tp": 532,
+     "n_pred": 534,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9761904761904762,
+     "recall": 0.04669703872437358,
+     "tp": 41,
+     "n_pred": 42,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9586776859504132,
+     "recall": 0.855036855036855,
+     "tp": 696,
+     "n_pred": 726,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.955,
+     "recall": 0.2340686274509804,
+     "tp": 191,
+     "n_pred": 200,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9829816201497618,
+     "recall": 0.6226821905993963,
+     "tp": 1444,
+     "n_pred": 1469,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.4784688995215311,
+     "recall": 0.11389521640091116,
+     "tp": 100,
+     "n_pred": 209,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9513797634691196,
+     "recall": 0.8894348894348895,
+     "tp": 724,
+     "n_pred": 761,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9378330373001776,
+     "recall": 0.6470588235294118,
+     "tp": 528,
+     "n_pred": 563,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 1,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0013333333333333333,
+    "Other Animal": 0.05422222222222222,
+    "Rhinoceros": 0.23644444444444446,
+    "Unknown": 0.708
+   },
+   "coarse_rhino": {
+    "precision": 0.9942481511914544,
+    "recall": 0.5217766278568349,
+    "matched_nonrhino_animals_called_rhino": 0.0011547344110854503,
+    "unmatched_detections_called_rhino": 0.013888888888888888
+   }
+  },
+  "C_s2026": {
+   "unknown_threshold": 0.8349807262420654,
+   "unknown_rate_all_detections": 0.5854444956241364,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9962756052141527,
+     "recall": 0.23070288917636914,
+     "tp": 535,
+     "n_pred": 537,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.972972972972973,
+     "recall": 0.04100227790432802,
+     "tp": 36,
+     "n_pred": 37,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9599447513812155,
+     "recall": 0.8538083538083538,
+     "tp": 695,
+     "n_pred": 724,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9442231075697212,
+     "recall": 0.29044117647058826,
+     "tp": 237,
+     "n_pred": 251,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9837451235370611,
+     "recall": 0.6524363949978439,
+     "tp": 1513,
+     "n_pred": 1538,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.43478260869565216,
+     "recall": 0.11389521640091116,
+     "tp": 100,
+     "n_pred": 230,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9535809018567639,
+     "recall": 0.8832923832923832,
+     "tp": 719,
+     "n_pred": 754,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9325842696629213,
+     "recall": 0.7120098039215687,
+     "tp": 581,
+     "n_pred": 623,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0008888888888888889,
+    "Other Animal": 0.08177777777777778,
+    "Rhinoceros": 0.23777777777777778,
+    "Unknown": 0.6795555555555556
+   },
+   "coarse_rhino": {
+    "precision": 0.9946727549467276,
+    "recall": 0.5636050021561018,
+    "matched_nonrhino_animals_called_rhino": 0.0005773672055427252,
+    "unmatched_detections_called_rhino": 0.016666666666666666
+   }
+  },
+  "C_s42": {
+   "unknown_threshold": 0.7526187896728516,
+   "unknown_rate_all_detections": 0.5255642561031783,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.996415770609319,
+     "recall": 0.2397585166019836,
+     "tp": 556,
+     "n_pred": 558,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9846153846153847,
+     "recall": 0.07289293849658314,
+     "tp": 64,
+     "n_pred": 65,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9565807327001357,
+     "recall": 0.8660933660933661,
+     "tp": 705,
+     "n_pred": 737,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9464788732394366,
+     "recall": 0.4117647058823529,
+     "tp": 336,
+     "n_pred": 355,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9886211512717537,
+     "recall": 0.6369124622682191,
+     "tp": 1477,
+     "n_pred": 1494,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.46987951807228917,
+     "recall": 0.13325740318906606,
+     "tp": 117,
+     "n_pred": 249,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9535809018567639,
+     "recall": 0.8832923832923832,
+     "tp": 719,
+     "n_pred": 754,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9287925696594427,
+     "recall": 0.7352941176470589,
+     "tp": 600,
+     "n_pred": 646,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 1,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.003111111111111111,
+    "Other Animal": 0.08666666666666667,
+    "Rhinoceros": 0.24711111111111111,
+    "Unknown": 0.6631111111111111
+   },
+   "coarse_rhino": {
+    "precision": 0.9939077458659704,
+    "recall": 0.4924536438119879,
+    "matched_nonrhino_animals_called_rhino": 0.0,
+    "unmatched_detections_called_rhino": 0.019444444444444445
+   }
+  },
+  "D_s123": {
+   "unknown_threshold": 0.8106861710548401,
+   "unknown_rate_all_detections": 0.599032703823123,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.996039603960396,
+     "recall": 0.21690383786114706,
+     "tp": 503,
+     "n_pred": 505,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9836065573770492,
+     "recall": 0.0683371298405467,
+     "tp": 60,
+     "n_pred": 61,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9570815450643777,
+     "recall": 0.8218673218673219,
+     "tp": 669,
+     "n_pred": 699,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9720930232558139,
+     "recall": 0.25612745098039214,
+     "tp": 209,
+     "n_pred": 215,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9738831615120275,
+     "recall": 0.6110392410521777,
+     "tp": 1417,
+     "n_pred": 1455,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.4713656387665198,
+     "recall": 0.12186788154897495,
+     "tp": 107,
+     "n_pred": 227,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.956,
+     "recall": 0.8808353808353808,
+     "tp": 717,
+     "n_pred": 750,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9274336283185841,
+     "recall": 0.6421568627450981,
+     "tp": 524,
+     "n_pred": 565,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 1,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.004888888888888889,
+    "Other Animal": 0.06977777777777777,
+    "Rhinoceros": 0.22355555555555556,
+    "Unknown": 0.7017777777777777
+   },
+   "coarse_rhino": {
+    "precision": 0.9938650306748467,
+    "recall": 0.4890038809831824,
+    "matched_nonrhino_animals_called_rhino": 0.0,
+    "unmatched_detections_called_rhino": 0.019444444444444445
+   }
+  },
+  "D_s2026": {
+   "unknown_threshold": 0.8083502054214478,
+   "unknown_rate_all_detections": 0.5020727775218793,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9971590909090909,
+     "recall": 0.3027166882276843,
+     "tp": 702,
+     "n_pred": 704,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9864864864864865,
+     "recall": 0.08314350797266515,
+     "tp": 73,
+     "n_pred": 74,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9602836879432625,
+     "recall": 0.8316953316953317,
+     "tp": 677,
+     "n_pred": 705,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9545454545454546,
+     "recall": 0.4889705882352941,
+     "tp": 399,
+     "n_pred": 418,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9657924743443558,
+     "recall": 0.7304872789995688,
+     "tp": 1694,
+     "n_pred": 1754,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.5900900900900901,
+     "recall": 0.1492027334851936,
+     "tp": 131,
+     "n_pred": 222,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9558823529411765,
+     "recall": 0.8783783783783784,
+     "tp": 715,
+     "n_pred": 748,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9364820846905537,
+     "recall": 0.7046568627450981,
+     "tp": 575,
+     "n_pred": 614,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0008888888888888889,
+    "Other Animal": 0.07422222222222222,
+    "Rhinoceros": 0.312,
+    "Unknown": 0.6128888888888889
+   },
+   "coarse_rhino": {
+    "precision": 0.9881889763779528,
+    "recall": 0.6494178525226391,
+    "matched_nonrhino_animals_called_rhino": 0.0011547344110854503,
+    "unmatched_detections_called_rhino": 0.044444444444444446
+   }
+  },
+  "D_s42": {
+   "unknown_threshold": 0.7967076897621155,
+   "unknown_rate_all_detections": 0.5900506678949793,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9966044142614601,
+     "recall": 0.253126347563605,
+     "tp": 587,
+     "n_pred": 589,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9838709677419355,
+     "recall": 0.06947608200455581,
+     "tp": 61,
+     "n_pred": 62,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.958217270194986,
+     "recall": 0.8452088452088452,
+     "tp": 688,
+     "n_pred": 718,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9700854700854701,
+     "recall": 0.27818627450980393,
+     "tp": 227,
+     "n_pred": 234,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9734982332155477,
+     "recall": 0.7128072445019404,
+     "tp": 1653,
+     "n_pred": 1698,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.6230366492146597,
+     "recall": 0.13553530751708429,
+     "tp": 119,
+     "n_pred": 191,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9562913907284768,
+     "recall": 0.8869778869778869,
+     "tp": 722,
+     "n_pred": 755,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9322709163346613,
+     "recall": 0.5735294117647058,
+     "tp": 468,
+     "n_pred": 502,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0008888888888888889,
+    "Buffalo": 0.00044444444444444447,
+    "Other Animal": 0.032,
+    "Rhinoceros": 0.2608888888888889,
+    "Unknown": 0.7057777777777777
+   },
+   "coarse_rhino": {
+    "precision": 0.9876638396299152,
+    "recall": 0.5523932729624839,
+    "matched_nonrhino_animals_called_rhino": 0.0011547344110854503,
+    "unmatched_detections_called_rhino": 0.03888888888888889
+   }
+  },
+  "E_s123": {
+   "unknown_threshold": 0.571017861366272,
+   "unknown_rate_all_detections": 0.24643021649009672,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9873271889400922,
+     "recall": 0.7391116860715826,
+     "tp": 1714,
+     "n_pred": 1736,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9482758620689655,
+     "recall": 0.1252847380410023,
+     "tp": 110,
+     "n_pred": 116,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9541884816753927,
+     "recall": 0.8955773955773956,
+     "tp": 729,
+     "n_pred": 764,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9313725490196079,
+     "recall": 0.5821078431372549,
+     "tp": 475,
+     "n_pred": 510,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9695571955719557,
+     "recall": 0.9064251832686503,
+     "tp": 2102,
+     "n_pred": 2168,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.796875,
+     "recall": 0.17425968109339407,
+     "tp": 153,
+     "n_pred": 192,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9485199485199485,
+     "recall": 0.9054054054054054,
+     "tp": 737,
+     "n_pred": 777,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9076923076923077,
+     "recall": 0.7230392156862745,
+     "tp": 590,
+     "n_pred": 650,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 1,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.00044444444444444447,
+    "Elephant": 0.0008888888888888889,
+    "Other Animal": 0.008444444444444444,
+    "Rhinoceros": 0.7617777777777778,
+    "Unknown": 0.22844444444444445
+   },
+   "coarse_rhino": {
+    "precision": 0.9847528916929548,
+    "recall": 0.8076757222940922,
+    "matched_nonrhino_animals_called_rhino": 0.0023094688221709007,
+    "unmatched_detections_called_rhino": 0.06944444444444445
+   }
+  },
+  "E_s2026": {
+   "unknown_threshold": 0.5573198199272156,
+   "unknown_rate_all_detections": 0.1819438046982957,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9734789391575663,
+     "recall": 0.8072445019404916,
+     "tp": 1872,
+     "n_pred": 1923,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.956140350877193,
+     "recall": 0.12414578587699317,
+     "tp": 109,
+     "n_pred": 114,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9565217391304348,
+     "recall": 0.8918918918918919,
+     "tp": 726,
+     "n_pred": 759,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9306451612903226,
+     "recall": 0.7071078431372549,
+     "tp": 577,
+     "n_pred": 620,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9541573033707865,
+     "recall": 0.9154808106942648,
+     "tp": 2123,
+     "n_pred": 2225,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.6919191919191919,
+     "recall": 0.1560364464692483,
+     "tp": 137,
+     "n_pred": 198,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9494818652849741,
+     "recall": 0.9004914004914005,
+     "tp": 733,
+     "n_pred": 772,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9213973799126638,
+     "recall": 0.7757352941176471,
+     "tp": 633,
+     "n_pred": 687,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 1,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.00044444444444444447,
+    "Hippopotamus": 0.0008888888888888889,
+    "Other Animal": 0.013333333333333334,
+    "Rhinoceros": 0.832,
+    "Unknown": 0.15333333333333332
+   },
+   "coarse_rhino": {
+    "precision": 0.9690113133300541,
+    "recall": 0.8495040965933592,
+    "matched_nonrhino_animals_called_rhino": 0.016166281755196306,
+    "unmatched_detections_called_rhino": 0.09722222222222222
+   }
+  },
+  "E_s42": {
+   "unknown_threshold": 0.5888282060623169,
+   "unknown_rate_all_detections": 0.28880700138185167,
+   "with_unknown": {
+    "Rhinoceros": {
+     "precision": 0.9811574697173621,
+     "recall": 0.628719275549806,
+     "tp": 1458,
+     "n_pred": 1486,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.9615384615384616,
+     "recall": 0.11389521640091116,
+     "tp": 100,
+     "n_pred": 104,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9552631578947368,
+     "recall": 0.8918918918918919,
+     "tp": 726,
+     "n_pred": 760,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.9429477020602218,
+     "recall": 0.7291666666666666,
+     "tp": 595,
+     "n_pred": 631,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "argmax_only": {
+    "Rhinoceros": {
+     "precision": 0.9489084997677659,
+     "recall": 0.8809831824062095,
+     "tp": 2043,
+     "n_pred": 2153,
+     "n_gt": 2319
+    },
+    "Elephant": {
+     "precision": 0.7777777777777778,
+     "recall": 0.15148063781321183,
+     "tp": 133,
+     "n_pred": 171,
+     "n_gt": 878
+    },
+    "Zebra": {
+     "precision": 0.9507772020725389,
+     "recall": 0.9017199017199017,
+     "tp": 734,
+     "n_pred": 772,
+     "n_gt": 814
+    },
+    "Antelope": {
+     "precision": 0.903663500678426,
+     "recall": 0.8161764705882353,
+     "tp": 666,
+     "n_pred": 737,
+     "n_gt": 816
+    },
+    "Giraffe": {
+     "precision": null,
+     "recall": 0.0,
+     "tp": 0,
+     "n_pred": 0,
+     "n_gt": 6
+    }
+   },
+   "matched_rhino_label_distribution": {
+    "Background": 0.0008888888888888889,
+    "Elephant": 0.00044444444444444447,
+    "Hippopotamus": 0.0008888888888888889,
+    "Other Animal": 0.008444444444444444,
+    "Rhinoceros": 0.648,
+    "Unknown": 0.3413333333333333
+   },
+   "coarse_rhino": {
+    "precision": 0.9725643896976484,
+    "recall": 0.7490297542043984,
+    "matched_nonrhino_animals_called_rhino": 0.01789838337182448,
+    "unmatched_detections_called_rhino": 0.05
+   }
+  }
+ },
+ "mean_sd_by_model": {
+  "A": {
+   "Rhinoceros_precision": [
+    0.998484194516381,
+    0.0013246415059266776
+   ],
+   "Rhinoceros_recall": [
+    0.19979876383498632,
+    0.022073821288267105
+   ],
+   "Elephant_precision": [
+    0.9780150926767468,
+    0.003796573366712675
+   ],
+   "Elephant_recall": [
+    0.051632498101746395,
+    0.00839534714787243
+   ],
+   "Zebra_precision": [
+    0.9590532389322414,
+    0.001712949278759803
+   ],
+   "Zebra_recall": [
+    0.8533988533988534,
+    0.009929857209649551
+   ],
+   "Antelope_precision": [
+    0.9534527678220647,
+    0.005713569240114089
+   ],
+   "Antelope_recall": [
+    0.3059640522875817,
+    0.09357428853766402
+   ],
+   "Giraffe_precision": [
+    NaN,
+    NaN
+   ],
+   "Giraffe_recall": [
+    0.0,
+    0.0
+   ],
+   "coarse_rhino_precision": [
+    0.9918379074077013,
+    0.0017811319049873097
+   ],
+   "coarse_rhino_recall": [
+    0.45709357481673135,
+    0.021608399855743917
+   ],
+   "coarse_rhino_matched_nonrhino_animals_called_rhino": [
+    0.001539645881447267,
+    0.0003333431115413544
+   ]
+  },
+  "B": {
+   "Rhinoceros_precision": [
+    0.9988067488067488,
+    0.001034223840247769
+   ],
+   "Rhinoceros_recall": [
+    0.22552824493316082,
+    0.026735661923242778
+   ],
+   "Elephant_precision": [
+    0.9791075172207249,
+    0.002588869443892538
+   ],
+   "Elephant_recall": [
+    0.053910402429764616,
+    0.006476356153846614
+   ],
+   "Zebra_precision": [
+    0.9575524400364402,
+    0.00027549599914234124
+   ],
+   "Zebra_recall": [
+    0.8591318591318592,
+    0.005805670302521643
+   ],
+   "Antelope_precision": [
+    0.9549424936118648,
+    0.004919899497174541
+   ],
+   "Antelope_recall": [
+    0.36111111111111116,
+    0.06244390664938258
+   ],
+   "Giraffe_precision": [
+    NaN,
+    NaN
+   ],
+   "Giraffe_recall": [
+    0.0,
+    0.0
+   ],
+   "coarse_rhino_precision": [
+    0.9920866719750173,
+    0.0015653518209582723
+   ],
+   "coarse_rhino_recall": [
+    0.5029466724162713,
+    0.03509967684568001
+   ],
+   "coarse_rhino_matched_nonrhino_animals_called_rhino": [
+    0.00038491147036181676,
+    0.0003333431115413544
+   ]
+  },
+  "C": {
+   "Rhinoceros_precision": [
+    0.9963153524904705,
+    8.759165400053799e-05
+   ],
+   "Rhinoceros_recall": [
+    0.23329021129797325,
+    0.005638937831229845
+   ],
+   "Elephant_precision": [
+    0.977926277926278,
+    0.006012170403635439
+   ],
+   "Elephant_recall": [
+    0.05353075170842825,
+    0.01700818282809576
+   ],
+   "Zebra_precision": [
+    0.9584010566772548,
+    0.0016989844724833848
+   ],
+   "Zebra_recall": [
+    0.8583128583128583,
+    0.00676605718339814
+   ],
+   "Antelope_precision": [
+    0.948567326936386,
+    0.005683887907645265
+   ],
+   "Antelope_recall": [
+    0.31209150326797386,
+    0.09080488180872942
+   ],
+   "Giraffe_precision": [
+    NaN,
+    NaN
+   ],
+   "Giraffe_recall": [
+    0.0,
+    0.0
+   ],
+   "coarse_rhino_precision": [
+    0.9942762173347175,
+    0.0003832760163491544
+   ],
+   "coarse_rhino_recall": [
+    0.5259450912749749,
+    0.03575836984545581
+   ],
+   "coarse_rhino_matched_nonrhino_animals_called_rhino": [
+    0.0005773672055427252,
+    0.0005773672055427252
+   ]
+  },
+  "D": {
+   "Rhinoceros_precision": [
+    0.9966010363769824,
+    0.0005597511184912585
+   ],
+   "Rhinoceros_recall": [
+    0.2575822912174788,
+    0.04307961115646591
+   ],
+   "Elephant_precision": [
+    0.9846546705351571,
+    0.0015918983855521716
+   ],
+   "Elephant_recall": [
+    0.07365223993925589,
+    0.0082393828451825
+   ],
+   "Zebra_precision": [
+    0.9585275010675419,
+    0.0016234568518791175
+   ],
+   "Zebra_recall": [
+    0.832923832923833,
+    0.011719154808561958
+   ],
+   "Antelope_precision": [
+    0.9655746492955796,
+    0.00960416160110174
+   ],
+   "Antelope_recall": [
+    0.34109477124183013,
+    0.12853828559028158
+   ],
+   "Giraffe_precision": [
+    NaN,
+    NaN
+   ],
+   "Giraffe_recall": [
+    0.0,
+    0.0
+   ],
+   "coarse_rhino_precision": [
+    0.9899059488942382,
+    0.003438704488640184
+   ],
+   "coarse_rhino_recall": [
+    0.5636050021561018,
+    0.08079255980533522
+   ],
+   "coarse_rhino_matched_nonrhino_animals_called_rhino": [
+    0.0007698229407236335,
+    0.0006666862230827088
+   ]
+  },
+  "E": {
+   "Rhinoceros_precision": [
+    0.9806545326050068,
+    0.006937810520188988
+   ],
+   "Rhinoceros_recall": [
+    0.7250251545206267,
+    0.09009237977106299
+   ],
+   "Elephant_precision": [
+    0.9553182248282067,
+    0.006669411863304401
+   ],
+   "Elephant_recall": [
+    0.12110858010630221,
+    0.006272859393264359
+   ],
+   "Zebra_precision": [
+    0.9553244595668549,
+    0.0011678360369207315
+   ],
+   "Zebra_recall": [
+    0.8931203931203932,
+    0.0021278265449249122
+   ],
+   "Antelope_precision": [
+    0.9349884707900508,
+    0.0069024847001808234
+   ],
+   "Antelope_recall": [
+    0.6727941176470589,
+    0.07930730238903642
+   ],
+   "Giraffe_precision": [
+    NaN,
+    NaN
+   ],
+   "Giraffe_recall": [
+    0.0,
+    0.0
+   ],
+   "coarse_rhino_precision": [
+    0.9754428649068858,
+    0.008256121182884938
+   ],
+   "coarse_rhino_recall": [
+    0.8020698576972833,
+    0.050471206227232654
+   ],
+   "coarse_rhino_matched_nonrhino_animals_called_rhino": [
+    0.01212471131639723,
+    0.008544254380455394
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+One run: 3 epochs, 1152 updates, detection microbatch 4
+epoch 1 update 1/1152 | det 18.58575 | pose 0.0018750 | training 20s
+epoch 1 update 25/1152 | det 12.95996 | pose 0.0010380 | training 33s
+epoch 1 update 50/1152 | det 12.34729 | pose 0.0012520 | training 46s
+epoch 1 update 75/1152 | det 11.09990 | pose 0.0011232 | training 60s
+epoch 1 update 100/1152 | det 8.80635 | pose 0.0011961 | training 73s
+epoch 1 update 125/1152 | det 9.38874 | pose 0.0012703 | training 87s
+epoch 1 update 150/1152 | det 8.25009 | pose 0.0010220 | training 100s
+epoch 1 update 175/1152 | det 9.15683 | pose 0.0011290 | training 113s
+epoch 1 update 200/1152 | det 6.32702 | pose 0.0014158 | training 127s
+epoch 1 update 225/1152 | det 6.69318 | pose 0.0010238 | training 140s
+epoch 1 update 250/1152 | det 5.67920 | pose 0.0014978 | training 154s
+epoch 1 update 275/1152 | det 7.62382 | pose 0.0008419 | training 167s
+epoch 1 update 300/1152 | det 5.89726 | pose 0.0010623 | training 181s
+epoch 1 update 325/1152 | det 5.82357 | pose 0.0014500 | training 194s
+epoch 1 update 350/1152 | det 6.56172 | pose 0.0013001 | training 208s
+epoch 1 update 375/1152 | det 5.09327 | pose 0.0013131 | training 221s
+Epoch 1 training complete; evaluating all validation rows
+Epoch 1 validation | DA box AP 0.05696 | AP-10K box AP 0.09575 | rhino OKS AP 0.10400
+epoch 2 update 400/1152 | det 6.82685 | pose 0.0010984 | training 236s
+epoch 2 update 425/1152 | det 7.47222 | pose 0.0012137 | training 249s
+epoch 2 update 450/1152 | det 5.53502 | pose 0.0007090 | training 263s
+epoch 2 update 475/1152 | det 5.35718 | pose 0.0010111 | training 276s
+epoch 2 update 500/1152 | det 6.43818 | pose 0.0010625 | training 290s
+epoch 2 update 525/1152 | det 7.36080 | pose 0.0012440 | training 303s
+epoch 2 update 550/1152 | det 5.94541 | pose 0.0011469 | training 317s
+epoch 2 update 575/1152 | det 5.82235 | pose 0.0011553 | training 331s
+epoch 2 update 600/1152 | det 7.08256 | pose 0.0011023 | training 344s
+epoch 2 update 625/1152 | det 5.28174 | pose 0.0008254 | training 358s
+epoch 2 update 650/1152 | det 7.62254 | pose 0.0013100 | training 371s
+epoch 2 update 675/1152 | det 4.84263 | pose 0.0009332 | training 385s
+epoch 2 update 700/1152 | det 6.27664 | pose 0.0010415 | training 398s
+epoch 2 update 725/1152 | det 6.26171 | pose 0.0013430 | training 412s
+epoch 2 update 750/1152 | det 5.62690 | pose 0.0009395 | training 426s
+Epoch 2 training complete; evaluating all validation rows
+Epoch 2 validation | DA box AP 0.08198 | AP-10K box AP 0.14962 | rhino OKS AP 0.07949
+epoch 3 update 775/1152 | det 4.76677 | pose 0.0013056 | training 440s
+epoch 3 update 800/1152 | det 9.14672 | pose 0.0009424 | training 454s
+epoch 3 update 825/1152 | det 5.65864 | pose 0.0011867 | training 467s
+epoch 3 update 850/1152 | det 7.81771 | pose 0.0010581 | training 481s
+epoch 3 update 875/1152 | det 4.94067 | pose 0.0014619 | training 494s
+epoch 3 update 900/1152 | det 5.06300 | pose 0.0009545 | training 508s
+epoch 3 update 925/1152 | det 5.59604 | pose 0.0011903 | training 522s
+epoch 3 update 950/1152 | det 6.38327 | pose 0.0011345 | training 535s
+epoch 3 update 975/1152 | det 5.51217 | pose 0.0008859 | training 549s
+epoch 3 update 1000/1152 | det 9.37115 | pose 0.0012224 | training 562s
+epoch 3 update 1025/1152 | det 5.15569 | pose 0.0008562 | training 576s
+epoch 3 update 1050/1152 | det 6.84698 | pose 0.0010933 | training 590s
+epoch 3 update 1075/1152 | det 8.27541 | pose 0.0008165 | training 603s
+epoch 3 update 1100/1152 | det 5.02427 | pose 0.0010391 | training 617s
+epoch 3 update 1125/1152 | det 5.58464 | pose 0.0010891 | training 630s
+epoch 3 update 1150/1152 | det 5.21205 | pose 0.0007998 | training 644s
+Epoch 3 training complete; evaluating all validation rows
+Epoch 3 validation | DA box AP 0.08345 | AP-10K box AP 0.14945 | rhino OKS AP 0.13768

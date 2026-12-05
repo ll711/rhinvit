@@ -1,0 +1,58 @@
+action,category,clips
+Walking,Movement,377
+Running,Movement,197
+Eating,Feeding,175
+Keeping still,General,156
+Sensing,Sensing,108
+Attending,Sensing,87
+Exploring,Sensing,42
+Shaking head,Maintenance,36
+Fleeing,Defensive,30
+Standing,Movement,29
+Drinking,Feeding,29
+Doing a back kick,Defensive,23
+Attacking,Aggressive,22
+Climbing,Movement,21
+Fighting,Aggressive,19
+Digging,Movement,18
+Licking,Maintenance,17
+Chasing,Aggressive,16
+Having a flehmen response,Sensing,13
+Jumping,Movement,11
+Retaliating,Defensive,11
+Sitting,Movement,9
+Falling,Movement,8
+Moving,Movement,8
+Grooming,Maintenance,8
+Giving birth,Life cycle,6
+Struggling,Defensive,6
+Escaping,Defensive,6
+Disturbing another animal,Aggressive,6
+Urinating,Maintenance,5
+Displaying defensive pose,Defensive,5
+Startled,General,5
+Retreating,Defensive,5
+Shaking,Maintenance,4
+Performing copulatory mounting,Sexual,4
+Lying down,Movement,4
+Being eaten,Prey,3
+Manipulating object,Movement,3
+Playing,Social,3
+Flapping its ears,General,3
+Unmounting,Movement,3
+Tail swishing,General,3
+Performing allo-grooming,Maintenance,2
+Turning around,Movement,2
+Hugging,Affection,2
+Defecating,Maintenance,2
+Yawning,,2
+Rolling,Movement,2
+Biting,Feeding,2
+Washing,Maintenance,1
+Playing dead,Prey,1
+Sharing food,Feeding,1
+Sleeping,Resting,1
+Sinking,Movement,1
+Calling,Communication,1
+Swimming,Movement,1
+Flapping tail,Movement,1

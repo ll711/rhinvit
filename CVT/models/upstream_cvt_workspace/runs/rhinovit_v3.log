@@ -1,0 +1,5 @@
+[03:17:08] process start pid=483 argv=[] cwd=/workspace/CVT/scripts
+[12:36:42] process start pid=1309 argv=['--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT', 'V1'] cwd=/workspace
+[12:59:06] process start pid=2730 argv=['--axis', 'batch', '--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT', 'V1'] cwd=/workspace
+[14:10:45] process start pid=2763 argv=['--axis', 'main', '--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT', 'V1', 'CvT-depth-input', 'CvT-depth-attn'] cwd=/workspace
+[14:31:13] process start pid=2779 argv=['--panel', '--models', 'D', 'E', 'A', 'B', 'C', 'SingleConv', 'V3', 'CvT'] cwd=/workspace

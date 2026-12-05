@@ -1,0 +1,1098 @@
+video_id,split,subclass,actions
+AAOYRUDX,train,Elephant,['Walking']
+ABNMGXGD,train,Horse,['Eating']
+ADAACXGD,train,Horse,['Running']
+ADVQEVMP,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Sensing']"
+AEHRLGCS,train,Giraffe,['Walking']
+AELXQBME,train,Horse,['Running']
+AEQVOUDX,train,Elephant,['Walking']
+AHSVXBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking', 'Shaking head']"
+AHTCDBME,train,Horse,"['Eating', 'Walking']"
+AINMFXDO,train,Hippopotamus,['Fighting']
+AITARXDO,train,Zebra,['Walking']
+AJCINFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+AKPNRXGD,train,Horse,['Giving birth']
+AKQVZTHG,train,Zebra,['Exploring']
+AKXVOXGD,train,Horse,['Eating']
+AMVQFXGD,train,Horse,"['Sensing', 'Urinating']"
+AMZSRXGD,train,Horse,['Running']
+ANGLMXGD,train,Horse,"['Attending', 'Eating']"
+ANMSEBME,train,Horse,"['Eating', 'Walking']"
+ANXTKFGA,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+AOJBGDSN,train,Goat / Sheep / Ibex,['Falling']
+APDAFUPH,train,Deer / Antelope / Caribou / Moose,['Eating']
+APELAEUL,train,Rhinoceros,['Walking']
+APZQNXGD,train,Horse,['Moving']
+AQCYDXGD,train,Horse,"['Exploring', 'Keeping still', 'Sensing', 'Walking']"
+AQFCONPL,train,Deer / Antelope / Caribou / Moose,"['Sensing', 'Walking']"
+AQTQSVMP,train,Deer / Antelope / Caribou / Moose,"['Shaking', 'Standing']"
+ARNCVXGD,train,Horse,['Performing copulatory mounting']
+AROHKKEW,train,Goat / Sheep / Ibex,['Lying down']
+ARXXWUDX,train,Elephant,['Walking']
+ASHUOMHZ,train,Horse,"['Eating', 'Grooming', 'Walking']"
+ATSFLXGD,train,Horse,"['Keeping still', 'Standing']"
+AVFYGFGA,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Walking']"
+AVGYDVMS,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Standing']"
+AVWBBXDO,train,Zebra,['Fleeing']
+AWCJPXGD,train,Horse,"['Eating', 'Walking']"
+AXCAWXGD,train,Horse,['Standing']
+AXZDBXGD,train,Horse,['Running']
+AYJBKXGD,train,Horse,['Running']
+AYUIVMHZ,train,Horse,"['Eating', 'Grooming', 'Walking']"
+AYXLMBQT,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still', 'Shaking head', 'Standing']"
+AZJDCNBD,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+AZJXOXDO,train,Rhinoceros,['Attacking']
+BAAOFDFC,train,Cow / Buffalo / Bison,['Walking']
+BBVUNXDO,train,Cow / Buffalo / Bison,['Displaying defensive pose']
+BCNECXGD,train,Horse,['Sensing']
+BDJKOTCN,train,Horse,['Eating']
+BDPCQXGD,train,Horse,['Eating']
+BDRBLXGD,train,Horse,['Sensing']
+BDTRTUPH,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Walking']"
+BERFBXGD,train,Horse,['Running']
+BERIIXGD,train,Horse,['Running']
+BFENLBQT,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Standing']"
+BFLIAVMS,train,Deer / Antelope / Caribou / Moose,['Eating']
+BFRBZXGD,train,Horse,['Running']
+BGCSHUPH,train,Deer / Antelope / Caribou / Moose,['Sitting']
+BHOBWXGD,train,Horse,"['Eating', 'Sensing']"
+BHYFNSMJ,train,Deer / Antelope / Caribou / Moose,['Walking']
+BILMPXGD,train,Horse,"['Keeping still', 'Walking']"
+BIQMYBME,train,Horse,"['Attending', 'Running', 'Walking']"
+BKPMVBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+BKZESXGD,train,Horse,"['Eating', 'Walking']"
+BKZSLUDX,train,Deer / Antelope / Caribou / Moose,['Walking']
+BKZWMUDX,train,Elephant,['Walking']
+BLUIEDSN,train,Cow / Buffalo / Bison,['Running']
+BLXHYXGD,train,Horse,['Running']
+BMLXIQCN,train,Goat / Sheep / Ibex,['Jumping']
+BOEFDXGD,train,Horse,"['Eating', 'Walking']"
+BOXVUXGD,train,Horse,['Having a flehmen response']
+BPAODXDO,train,Rhinoceros,"['Attending', 'Chasing', 'Fleeing', 'Walking']"
+BPKVFFGA,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Walking']"
+BQGQRUXS,train,Giraffe,"['Attending', 'Eating', 'Walking']"
+BTMAWFGA,train,Deer / Antelope / Caribou / Moose,"['Sensing', 'Walking']"
+BTUJUXGD,train,Horse,['Performing allo-grooming']
+BUKSUFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+BVKPQVMP,train,Cow / Buffalo / Bison,"['Fighting', 'Sensing']"
+BVOZWUDX,train,Deer / Antelope / Caribou / Moose,['Struggling']
+BVWLMXGD,train,Horse,['Walking']
+BXFHQQCN,train,Goat / Sheep / Ibex,['Climbing']
+BYPHZXGD,train,Horse,"['Having a flehmen response', 'Keeping still']"
+BYPZMFGA,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+CAZKQXGD,train,Horse,['Running']
+CBPNVFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+CBRFRBQT,train,Deer / Antelope / Caribou / Moose,"['Licking', 'Shaking head']"
+CCKWWDSN,train,Goat / Sheep / Ibex,['Walking']
+CCZHETEK,train,Tapir,"['Eating', 'Sensing', 'Walking']"
+CDAHTXDO,train,Zebra,['Drinking']
+CEFZPXGD,train,Horse,"['Running', 'Walking']"
+CEMIIXGD,train,Horse,['Walking']
+CEXHNXGD,train,Horse,"['Exploring', 'Keeping still', 'Sensing', 'Shaking head', 'Walking']"
+CEZLIUDX,train,Goat / Sheep / Ibex,"['Attending', 'Drinking', 'Eating']"
+CFLJRXDO,train,Zebra,"['Being eaten', 'Retaliating']"
+CFWQQUDX,train,Deer / Antelope / Caribou / Moose,['Running']
+CGIQFVMP,train,Deer / Antelope / Caribou / Moose,['Walking']
+CIWHUXGD,train,Horse,['Eating']
+CJIQBBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking', 'Shaking head']"
+CJOBIXGD,train,Horse,"['Drinking', 'Sensing']"
+CLPULXDO,train,Cow / Buffalo / Bison,"['Chasing', 'Displaying defensive pose', 'Sensing']"
+COFRYBQT,train,Deer / Antelope / Caribou / Moose,['Attending']
+CONNYFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+COPCOXGD,train,Horse,['Walking']
+COYLUXGD,train,Horse,['Walking']
+CPZETBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking', 'Shaking head']"
+CSTTXXGD,train,Horse,['Running']
+CUACAXGD,train,Horse,['Running']
+CWLZEQCN,train,Goat / Sheep / Ibex,['Walking']
+CXDJFXGD,train,Horse,['Running']
+CYEHBXGD,train,Horse,"['Keeping still', 'Turning around', 'Walking']"
+CYOHFBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Shaking head', 'Standing']"
+CYPGOBME,train,Horse,['Eating']
+CZORWBME,train,Horse,"['Eating', 'Having a flehmen response']"
+DABPQKEW,train,Goat / Sheep / Ibex,['Running']
+DBEYWXGD,train,Horse,"['Shaking head', 'Walking']"
+DERJKVMP,train,Cow / Buffalo / Bison,"['Keeping still', 'Sensing']"
+DEVMHVMS,train,Deer / Antelope / Caribou / Moose,['Eating']
+DGIRLTCN,train,Horse,['Eating']
+DGQFYFJG,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+DGUKDBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+DHGBLFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+DHMLCBME,train,Horse,['Walking']
+DHOIVDSN,train,Cow / Buffalo / Bison,['Running']
+DHYFGXGD,train,Horse,"['Eating', 'Sensing']"
+DIFZZBME,train,Horse,"['Eating', 'Sensing']"
+DIKEAXGD,train,Horse,"['Doing a back kick', 'Walking']"
+DIUCTXDO,train,Cow / Buffalo / Bison,"['Attacking', 'Sensing', 'Walking']"
+DJMMLVMP,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Sensing', 'Walking']"
+DJSSSXGD,train,Horse,['Attending']
+DKLTBKEW,train,Giraffe,['Drinking']
+DKOETQCN,train,Goat / Sheep / Ibex,['Walking']
+DMWSNSMJ,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+DOBCUDSN,train,Goat / Sheep / Ibex,['Fleeing']
+DOTINFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+DPJTTFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+DPOICXGD,train,Horse,['Attending']
+DQNPZBME,train,Horse,"['Eating', 'Walking']"
+DRZLHQCN,train,Goat / Sheep / Ibex,['Climbing']
+DSCRZXGD,train,Horse,"['Eating', 'Walking']"
+DSDOQUDX,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+DSVCAXGD,train,Horse,"['Exploring', 'Keeping still', 'Sensing', 'Shaking head', 'Walking']"
+DSWGRUDX,train,Goat / Sheep / Ibex,['Fleeing']
+DUVPOXGD,train,Horse,['Walking']
+DVJQEXGD,train,Horse,['Running']
+DVNMYKEW,train,Giraffe,['Eating']
+DVOKYXGD,train,Horse,"['Attending', 'Keeping still']"
+DVQBTKEW,train,Giraffe,['Drinking']
+DWHPKBQT,train,Deer / Antelope / Caribou / Moose,['Standing']
+DWPPXUDX,train,Goat / Sheep / Ibex,"['Attending', 'Drinking', 'Walking']"
+DXFPBXGD,train,Horse,['Attending']
+DXFTMQCN,train,Goat / Sheep / Ibex,['Drinking']
+DXIHBXGD,train,Horse,['Running']
+DXNSEQCN,train,Goat / Sheep / Ibex,['Walking']
+DXORPXGD,train,Horse,['Eating']
+DYDWHTHG,train,Deer / Antelope / Caribou / Moose,['Exploring']
+DYEKGKBS,train,Goat / Sheep / Ibex,"['Attacking', 'Retaliating']"
+DYTYOTCN,train,Horse,['Keeping still']
+DZMSMUDX,train,Elephant,['Walking']
+EAMYQBME,train,Horse,['Eating']
+EAUTRBQT,train,Deer / Antelope / Caribou / Moose,['Sensing']
+EAWZLBQT,train,Deer / Antelope / Caribou / Moose,['Licking']
+EBRBQXGD,train,Horse,['Giving birth']
+EBUCTVMS,train,Deer / Antelope / Caribou / Moose,['Standing']
+ECJSDXGD,train,Horse,['Running']
+ECVCYXGD,train,Horse,['Running']
+ECZKCXGD,train,Horse,['Eating']
+EEBXWUXS,train,Giraffe,"['Attending', 'Eating', 'Walking']"
+EFBYDXGD,train,Horse,"['Running', 'Walking']"
+EFUPBBQT,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still', 'Licking', 'Shaking head', 'Standing']"
+EGVPDXDO,train,Rhinoceros,"['Attending', 'Chasing']"
+EHBWUBME,train,Horse,"['Eating', 'Walking']"
+EIGMTUXS,train,Giraffe,"['Eating', 'Walking']"
+EISPHXDO,train,Zebra,"['Being eaten', 'Doing a back kick', 'Escaping', 'Fleeing', 'Retaliating']"
+EJDNZBME,train,Horse,"['Eating', 'Walking']"
+EJDUGBME,train,Horse,['Eating']
+EJEVNFJG,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+EJMFGVMP,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Sensing']"
+EJXVDXGD,train,Horse,['Digging']
+EKLMBBQT,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still', 'Licking', 'Shaking head', 'Standing']"
+ELHQIXDO,train,Elephant,['Manipulating object']
+ELQLCXGD,train,Horse,"['Turning around', 'Walking']"
+ELXOTSMJ,train,Elephant,['Walking']
+EMQIMXGD,train,Horse,"['Sensing', 'Walking']"
+EMXFGBME,train,Horse,"['Eating', 'Walking']"
+EMZDGVMS,train,Deer / Antelope / Caribou / Moose,['Eating']
+EOFBMBME,train,Horse,"['Retaliating', 'Walking']"
+EQRAZXDO,train,Zebra,"['Attacking', 'Fleeing', 'Keeping still']"
+ERMLFXGD,train,Horse,"['Sensing', 'Walking']"
+ESJCMBME,train,Horse,['Eating']
+EUFMXDSN,train,Cow / Buffalo / Bison,['Walking']
+EVFZOLQI,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Grooming']"
+EWCGFXGD,train,Horse,"['Moving', 'Sensing']"
+EWFASXGD,train,Horse,"['Eating', 'Keeping still']"
+EWNIPXGD,train,Horse,['Eating']
+EYURLXGD,train,Horse,['Fighting']
+FAACYUDX,train,Deer / Antelope / Caribou / Moose,['Walking']
+FAARDXDO,train,Rhinoceros,['Walking']
+FAPEIBME,train,Horse,['Walking']
+FBLWUQCN,train,Goat / Sheep / Ibex,"['Climbing', 'Walking']"
+FBMMJFGA,train,Deer / Antelope / Caribou / Moose,"['Running', 'Walking']"
+FBQKWUDX,train,Elephant,['Walking']
+FBVCPXGD,train,Horse,"['Exploring', 'Keeping still', 'Sensing', 'Shaking head', 'Walking']"
+FBVYNUDX,train,Goat / Sheep / Ibex,"['Climbing', 'Exploring']"
+FDAUHFJG,train,Deer / Antelope / Caribou / Moose,['Exploring']
+FDFXHFJG,train,Tapir,"['Exploring', 'Walking']"
+FDMRPQCN,train,Goat / Sheep / Ibex,['Walking']
+FDSODQCN,train,Goat / Sheep / Ibex,"['Keeping still', 'Sensing']"
+FDVOPXGD,train,Horse,['Running']
+FFEBKBQT,train,Deer / Antelope / Caribou / Moose,['Attending']
+FGAQAXGD,train,Horse,['Running']
+FIBCBSMJ,train,Deer / Antelope / Caribou / Moose,['Sitting']
+FICOVGCS,train,Elephant,['Running']
+FILHMXGD,train,Horse,['Walking']
+FISUYXGD,train,Horse,"['Keeping still', 'Urinating', 'Walking']"
+FIXJXBME,train,Horse,"['Eating', 'Walking']"
+FJCHTKRF,train,Giraffe,"['Playing', 'Sensing']"
+FJDFAFJG,train,Elephant,['Walking']
+FKVXCXGD,train,Horse,['Running']
+FMCZVXDO,train,Zebra,"['Doing a back kick', 'Escaping', 'Fleeing']"
+FMQJZBQT,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Keeping still']"
+FNHGXZON,train,Elephant,['Flapping its ears']
+FNRDNUDX,train,Deer / Antelope / Caribou / Moose,['Fleeing']
+FNRIDXGD,train,Horse,"['Attending', 'Keeping still']"
+FPBUQEZZ,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+FQVLGQCN,train,Goat / Sheep / Ibex,['Sensing']
+FQXIDUDX,train,Elephant,['Eating']
+FRXMMBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+FUBSLXGD,train,Horse,['Running']
+FUEPAFGA,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+FVAAJXGD,train,Horse,['Walking']
+FVWAUXGD,train,Horse,"['Eating', 'Keeping still']"
+FWCJKVMS,train,Deer / Antelope / Caribou / Moose,['Eating']
+FWPNCDSN,train,Cow / Buffalo / Bison,['Running']
+FWVWMKEW,train,Giraffe,['Walking']
+FXLJUUDX,train,Elephant,['Walking']
+FZWPISDK,train,Cow / Buffalo / Bison,"['Keeping still', 'Moving']"
+GAGRMQCN,train,Goat / Sheep / Ibex,['Sensing']
+GBYZGBME,train,Horse,"['Eating', 'Walking']"
+GCAXIXGD,train,Horse,['Running']
+GECZMXGD,train,Horse,['Walking']
+GFAQDXDO,train,Cow / Buffalo / Bison,['Running']
+GFXUUUDX,train,Elephant,['Walking']
+GGBSPBQT,train,Deer / Antelope / Caribou / Moose,['Jumping']
+GGHGRXDO,train,Elephant,"['Chasing', 'Walking']"
+GGLKYBQT,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Exploring']"
+GGTIOXGD,train,Horse,['Keeping still']
+GILIVUPH,train,Deer / Antelope / Caribou / Moose,"['Digging', 'Sitting']"
+GKUHTDSN,train,Cow / Buffalo / Bison,['Running']
+GLFVBVMP,train,Deer / Antelope / Caribou / Moose,"['Standing', 'Walking']"
+GLQUBXDO,train,Giraffe,['Retaliating']
+GMAYMFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+GNEUMTCN,train,Horse,['Eating']
+GNWELUPH,train,Deer / Antelope / Caribou / Moose,['Walking']
+GOOKYUDX,train,Elephant,"['Running', 'Walking']"
+GOXRGXGD,train,Horse,"['Keeping still', 'Unmounting']"
+GPBPWXGD,train,Horse,['Eating']
+GQPZXBME,train,Horse,['Eating']
+GSRHOXGD,train,Horse,['Running']
+GUBXCXGD,train,Horse,['Attending']
+GUINTTCN,train,Horse,['Walking']
+GUQLKXGD,train,Horse,['Digging']
+GUVIGBME,train,Horse,['Walking']
+GWMRQXGD,train,Horse,['Walking']
+GXCSJXGD,train,Horse,['Walking']
+GXETDXGD,train,Horse,"['Eating', 'Keeping still', 'Walking']"
+GXSFVXGD,train,Horse,['Running']
+HAJCSXGD,train,Horse,['Running']
+HAKTOBME,train,Horse,['Eating']
+HAUODXDO,train,Rhinoceros,"['Attending', 'Chasing']"
+HBVVGXGD,train,Horse,['Eating']
+HCDJRXGD,train,Horse,['Running']
+HCPLXQCN,train,Goat / Sheep / Ibex,['Sensing']
+HDEOCXGD,train,Horse,['Eating']
+HESZDXGD,train,Horse,['Running']
+HHUHSFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+HIAGOXDO,train,Elephant,['Doing a back kick']
+HIOGOXGD,train,Horse,"['Falling', 'Sensing']"
+HISPGBME,train,Horse,"['Doing a back kick', 'Startled']"
+HJMTTXGD,train,Horse,"['Digging', 'Eating']"
+HJMWHXGD,train,Horse,"['Keeping still', 'Walking']"
+HKVZTXGD,train,Horse,['Walking']
+HLGTQNJC,train,Deer / Antelope / Caribou / Moose,['Jumping']
+HLMWBXGD,train,Horse,['Running']
+HLXCDDSN,train,Cow / Buffalo / Bison,"['Keeping still', 'Walking']"
+HMIPOXDO,train,Zebra,['Keeping still']
+HMXVWBME,train,Horse,"['Attending', 'Walking']"
+HNHAVXGD,train,Horse,['Running']
+HOBGXXGD,train,Horse,['Walking']
+HOFAYKEW,train,Giraffe,['Drinking']
+HOFAYKEW,train,Deer / Antelope / Caribou / Moose,['Eating']
+HPHVJTCN,train,Horse,['Sensing']
+HQSWSVMP,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Sensing', 'Walking']"
+HQWHMXGD,train,Horse,"['Hugging', 'Walking']"
+HRAIDXDO,train,Zebra,"['Doing a back kick', 'Escaping']"
+HRJQVUDX,train,Elephant,['Walking']
+HRPDDXGD,train,Horse,['Running']
+HSBPYTEK,train,Elephant,"['Keeping still', 'Manipulating object']"
+HSUJYUDX,train,Elephant,['Walking']
+HTDYEXGD,train,Horse,['Sensing']
+HUNPZXGD,train,Horse,"['Sensing', 'Walking']"
+HVCLJXGD,train,Horse,"['Keeping still', 'Running']"
+HVEJFXGD,train,Horse,['Attending']
+HYSOWTCN,train,Horse,['Sensing']
+HYZRLXGD,train,Horse,['Digging']
+HZBRADSN,train,Goat / Sheep / Ibex,['Fleeing']
+HZSBAVMP,train,Cow / Buffalo / Bison,['Eating']
+HZYULXGD,train,Horse,['Running']
+IACDZXGD,train,Horse,['Walking']
+IBQIHKEW,train,Giraffe,['Drinking']
+IBQIHKEW,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Walking']"
+IBUOLVMP,train,Deer / Antelope / Caribou / Moose,"['Shaking', 'Standing', 'Walking']"
+ICYKYXGD,train,Horse,['Running']
+IDAYBQCN,train,Goat / Sheep / Ibex,"['Climbing', 'Exploring']"
+IDBXVXGD,train,Horse,['Having a flehmen response']
+IECYSLQI,train,Deer / Antelope / Caribou / Moose,['Eating']
+IESWATEK,train,Tapir,['Walking']
+IFHUTTCN,train,Horse,"['Eating', 'Walking']"
+IFUOAXGD,train,Horse,['Jumping']
+IGICSXGD,train,Horse,['Running']
+IHAPTXGD,train,Horse,"['Eating', 'Walking']"
+IJDTWXGD,train,Horse,['Running']
+IKDIVFGA,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Running']"
+IKMMYXGD,train,Horse,['Keeping still']
+IKPSLQCN,train,Goat / Sheep / Ibex,"['Climbing', 'Keeping still', 'Sensing']"
+ILHAUQCN,train,Goat / Sheep / Ibex,['Walking']
+IMKDLXDO,train,Zebra,['Fighting']
+IMXOLXGD,train,Horse,['Giving birth']
+IOACKBQT,train,Deer / Antelope / Caribou / Moose,"['Licking', 'Shaking head']"
+IOYVLXGD,train,Horse,['Sitting']
+IPWPDQCN,train,Goat / Sheep / Ibex,['Walking']
+IQGHUBQT,train,Deer / Antelope / Caribou / Moose,['Shaking head']
+IQVEBQCN,train,Goat / Sheep / Ibex,['Climbing']
+IRPTOXGD,train,Horse,"['Digging', 'Washing']"
+IRQPQKEW,train,Giraffe,['Fighting']
+ITTWLFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+IUFMBXGD,train,Horse,['Walking']
+IULTCNBD,train,Deer / Antelope / Caribou / Moose,['Sensing']
+IVHZGXGD,train,Horse,['Running']
+IVIQTFJG,train,Tapir,['Walking']
+IWWBWTCN,train,Horse,"['Keeping still', 'Walking']"
+IWYCRUDX,train,Elephant,['Walking']
+IXKMIXGD,train,Horse,"['Exploring', 'Keeping still', 'Sensing', 'Walking']"
+IXNCPBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+IXUEPHGA,train,Giraffe,['Keeping still']
+IXZQUXGD,train,Horse,['Running']
+IYTTSXGD,train,Horse,['Standing']
+IZTMAXGD,train,Horse,['Running']
+JADMDXGD,train,Horse,"['Keeping still', 'Shaking head']"
+JAUQEBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+JCBOWTHG,train,Cow / Buffalo / Bison,['Exploring']
+JCGRIEZZ,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Walking']"
+JCHTBVMP,train,Cow / Buffalo / Bison,"['Keeping still', 'Sensing', 'Walking']"
+JCXLVVMS,train,Deer / Antelope / Caribou / Moose,['Eating']
+JFUYFXGD,train,Horse,['Running']
+JGFOMSMJ,train,Elephant,['Walking']
+JGKZWGCS,train,Elephant,"['Defecating', 'Running']"
+JHMHVUDX,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+JIQWJBQT,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Keeping still']"
+JJVTFXGD,train,Horse,['Running']
+JKGQQTEK,train,Rhinoceros,['Walking']
+JKVPXBME,train,Horse,"['Eating', 'Walking']"
+JKXLCXGD,train,Horse,"['Digging', 'Sensing']"
+JKYOFBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking', 'Shaking head', 'Standing']"
+JNTVCXGD,train,Horse,['Running']
+JOEVZQCN,train,Goat / Sheep / Ibex,['Drinking']
+JPILMBME,train,Horse,"['Eating', 'Sensing']"
+JPZJJBME,train,Horse,"['Exploring', 'Walking']"
+JQDBWQCN,train,Goat / Sheep / Ibex,"['Climbing', 'Exploring', 'Moving', 'Walking']"
+JQJDZUXS,train,Zebra,['Eating']
+JQMSRHGA,train,Deer / Antelope / Caribou / Moose,['Sensing']
+JRDMQXGD,train,Horse,['Attending']
+JREJHBME,train,Horse,"['Eating', 'Walking']"
+JRNMAXGD,train,Horse,['Giving birth']
+JVCTBKEW,train,Giraffe,['Eating']
+JVCTBKEW,train,Deer / Antelope / Caribou / Moose,['Walking']
+JVEGZUDX,train,Elephant,['Walking']
+JVJFOQCN,train,Goat / Sheep / Ibex,['Sensing']
+JVTSBUDX,train,Elephant,['Walking']
+JWAKZXDO,train,Rhinoceros,['Running']
+JXJHLUDX,train,Deer / Antelope / Caribou / Moose,['Walking']
+JZZDHXGD,train,Horse,['Unmounting']
+KBJUWVMP,train,Deer / Antelope / Caribou / Moose,['Shaking']
+KBSUZUDX,train,Elephant,['Walking']
+KCTAKXGD,train,Horse,['Walking']
+KCUXTXGD,train,Horse,['Eating']
+KDQETBME,train,Horse,['Eating']
+KELBMBME,train,Horse,"['Sensing', 'Urinating', 'Walking']"
+KFFUKUDX,train,Deer / Antelope / Caribou / Moose,['Walking']
+KHRQBHGA,train,Giraffe,['Walking']
+KIYNNTCN,train,Horse,['Eating']
+KJNBFBME,train,Horse,['Eating']
+KJSIAUPH,train,Deer / Antelope / Caribou / Moose,"['Sensing', 'Sitting']"
+KJSSXFJG,train,Deer / Antelope / Caribou / Moose,"['Exploring', 'Keeping still']"
+KMNEHXGD,train,Horse,['Running']
+KMSEJXDO,train,Elephant,['Attacking']
+KOCQUXGD,train,Horse,['Running']
+KOYEMUDX,train,Deer / Antelope / Caribou / Moose,['Struggling']
+KPHGKGCS,train,Giraffe,['Walking']
+KPKEXXGD,train,Horse,['Running']
+KPTBYKEW,train,Goat / Sheep / Ibex,"['Falling', 'Playing dead', 'Sensing']"
+KPYXTXGD,train,Horse,"['Keeping still', 'Running']"
+KQVPTTCN,train,Horse,['Tail swishing']
+KRMPMTCN,train,Horse,['Walking']
+KRYXNXDO,train,Rhinoceros,"['Attending', 'Chasing', 'Walking']"
+KUXFMXGD,train,Horse,"['Eating', 'Sensing']"
+KUXLLXGD,train,Horse,['Fighting']
+KWIFEXGD,train,Horse,"['Digging', 'Drinking']"
+KWMWGKEW,train,Goat / Sheep / Ibex,['Walking']
+KXTAYXGD,train,Horse,['Running']
+KXXOVXGD,train,Horse,['Walking']
+LAHCUXGD,train,Horse,['Running']
+LAMNSXGD,train,Horse,"['Keeping still', 'Sensing', 'Walking']"
+LBTDGVMP,train,Cow / Buffalo / Bison,"['Keeping still', 'Sensing', 'Walking']"
+LCAPTXGD,train,Horse,"['Keeping still', 'Walking']"
+LCXPRXGD,train,Horse,['Running']
+LEFQMUDX,train,Elephant,['Walking']
+LFDJTXGD,train,Horse,['Exploring']
+LGDRCXGD,train,Horse,['Walking']
+LGGKHXGD,train,Horse,['Keeping still']
+LGLXQKEW,train,Goat / Sheep / Ibex,"['Drinking', 'Running']"
+LJHLIFJG,train,Deer / Antelope / Caribou / Moose,['Sensing']
+LKLVQBME,train,Horse,"['Eating', 'Exploring']"
+LLCDYDUS,train,Cow / Buffalo / Bison,['Walking']
+LLPFEXGD,train,Horse,['Walking']
+LMLAAUDX,train,Elephant,['Eating']
+LNAIWQCN,train,Goat / Sheep / Ibex,['Climbing']
+LNNHXXDO,train,Zebra,"['Escaping', 'Running']"
+LOQEVXGD,train,Horse,"['Exploring', 'Walking']"
+LPPDMBQT,train,Deer / Antelope / Caribou / Moose,['Licking']
+LQLZXXGD,train,Horse,['Running']
+LRKQRVMP,train,Cow / Buffalo / Bison,['Fighting']
+LSCAVBME,train,Horse,"['Doing a back kick', 'Fleeing', 'Playing', 'Running']"
+LSCHMXGD,train,Horse,"['Eating', 'Keeping still']"
+LUKYPXGD,train,Horse,['Digging']
+LVJKGBME,train,Horse,"['Eating', 'Walking']"
+LVSQUXGD,train,Horse,['Having a flehmen response']
+LVUDDZON,train,Elephant,"['Drinking', 'Walking']"
+LVXOHBME,train,Horse,"['Eating', 'Startled']"
+LXTFLBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+LYPOZXDO,train,Giraffe,"['Keeping still', 'Sensing']"
+MAIHTXGD,train,Horse,['Walking']
+MATBNXGD,train,Horse,"['Keeping still', 'Walking']"
+MAZLYUDX,train,Deer / Antelope / Caribou / Moose,['Eating']
+MBAMZXGD,train,Horse,['Eating']
+MCCXMXDO,train,Rhinoceros,"['Attacking', 'Walking']"
+MDURMXGD,train,Horse,"['Keeping still', 'Performing copulatory mounting']"
+MDVTJSMJ,train,Elephant,['Walking']
+MEMOAUDX,train,Goat / Sheep / Ibex,"['Attending', 'Climbing', 'Drinking', 'Exploring']"
+MEXEESMJ,train,Deer / Antelope / Caribou / Moose,['Walking']
+MFZQOBME,train,Horse,['Walking']
+MGMXSXGD,train,Horse,['Running']
+MHLXAXGD,train,Horse,"['Doing a back kick', 'Fleeing', 'Keeping still', 'Unmounting']"
+MHZWGUDX,train,Zebra,['Keeping still']
+MHZWGUDX,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+MIAGSEZZ,train,Elephant,['Walking']
+MLSTGQCN,train,Goat / Sheep / Ibex,['Walking']
+MMEDYFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+MMKGAXGD,train,Horse,"['Attending', 'Hugging', 'Walking']"
+MMNFYBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+MOVYXGCS,train,Elephant,"['Attending', 'Running']"
+MPSUMEZZ,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Walking']"
+MQNEXXGD,train,Horse,['Eating']
+MRLKWXDO,train,Giraffe,['Walking']
+MRLKWXDO,train,Cow / Buffalo / Bison,"['Sensing', 'Walking']"
+MRSUAXGD,train,Horse,"['Eating', 'Keeping still']"
+MSBNPXGD,train,Horse,['Running']
+MTQRDXGD,train,Horse,['Running']
+MTTSAXGD,train,Horse,['Walking']
+MWKHNBME,train,Horse,['Having a flehmen response']
+MYULDHGA,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+NABISUPH,train,Goat / Sheep / Ibex,"['Keeping still', 'Shaking head']"
+NADZAXGD,train,Horse,['Shaking head']
+NCCFSUDX,train,Elephant,['Attending']
+NECEMXGD,train,Horse,['Running']
+NEHROXGD,train,Horse,['Eating']
+NEKEUXGD,train,Horse,['Running']
+NFQWOXGD,train,Horse,['Keeping still']
+NFVMZXDO,train,Giraffe,['Escaping']
+NFZVFXGD,train,Horse,['Sensing']
+NHQVJXGD,train,Horse,['Running']
+NKLFRXGD,train,Horse,['Eating']
+NKXGFXGD,train,Horse,"['Attacking', 'Keeping still']"
+NLSLJNBD,train,Deer / Antelope / Caribou / Moose,['Walking']
+NMARGBME,train,Horse,"['Eating', 'Walking']"
+NNJYKXGD,train,Horse,['Walking']
+NOJDXXDO,train,Elephant,"['Chasing', 'Walking']"
+NORPJXGD,train,Horse,['Eating']
+NOVYLBME,train,Horse,"['Doing a back kick', 'Running']"
+NPOSFBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking']"
+NQKEVBME,train,Horse,"['Eating', 'Sensing', 'Urinating', 'Walking']"
+NQVKKXGD,train,Horse,['Running']
+NRQXYXGD,train,Horse,['Running']
+NRURDBQT,train,Deer / Antelope / Caribou / Moose,['Shaking head']
+NSLAXXDO,train,Giraffe,['Attacking']
+NSZTGXGD,train,Horse,['Keeping still']
+NUDZEXDO,train,Cow / Buffalo / Bison,"['Chasing', 'Running']"
+NUWXWUDX,train,Deer / Antelope / Caribou / Moose,['Walking']
+NWARGXGD,train,Horse,['Walking']
+NYKBOXGD,train,Horse,['Running']
+NYSONBME,train,Horse,"['Eating', 'Keeping still']"
+NZLUPXGD,train,Horse,['Running']
+OADKNXGD,train,Horse,['Eating']
+OAIWHUDX,train,Elephant,['Walking']
+OATVXFGA,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+OBWOZTEK,train,Elephant,['Eating']
+OEDFGSMJ,train,Deer / Antelope / Caribou / Moose,['Walking']
+OEXDWKEW,train,Goat / Sheep / Ibex,['Running']
+OGUEIFGA,train,Deer / Antelope / Caribou / Moose,"['Chasing', 'Eating', 'Fleeing']"
+OIDEMXDO,train,Hippopotamus,['Yawning']
+OIFPZXGD,train,Horse,"['Eating', 'Walking']"
+OIIHYQCN,train,Goat / Sheep / Ibex,['Climbing']
+OIOBZXGD,train,Horse,"['Keeping still', 'Performing copulatory mounting']"
+OIYUSXGD,train,Horse,['Running']
+OJLZXXGD,train,Horse,['Running']
+OLMVVXGD,train,Horse,"['Eating', 'Sharing food']"
+OLSEQBME,train,Horse,['Walking']
+OMJAGXGD,train,Horse,['Running']
+ONEQUZTV,train,Deer / Antelope / Caribou / Moose,['Walking']
+ONGMGXGD,train,Horse,['Eating']
+OOEXBBME,train,Horse,['Running']
+OQONZKEW,train,Goat / Sheep / Ibex,"['Drinking', 'Running']"
+ORUORXGD,train,Horse,['Keeping still']
+OSMOVBME,train,Horse,['Exploring']
+OTDSQQCN,train,Goat / Sheep / Ibex,['Climbing']
+OTYBJXGD,train,Horse,['Walking']
+OUISIXGD,train,Horse,['Walking']
+OUJPXTCN,train,Horse,"['Keeping still', 'Walking']"
+OUMKQTEK,train,Rhinoceros,['Sleeping']
+OUYXQUDX,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Eating']"
+OVMDWBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+OYFADXGD,train,Horse,['Running']
+OZXEMXDO,train,Zebra,"['Being eaten', 'Doing a back kick', 'Escaping', 'Retaliating']"
+PADTKUPH,train,Deer / Antelope / Caribou / Moose,['Sensing']
+PANOKUDX,train,Elephant,['Walking']
+PBCMFBME,train,Horse,['Running']
+PBSFMXGD,train,Horse,['Running']
+PBUSSSMJ,train,Elephant,['Walking']
+PCDMDXGD,train,Horse,"['Eating', 'Sitting']"
+PCQKFXGD,train,Horse,"['Fighting', 'Retreating']"
+PCQUDFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+PDTABBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking', 'Shaking head', 'Standing']"
+PEUCLKEW,train,Goat / Sheep / Ibex,['Running']
+PFFOTBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+PFNWIXGD,train,Horse,['Running']
+PGTAMTHG,train,Deer / Antelope / Caribou / Moose,['Exploring']
+PGXQHDPR,train,Deer / Antelope / Caribou / Moose,['Playing']
+PHIFDXGD,train,Horse,['Running']
+PIDCPXGD,train,Horse,['Keeping still']
+PJGXYXGD,train,Horse,['Walking']
+PJNCQFGA,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Keeping still', 'Walking']"
+PJWDFXGD,train,Horse,['Running']
+PJZLQQCN,train,Goat / Sheep / Ibex,"['Jumping', 'Shaking head']"
+PKSIICIN,train,Cow / Buffalo / Bison,['Eating']
+PKYSAXGD,train,Horse,"['Digging', 'Eating']"
+PLBACBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking', 'Shaking head', 'Standing']"
+PLCBSXGD,train,Horse,"['Eating', 'Walking']"
+PLJYQXGD,train,Horse,['Running']
+PLMDRTEK,train,Deer / Antelope / Caribou / Moose,['Sensing']
+PMIKUXGD,train,Horse,['Running']
+PMJPUGCS,train,Giraffe,['Walking']
+PNIUQBQT,train,Deer / Antelope / Caribou / Moose,"['Shaking head', 'Standing']"
+POERUXGD,train,Horse,['Eating']
+POWOQGCS,train,Giraffe,"['Attacking', 'Fighting']"
+PTJWOMHZ,train,Horse,['Eating']
+PTWJLVMP,train,Cow / Buffalo / Bison,"['Sensing', 'Walking']"
+PWIOWTCN,train,Horse,['Walking']
+PYBWJKEW,train,Goat / Sheep / Ibex,['Rolling']
+PZNOHXGD,train,Horse,['Running']
+QAOBWXGD,train,Horse,"['Exploring', 'Keeping still', 'Shaking head', 'Walking']"
+QAQUUXGD,train,Horse,['Running']
+QAXWTUDX,train,Zebra,['Walking']
+QCJKIQCN,train,Goat / Sheep / Ibex,"['Jumping', 'Shaking head', 'Walking']"
+QCPZLTCN,train,Horse,"['Keeping still', 'Walking']"
+QCXQVFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+QDHDOTEK,train,Tapir,['Walking']
+QDIMPFGA,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Running']"
+QEIVEUDX,train,Elephant,['Walking']
+QFEZTLQI,train,Deer / Antelope / Caribou / Moose,['Attending']
+QFRJWBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+QFTPBKEW,train,Goat / Sheep / Ibex,['Walking']
+QIRHJXGD,train,Horse,"['Biting', 'Retreating']"
+QISNEUDX,train,Deer / Antelope / Caribou / Moose,['Running']
+QITKRXGD,train,Horse,['Running']
+QJLKWUDX,train,Deer / Antelope / Caribou / Moose,['Walking']
+QKGRQXGD,train,Horse,['Running']
+QKJHRKEW,train,Goat / Sheep / Ibex,['Standing']
+QKPIAXGD,train,Horse,['Walking']
+QKVPFSMJ,train,Elephant,['Walking']
+QLPKUWZF,train,Goat / Sheep / Ibex,['Jumping']
+QNFPPBME,train,Horse,['Running']
+QNXTFQCN,train,Goat / Sheep / Ibex,['Climbing']
+QOJORXDO,train,Cow / Buffalo / Bison,['Struggling']
+QOJYQXDO,train,Giraffe,['Doing a back kick']
+QOPQIVMP,train,Cow / Buffalo / Bison,['Sensing']
+QOYYQXGD,train,Horse,['Sensing']
+QPJKLQCN,train,Goat / Sheep / Ibex,['Walking']
+QPUYOBME,train,Horse,['Startled']
+QSSXXUDX,train,Goat / Sheep / Ibex,"['Attending', 'Drinking', 'Fighting']"
+QTBXSNBD,train,Cow / Buffalo / Bison,['Exploring']
+QTSUUFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+QTXPJFGA,train,Deer / Antelope / Caribou / Moose,['Eating']
+QUNGOFJG,train,Deer / Antelope / Caribou / Moose,['Walking']
+QUZNXBME,train,Horse,"['Eating', 'Walking']"
+QVDBKUDX,train,Goat / Sheep / Ibex,['Sensing']
+QVFNHXGD,train,Horse,['Walking']
+QVFYWXDO,train,Giraffe,['Running']
+QVOPOXDO,train,Zebra,['Doing a back kick']
+QVZQTBQT,train,Deer / Antelope / Caribou / Moose,['Grooming']
+QWVRQXGD,train,Horse,['Eating']
+QXVMVUDX,train,Elephant,['Walking']
+QXXMJKEW,train,Giraffe,['Sensing']
+QYALJXGD,train,Horse,['Lying down']
+QZFWCXGD,train,Horse,['Eating']
+RASVUXGD,train,Horse,"['Fighting', 'Keeping still']"
+RBLLMXGD,train,Horse,['Digging']
+RBPVFTCN,train,Horse,['Eating']
+RCRWQDSN,train,Goat / Sheep / Ibex,['Attending']
+RCVBKUDX,train,Elephant,['Exploring']
+RDVLXXDO,train,Rhinoceros,"['Attending', 'Chasing']"
+RISCUQCN,train,Goat / Sheep / Ibex,['Climbing']
+RJJGWXGD,train,Horse,['Lying down']
+RKOTNQCN,train,Goat / Sheep / Ibex,['Walking']
+RLFGTEZZ,train,Deer / Antelope / Caribou / Moose,['Walking']
+RLLXUUDX,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Walking']"
+RLNXBXGD,train,Horse,['Walking']
+RMYZCXGD,train,Horse,"['Keeping still', 'Sensing']"
+RPLFKNBD,train,Elephant,['Keeping still']
+RQMUDXGD,train,Horse,"['Doing a back kick', 'Walking']"
+RQXAWFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+RRMNMXGD,train,Horse,['Eating']
+RSAHUBME,train,Horse,['Walking']
+RSBQFGCS,train,Giraffe,"['Attacking', 'Fighting']"
+RSCKZVMS,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Standing']"
+RSLJTXDO,train,Hippopotamus,['Running']
+RSNDRXGD,train,Horse,['Attending']
+RTHHRXGD,train,Horse,['Running']
+RTIBLUDX,train,Goat / Sheep / Ibex,"['Drinking', 'Walking']"
+RUGVITCN,train,Horse,"['Eating', 'Tail swishing']"
+RVHTPZON,train,Elephant,['Walking']
+RVPOPXDO,train,Giraffe,['Disturbing another animal']
+RVPOPXDO,train,Cow / Buffalo / Bison,"['Sensing', 'Walking']"
+RVQUWZTV,train,Deer / Antelope / Caribou / Moose,['Walking']
+RXIYDMHZ,train,Horse,['Walking']
+RYRVNXGD,train,Horse,['Running']
+RYYHWDSN,train,Goat / Sheep / Ibex,['Walking']
+SAHOLQCN,train,Goat / Sheep / Ibex,['Exploring']
+SAJVCSMJ,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Sitting']"
+SAZKLDSN,train,Cow / Buffalo / Bison,"['Running', 'Walking']"
+SBGJWNJC,train,Elephant,['Walking']
+SBTJOBME,train,Horse,"['Eating', 'Walking']"
+SBYESEZZ,train,Deer / Antelope / Caribou / Moose,['Walking']
+SCOZRXGD,train,Horse,['Walking']
+SEGKBXGD,train,Horse,"['Doing a back kick', 'Fleeing']"
+SEVEJFGA,train,Elephant,['Walking']
+SFLYKXGD,train,Horse,['Walking']
+SGDNVXGD,train,Horse,"['Exploring', 'Keeping still', 'Shaking head', 'Walking']"
+SGWPUBME,train,Horse,"['Eating', 'Having a flehmen response']"
+SHELYVMS,train,Deer / Antelope / Caribou / Moose,['Eating']
+SIFLEXDO,train,Giraffe,"['Doing a back kick', 'Retaliating']"
+SIGAUXGD,train,Horse,['Digging']
+SJDUEBME,train,Horse,['Running']
+SJIPVBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+SJNUMQCN,train,Goat / Sheep / Ibex,"['Climbing', 'Keeping still']"
+SKJVUJKU,train,Goat / Sheep / Ibex,['Attacking']
+SKNBJUDX,train,Elephant,['Walking']
+SKUAIXGD,train,Horse,['Running']
+SLEMVXGD,train,Horse,"['Exploring', 'Keeping still', 'Sensing', 'Shaking head', 'Walking']"
+SLNOPXGD,train,Horse,['Running']
+SMKAJXGD,train,Horse,['Walking']
+SMSOGXDO,train,Rhinoceros,"['Attending', 'Walking']"
+SMSROXDO,train,Hippopotamus,['Retaliating']
+SMWZDBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+SNLPPXDO,train,Elephant,['Chasing']
+SOVCXXGD,train,Horse,"['Keeping still', 'Shaking head', 'Walking']"
+SQIWIBME,train,Horse,['Sensing']
+SQUDPXGD,train,Horse,['Running']
+SQZNJHGA,train,Giraffe,['Attending']
+SRCOEXGD,train,Horse,['Doing a back kick']
+SRGHDVMP,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Sensing', 'Walking']"
+SRVYHKEW,train,Goat / Sheep / Ibex,['Sensing']
+STCUHUDX,train,Giraffe,['Walking']
+STZJYQCN,train,Goat / Sheep / Ibex,"['Shaking head', 'Walking']"
+SUCIVTCN,train,Horse,"['Shaking', 'Walking']"
+SVHUHXDO,train,Cow / Buffalo / Bison,['Fleeing']
+SXIRHFJG,train,Cow / Buffalo / Bison,['Walking']
+SZGDVBQT,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Shaking head', 'Standing']"
+SZJBMXGD,train,Horse,['Running']
+TAUEYSMJ,train,Elephant,['Walking']
+TAUPFUDX,train,Deer / Antelope / Caribou / Moose,['Running']
+TBIBYXDO,train,Elephant,['Fleeing']
+TDRKZBME,train,Horse,['Walking']
+TDYGZXDO,train,Elephant,"['Sensing', 'Walking']"
+TECSOXGD,train,Horse,['Running']
+TEQOPXGD,train,Horse,['Running']
+TGWXIXDO,train,Giraffe,"['Disturbing another animal', 'Walking']"
+TGWXIXDO,train,Cow / Buffalo / Bison,"['Disturbing another animal', 'Sensing', 'Walking']"
+THBJTXGD,train,Horse,"['Keeping still', 'Sensing', 'Walking']"
+THTVXNJC,train,Giraffe,['Keeping still']
+TIQWILQI,train,Deer / Antelope / Caribou / Moose,['Sensing']
+TIVFZXGD,train,Horse,"['Eating', 'Keeping still', 'Walking']"
+TJHBAVMP,train,Cow / Buffalo / Bison,"['Fighting', 'Walking']"
+TLFNEGCS,train,Elephant,['Attending']
+TLHREXGD,train,Horse,['Running']
+TMOMTXDO,train,Hippopotamus,['Running']
+TMTRUXGD,train,Horse,['Eating']
+TNSLTXDO,train,Zebra,['Fleeing']
+TOHQUFJG,train,Deer / Antelope / Caribou / Moose,['Attending']
+TQDCMUDX,train,Deer / Antelope / Caribou / Moose,"['Running', 'Struggling']"
+TQVMIXGD,train,Horse,['Walking']
+TQZLNKEW,train,Giraffe,['Eating']
+TRWGVGCS,train,Elephant,['Running']
+TSDFHTCN,train,Horse,['Eating']
+TTOSQFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+TUTPKXGD,train,Horse,['Drinking']
+TVCUTBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+TWBUBBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+TWYBTTCN,train,Horse,"['Attending', 'Eating']"
+TWZUFBME,train,Horse,['Walking']
+TXUFBTEK,train,Tapir,"['Eating', 'Walking']"
+TXYRIVMS,train,Deer / Antelope / Caribou / Moose,['Eating']
+TYAXSBME,train,Horse,"['Sensing', 'Startled']"
+TYBNJSMJ,train,Deer / Antelope / Caribou / Moose,['Walking']
+TZCEWXGD,train,Horse,"['Keeping still', 'Running']"
+UAARUGCS,train,Elephant,['Running']
+UARIIZTV,train,Deer / Antelope / Caribou / Moose,['Walking']
+UAVAIXGD,train,Horse,['Running']
+UBCGIQCN,train,Goat / Sheep / Ibex,['Climbing']
+UBJFDQCN,train,Goat / Sheep / Ibex,"['Climbing', 'Walking']"
+UEAPGXGD,train,Horse,['Defecating']
+UEOSPFGA,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+UGSVOKEW,train,Giraffe,['Eating']
+UGSVOKEW,train,Deer / Antelope / Caribou / Moose,['Walking']
+UGXUWXGD,train,Horse,['Attending']
+UHJQDHGA,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Sensing']"
+UHVWBBME,train,Horse,"['Attending', 'Walking']"
+UHYALUDX,train,Elephant,['Walking']
+UIFPSQCN,train,Goat / Sheep / Ibex,"['Attending', 'Climbing', 'Sensing', 'Walking']"
+UIXKNTEK,train,Tapir,['Walking']
+UIYFJXGD,train,Horse,['Yawning']
+UJNRNUDX,train,Elephant,['Walking']
+UJUPUBQT,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Exploring']"
+UKYQDXGD,train,Horse,['Doing a back kick']
+UMPBYBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+UNCZLXGD,train,Horse,['Eating']
+UNOMEVMP,train,Deer / Antelope / Caribou / Moose,['Walking']
+UNSTVXGD,train,Horse,"['Eating', 'Walking']"
+UPHCJUDX,train,Deer / Antelope / Caribou / Moose,['Running']
+UQRMINPL,train,Deer / Antelope / Caribou / Moose,"['Sensing', 'Walking']"
+URYQZFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+USHBBXGD,train,Horse,"['Attacking', 'Retreating']"
+USORNTCN,train,Horse,['Walking']
+USXNXQCN,train,Goat / Sheep / Ibex,"['Attending', 'Keeping still']"
+UTASOXGD,train,Horse,"['Disturbing another animal', 'Sensing']"
+UTBKNMHZ,train,Horse,"['Eating', 'Grooming']"
+UTPOPBME,train,Horse,['Eating']
+UTQLRBQT,train,Deer / Antelope / Caribou / Moose,"['Licking', 'Shaking head']"
+UUREGXGD,train,Horse,"['Digging', 'Walking']"
+UUSDPBQT,train,Deer / Antelope / Caribou / Moose,"['Jumping', 'Walking']"
+UVBWKBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking', 'Shaking head']"
+UVZPEXGD,train,Horse,"['Jumping', 'Performing copulatory mounting']"
+UXMDTUDX,train,Elephant,['Walking']
+UYFARXDO,train,Giraffe,['Running']
+UZGSYAEY,train,Alpaca / Camel,['Attending']
+VAWMAXGD,train,Horse,['Running']
+VBMWJKEW,train,Giraffe,['Drinking']
+VBMWJKEW,train,Deer / Antelope / Caribou / Moose,['Walking']
+VCYLHXGD,train,Horse,"['Jumping', 'Walking']"
+VDDGCFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+VFIJYUDX,train,Elephant,['Walking']
+VFMHHBQT,train,Deer / Antelope / Caribou / Moose,['Walking']
+VGILMXGD,train,Horse,['Walking']
+VHJQPUDX,train,Elephant,['Walking']
+VHSVBMHZ,train,Horse,['Eating']
+VIBLSVMP,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+VIXWZXGD,train,Horse,['Running']
+VKBYQTCN,train,Horse,['Eating']
+VKIQRXGD,train,Horse,['Walking']
+VKLFRVMP,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Sensing']"
+VKWTNGCS,train,Elephant,['Running']
+VLGUHUPH,train,Deer / Antelope / Caribou / Moose,['Digging']
+VLRYPXGD,train,Horse,"['Eating', 'Keeping still']"
+VNHYSXGD,train,Horse,['Running']
+VNXHXFGA,train,Deer / Antelope / Caribou / Moose,"['Running', 'Walking']"
+VOGOEXGD,train,Horse,['Eating']
+VPHGQVMP,train,Cow / Buffalo / Bison,['Eating']
+VPKOYEQQ,train,Hippopotamus,['Sinking']
+VQJCNKRF,train,Giraffe,"['Keeping still', 'Sensing']"
+VQPHJMHZ,train,Horse,['Performing allo-grooming']
+VRANOBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+VSAKNBME,train,Horse,"['Eating', 'Walking']"
+VSGNZXGD,train,Horse,['Walking']
+VSVLYXDO,train,Rhinoceros,"['Attacking', 'Attending', 'Walking']"
+VTYLWXGD,train,Horse,"['Eating', 'Walking']"
+VURVXXGD,train,Horse,['Running']
+VVQOUFGA,train,Deer / Antelope / Caribou / Moose,"['Running', 'Walking']"
+VVTBOEZZ,train,Deer / Antelope / Caribou / Moose,['Walking']
+VVZVZTCN,train,Horse,"['Attending', 'Keeping still', 'Walking']"
+VWTOQXGD,train,Horse,"['Drinking', 'Keeping still']"
+VXSJRSDK,train,Cow / Buffalo / Bison,"['Attending', 'Keeping still']"
+VXTCCQCN,train,Goat / Sheep / Ibex,['Walking']
+VXWSRXGD,train,Horse,['Running']
+VYKNLUDX,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Fleeing', 'Keeping still']"
+VZAPYXDO,train,Cow / Buffalo / Bison,['Running']
+WATCGZON,train,Elephant,['Flapping its ears']
+WBDLKXGD,train,Horse,"['Running', 'Walking']"
+WBRIIXGD,train,Horse,['Running']
+WCJBTXGD,train,Horse,"['Keeping still', 'Walking']"
+WCSBZLQI,train,Deer / Antelope / Caribou / Moose,['Grooming']
+WDORHQCN,train,Goat / Sheep / Ibex,['Climbing']
+WDSFSXGD,train,Horse,['Running']
+WEAMBXGD,train,Horse,['Sitting']
+WELFJQCN,train,Goat / Sheep / Ibex,['Drinking']
+WEVILBME,train,Horse,['Walking']
+WFJHGXGD,train,Horse,"['Drinking', 'Walking']"
+WFKBBXGD,train,Horse,['Running']
+WFUDUXGD,train,Horse,"['Keeping still', 'Walking']"
+WHAMJFJG,train,Deer / Antelope / Caribou / Moose,"['Sensing', 'Walking']"
+WHLHATCN,train,Horse,"['Eating', 'Tail swishing']"
+WHYVQHGA,train,Giraffe,"['Attending', 'Keeping still']"
+WIGFMXGD,train,Horse,['Having a flehmen response']
+WKIUCXGD,train,Horse,['Running']
+WKNRKBQT,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+WKQQZUDX,train,Deer / Antelope / Caribou / Moose,['Walking']
+WLZCHQCN,train,Goat / Sheep / Ibex,['Sensing']
+WMASQTCN,train,Horse,['Walking']
+WNRLYBME,train,Horse,['Running']
+WNSJXXGD,train,Horse,"['Falling', 'Sensing']"
+WOGCPXGD,train,Horse,"['Sensing', 'Walking']"
+WOIIZSMJ,train,Deer / Antelope / Caribou / Moose,['Sensing']
+WPGHAXGD,train,Horse,['Digging']
+WRVQOBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+WVFTBXGD,train,Horse,"['Sensing', 'Standing']"
+WXVGUXGD,train,Horse,"['Attending', 'Having a flehmen response']"
+WYJZHGCS,train,Giraffe,['Walking']
+WYVCEDSN,train,Cow / Buffalo / Bison,['Running']
+WZUNXUDX,train,Deer / Antelope / Caribou / Moose,['Walking']
+WZXPNXGD,train,Horse,['Running']
+XAPSLVMP,train,Cow / Buffalo / Bison,['Keeping still']
+XAVRQXGD,train,Horse,['Digging']
+XCDEDMHZ,train,Horse,['Eating']
+XCQEYBQT,train,Deer / Antelope / Caribou / Moose,['Attending']
+XDZAMBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Licking', 'Shaking head']"
+XERROQCN,train,Goat / Sheep / Ibex,['Shaking head']
+XEUNXFGA,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+XLPAQXGD,train,Horse,['Walking']
+XNFNIXDO,train,Giraffe,"['Keeping still', 'Sensing']"
+XOJQYUDX,train,Deer / Antelope / Caribou / Moose,['Running']
+XOOHHUDX,train,Elephant,['Walking']
+XQYXSXGD,train,Horse,['Walking']
+XSOAWXGD,train,Horse,['Running']
+XTJMAXGD,train,Horse,['Walking']
+XTNNWDSN,train,Cow / Buffalo / Bison,"['Displaying defensive pose', 'Fleeing', 'Running']"
+XUCHNBQT,train,Deer / Antelope / Caribou / Moose,['Exploring']
+XVPJGDSN,train,Goat / Sheep / Ibex,['Fleeing']
+XWEEOUDX,train,Deer / Antelope / Caribou / Moose,['Struggling']
+XWFHHBME,train,Horse,['Urinating']
+XWZEDVMW,train,Cow / Buffalo / Bison,"['Keeping still', 'Walking']"
+XXFVEXDO,train,Cow / Buffalo / Bison,"['Displaying defensive pose', 'Sensing']"
+YBSWUGCS,train,Elephant,['Running']
+YCSCMFGA,train,Deer / Antelope / Caribou / Moose,['Walking']
+YDLJBIMN,train,Tapir,['Walking']
+YDMHPUDX,train,Zebra,['Keeping still']
+YDYNZXGD,train,Horse,['Walking']
+YETKLVMP,train,Deer / Antelope / Caribou / Moose,['Standing']
+YFFMSFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+YFHTSVMS,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Standing']"
+YFQALQCN,train,Goat / Sheep / Ibex,['Walking']
+YHTQTQCN,train,Goat / Sheep / Ibex,['Walking']
+YICLTXGD,train,Horse,"['Eating', 'Keeping still']"
+YIWNGXGD,train,Horse,['Running']
+YKEBWZON,train,Elephant,['Eating']
+YLOXBXGD,train,Horse,['Running']
+YNOZOQCN,train,Goat / Sheep / Ibex,['Sensing']
+YNRFIXGD,train,Horse,['Running']
+YOHBCTEK,train,Rhinoceros,['Walking']
+YPUVLXGD,train,Horse,"['Doing a back kick', 'Fleeing']"
+YSWYIBME,train,Horse,['Eating']
+YSXPPBQT,train,Deer / Antelope / Caribou / Moose,['Keeping still']
+YTGIOUDX,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Walking']"
+YVOEKQCN,train,Goat / Sheep / Ibex,['Drinking']
+YVXOEXGD,train,Horse,['Startled']
+YXJBZFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+YXJGIUDX,train,Elephant,['Walking']
+YXUPAFJG,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still']"
+YYNJRBME,train,Horse,"['Eating', 'Walking']"
+YYTNYBME,train,Horse,"['Sensing', 'Walking']"
+YZDHLQCN,train,Goat / Sheep / Ibex,['Grooming']
+YZFUUUDX,train,Elephant,"['Exploring', 'Walking']"
+ZCBOLGCS,train,Giraffe,"['Attacking', 'Fighting', 'Walking']"
+ZCIKXSMJ,train,Deer / Antelope / Caribou / Moose,['Walking']
+ZDQCJDSN,train,Cow / Buffalo / Bison,['Running']
+ZEHJYBME,train,Horse,"['Attending', 'Running']"
+ZFFZDXDO,train,Cow / Buffalo / Bison,"['Chasing', 'Displaying defensive pose', 'Sensing']"
+ZGAQPXGD,train,Horse,['Digging']
+ZGKKBTCN,train,Horse,['Walking']
+ZGSQSBME,train,Horse,['Walking']
+ZHYWYXGD,train,Horse,"['Disturbing another animal', 'Sensing']"
+ZJHNZBQT,train,Deer / Antelope / Caribou / Moose,"['Eating', 'Keeping still']"
+ZKKIJBQT,train,Deer / Antelope / Caribou / Moose,['Eating']
+ZLDBSXGD,train,Horse,"['Attending', 'Keeping still']"
+ZLZGGXGD,train,Horse,['Attending']
+ZMEFWXGD,train,Horse,"['Having a flehmen response', 'Keeping still']"
+ZMMKTXGD,train,Horse,['Sensing']
+ZNJANDSN,train,Goat / Sheep / Ibex,"['Attending', 'Walking']"
+ZNNXYEZZ,train,Deer / Antelope / Caribou / Moose,['Attending']
+ZNSRAQCN,train,Goat / Sheep / Ibex,"['Attending', 'Climbing', 'Sensing', 'Walking']"
+ZOESLTCN,train,Horse,"['Eating', 'Walking']"
+ZOSSITCN,train,Horse,['Walking']
+ZPBDLBME,train,Horse,"['Sensing', 'Walking']"
+ZPJLBFGA,train,Deer / Antelope / Caribou / Moose,['Running']
+ZPWXTBQT,train,Deer / Antelope / Caribou / Moose,['Attending']
+ZRWSXUPH,train,Deer / Antelope / Caribou / Moose,"['Digging', 'Sensing', 'Sitting']"
+ZSNECFJG,train,Tapir,['Eating']
+ZSPUSBQT,train,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Shaking head']"
+ZSTGFGCS,train,Elephant,['Calling']
+ZUFSRXGD,train,Horse,"['Keeping still', 'Sensing']"
+ZUXYXLQI,train,Deer / Antelope / Caribou / Moose,['Grooming']
+ZWDEXTEK,train,Tapir,"['Eating', 'Sensing']"
+ZWQVNBQT,train,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still', 'Licking', 'Shaking head', 'Standing']"
+ZXPQAXDO,train,Giraffe,['Fleeing']
+ZYEXPGCS,train,Elephant,['Walking']
+ZYKCBDSN,train,Goat / Sheep / Ibex,['Swimming']
+ZZFQRTCN,train,Horse,"['Eating', 'Walking']"
+AEMZBKEW,test,Goat / Sheep / Ibex,['Walking']
+AERATXGD,test,Horse,"['Sensing', 'Standing']"
+AKRYLKEW,test,Goat / Sheep / Ibex,['Running']
+ANFWNXGD,test,Horse,"['Moving', 'Sensing']"
+ASYDRFGA,test,Deer / Antelope / Caribou / Moose,['Attending']
+AUIKHGCS,test,Giraffe,"['Attacking', 'Sensing']"
+AXSLLFGA,test,Zebra,['Walking']
+BAZYYKEW,test,Giraffe,['Standing']
+BFGQKGCS,test,Elephant,['Walking']
+BIVEQXDO,test,Giraffe,['Doing a back kick']
+BUABVKEW,test,Giraffe,"['Drinking', 'Standing']"
+CAOOPFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+CCPMEKEW,test,Giraffe,['Walking']
+CNYCFXDO,test,Rhinoceros,['Walking']
+CTHPVFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+CWDUPFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+CWKHXFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+CXTDUKEW,test,Giraffe,['Drinking']
+CXTDUKEW,test,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Walking']"
+CYSGDKEW,test,Giraffe,['Drinking']
+CYSGDKEW,test,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Walking']"
+CZGHEEZZ,test,Deer / Antelope / Caribou / Moose,['Keeping still']
+DDKMIEZZ,test,Deer / Antelope / Caribou / Moose,['Walking']
+DDWRGKEW,test,Giraffe,['Drinking']
+DHKCMFGA,test,Deer / Antelope / Caribou / Moose,"['Running', 'Walking']"
+DJSQZXDO,test,Zebra,['Fleeing']
+DOUAHKEW,test,Giraffe,['Walking']
+DRINZXDO,test,Rhinoceros,['Moving']
+DUMCHKEW,test,Goat / Sheep / Ibex,['Walking']
+DZVIBEZZ,test,Deer / Antelope / Caribou / Moose,"['Keeping still', 'Retreating']"
+EBQIZXDO,test,Hippopotamus,['Biting']
+EMSBEKEW,test,Goat / Sheep / Ibex,['Rolling']
+EPQDGFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+ETKEZXDO,test,Zebra,['Keeping still']
+EVOVAXDO,test,Rhinoceros,"['Attending', 'Walking']"
+EZLLAXDO,test,Giraffe,['Doing a back kick']
+FAULBEZZ,test,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still', 'Walking']"
+FCMXJDSN,test,Cow / Buffalo / Bison,['Running']
+FETWZXDO,test,Rhinoceros,['Eating']
+FOQZQZON,test,Deer / Antelope / Caribou / Moose,['Attending']
+FRNUGXDO,test,Hippopotamus,['Fighting']
+FUEGEKEW,test,Goat / Sheep / Ibex,"['Drinking', 'Falling', 'Keeping still', 'Running']"
+FVPQMXDO,test,Cow / Buffalo / Bison,"['Sensing', 'Walking']"
+FZNORXGD,test,Horse,"['Attending', 'Exploring']"
+GCPKUEZZ,test,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still']"
+GEZBVXDO,test,Rhinoceros,"['Attacking', 'Chasing']"
+GKQMGUXS,test,Giraffe,"['Attending', 'Eating', 'Keeping still', 'Walking']"
+GMKHYXDO,test,Rhinoceros,['Attending']
+GNBTWWZF,test,Goat / Sheep / Ibex,['Jumping']
+GUMAMAMC,test,Cow / Buffalo / Bison,"['Sensing', 'Walking']"
+GVLTQKEW,test,Goat / Sheep / Ibex,"['Falling', 'Keeping still']"
+HCVFHXDO,test,Rhinoceros,['Moving']
+HDRJLXDO,test,Elephant,['Manipulating object']
+HFGASFGA,test,Elephant,['Walking']
+HLTTPEZZ,test,Deer / Antelope / Caribou / Moose,['Attending']
+HLULHEZZ,test,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still', 'Walking']"
+HPPJAFGA,test,Deer / Antelope / Caribou / Moose,['Walking']
+HXQQKFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+HXSGLXDO,test,Giraffe,"['Fleeing', 'Running']"
+HZKXONBD,test,Tapir,['Walking']
+IGBITXGD,test,Horse,['Giving birth']
+IGKIBXDO,test,Cow / Buffalo / Bison,['Walking']
+IIAZJFGA,test,Deer / Antelope / Caribou / Moose,['Walking']
+IKAMHFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+IMSRMFGA,test,Deer / Antelope / Caribou / Moose,"['Running', 'Walking']"
+JBODVDSN,test,Cow / Buffalo / Bison,['Walking']
+JCISVZON,test,Elephant,['Attending']
+JDOJLKEW,test,Giraffe,['Eating']
+JETWLNBD,test,Deer / Antelope / Caribou / Moose,['Exploring']
+JEVMUXDO,test,Zebra,['Running']
+JJJQAXDO,test,Rhinoceros,['Walking']
+JKYVJDSN,test,Cow / Buffalo / Bison,['Walking']
+JRFFAXDO,test,Rhinoceros,['Walking']
+JRKEXXDO,test,Zebra,['Keeping still']
+JWCALFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+JYRPBFGA,test,Deer / Antelope / Caribou / Moose,['Walking']
+KIUTPXDO,test,Elephant,['Fleeing']
+KJEDWXDO,test,Giraffe,['Doing a back kick']
+KLBVVDSN,test,Cow / Buffalo / Bison,['Attending']
+KNCDHEUV,test,Deer / Antelope / Caribou / Moose,['Walking']
+KPYNGXDO,test,Cow / Buffalo / Bison,['Walking']
+KRPEJZON,test,Elephant,['Flapping its ears']
+KRWNKEZZ,test,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still']"
+KVBIUKEW,test,Giraffe,['Running']
+LCYINAMC,test,Rhinoceros,['Walking']
+LEOZTXDO,test,Rhinoceros,['Attacking']
+LXAXBXGD,test,Horse,"['Eating', 'Standing']"
+LYHBZUXS,test,Zebra,['Eating']
+MAPGRXGD,test,Horse,['Walking']
+MCXJDXDO,test,Goat / Sheep / Ibex,['Fleeing']
+MHQJEXDO,test,Rhinoceros,['Walking']
+MHWMXZON,test,Elephant,['Flapping tail']
+MPSTWUPH,test,Deer / Antelope / Caribou / Moose,"['Disturbing another animal', 'Fleeing']"
+NCCXUXDO,test,Giraffe,['Sensing']
+NCCXUXDO,test,Zebra,"['Drinking', 'Walking']"
+NJMDNXDO,test,Rhinoceros,"['Attacking', 'Attending', 'Walking']"
+NNSMHEZZ,test,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still']"
+NSBJDBME,test,Horse,['Eating']
+NYNNPXDO,test,Cow / Buffalo / Bison,['Attacking']
+NZEATEZZ,test,Deer / Antelope / Caribou / Moose,['Attending']
+OHNIAXDO,test,Cow / Buffalo / Bison,"['Keeping still', 'Walking']"
+OINYPUXS,test,Giraffe,"['Attending', 'Eating', 'Keeping still', 'Walking']"
+OVRWBUXS,test,Giraffe,"['Eating', 'Keeping still', 'Walking']"
+PJVKHKEW,test,Giraffe,['Attending']
+PLOIIXDO,test,Giraffe,['Fleeing']
+PPOLHFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+PQFYUDSN,test,Goat / Sheep / Ibex,['Walking']
+PRJHLDSN,test,Cow / Buffalo / Bison,['Running']
+PRUZLXDO,test,Hippopotamus,['Chasing']
+PSJRSXDO,test,Rhinoceros,['Chasing']
+PXHMNXDO,test,Zebra,['Keeping still']
+QBWWRNBD,test,Elephant,['Walking']
+QHORLKEW,test,Giraffe,['Walking']
+QJTQFEZZ,test,Deer / Antelope / Caribou / Moose,['Retreating']
+QKNVGWZF,test,Goat / Sheep / Ibex,"['Climbing', 'Sensing']"
+QQYNYKEW,test,Giraffe,['Fighting']
+QWWGKGCS,test,Elephant,['Running']
+QXQOBXDO,test,Cow / Buffalo / Bison,"['Chasing', 'Running']"
+RHIXHXDO,test,Giraffe,['Retaliating']
+RIBYTDSN,test,Cow / Buffalo / Bison,['Fighting']
+RLZIZGCS,test,Elephant,['Walking']
+RPIZRGCS,test,Giraffe,['Fighting']
+RPJVYXDO,test,Rhinoceros,['Attacking']
+RRYEMXDO,test,Rhinoceros,['Walking']
+RSMRRGCS,test,Giraffe,"['Attacking', 'Fighting']"
+RZOXUEUV,test,Giraffe,['Keeping still']
+SDTECAMC,test,Cow / Buffalo / Bison,"['Sensing', 'Walking']"
+SFYPQEZZ,test,Deer / Antelope / Caribou / Moose,['Keeping still']
+SGEXGZON,test,Deer / Antelope / Caribou / Moose,['Eating']
+SGYRTKEW,test,Deer / Antelope / Caribou / Moose,['Walking']
+SHMFEGCS,test,Elephant,['Running']
+SLZVDXDO,test,Giraffe,['Fleeing']
+SNQKIBME,test,Horse,"['Retaliating', 'Walking']"
+SOXNEFGA,test,Deer / Antelope / Caribou / Moose,['Walking']
+SRGNWXDO,test,Giraffe,['Retaliating']
+SWKEJXDO,test,Cow / Buffalo / Bison,['Keeping still']
+SYPTOFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+TBKWOXDO,test,Giraffe,['Falling']
+TEWFZXGD,test,Horse,['Doing a back kick']
+TIQMIXDO,test,Hippopotamus,['Fleeing']
+TXXOQFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+TZNNTFGA,test,Deer / Antelope / Caribou / Moose,['Walking']
+UDLBIXDO,test,Cow / Buffalo / Bison,['Struggling']
+UFSRBFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+UODGLKEW,test,Goat / Sheep / Ibex,"['Falling', 'Keeping still', 'Running']"
+UQKHJXDO,test,Rhinoceros,"['Moving', 'Walking']"
+USTTFFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+UUMMNAMC,test,Cow / Buffalo / Bison,"['Sensing', 'Walking']"
+UXBRVXDO,test,Hippopotamus,['Fleeing']
+VLWPPXDO,test,Giraffe,['Running']
+VRMNJFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+VRUFHKEW,test,Goat / Sheep / Ibex,['Lying down']
+WEMWSXDO,test,Cow / Buffalo / Bison,['Attacking']
+WENGXBME,test,Horse,"['Eating', 'Having a flehmen response']"
+WFESGFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+WGCEPFGA,test,Deer / Antelope / Caribou / Moose,['Running']
+WGZAHKRF,test,Giraffe,"['Keeping still', 'Sensing']"
+WSXYDFGA,test,Deer / Antelope / Caribou / Moose,['Walking']
+WTDWUXDO,test,Rhinoceros,['Running']
+WUBBFXDO,test,Zebra,['Running']
+XAECJXGD,test,Horse,"['Doing a back kick', 'Walking']"
+XCDYGGCS,test,Elephant,"['Running', 'Walking']"
+XERHCDSN,test,Cow / Buffalo / Bison,"['Keeping still', 'Walking']"
+XFRBAGCS,test,Giraffe,['Walking']
+XFWZMQCN,test,Goat / Sheep / Ibex,"['Exploring', 'Sensing']"
+XGRTHXDO,test,Giraffe,"['Eating', 'Walking']"
+XNJIRDSN,test,Goat / Sheep / Ibex,['Walking']
+XWBFDXGD,test,Horse,['Running']
+XXOXBEZZ,test,Deer / Antelope / Caribou / Moose,['Keeping still']
+YAWDPXDO,test,Rhinoceros,"['Attending', 'Walking']"
+YMBNZXGD,test,Horse,['Having a flehmen response']
+YPTHWXGD,test,Horse,['Giving birth']
+YYLUPXGD,test,Horse,['Having a flehmen response']
+ZNIZUXDO,test,Hippopotamus,['Walking']
+ZSGUXGCS,test,Elephant,['Walking']
+ZYQXQEZZ,test,Deer / Antelope / Caribou / Moose,"['Attending', 'Keeping still']"

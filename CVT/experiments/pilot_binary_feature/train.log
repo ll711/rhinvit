@@ -1,0 +1,5 @@
+Label audit: {'train': {'annotation_sha256': 'd4d7e0f0d2db63bc175568faa434b5108b3e160e300020a72ce0108cd7faef96', 'rhino_instances': 179, 'valid_scalar_targets': Counter({'body_xy': 3324, 'head_xy': 700, 'context_rgb': 537, 'appearance_rgb': 537, 'nose_below_neck': 152}), 'head_lowering_class_counts': Counter({1: 151, 0: 1})}, 'val': {'annotation_sha256': '54fd15a6ebbda9d6cfa3a53310d52e66352753c46ea2a87a8d601afb8021d967', 'rhino_instances': 26, 'valid_scalar_targets': Counter({'body_xy': 546, 'head_xy': 106, 'context_rgb': 78, 'appearance_rgb': 78, 'nose_below_neck': 25}), 'head_lowering_class_counts': Counter({1: 25})}, 'test': {'annotation_sha256': '9924a43095f91296c04d5c5c81fa487af3ae94db17631479e1520d2d16e20ad4', 'rhino_instances': 57, 'valid_scalar_targets': Counter({'body_xy': 1172, 'head_xy': 212, 'context_rgb': 171, 'appearance_rgb': 171, 'nose_below_neck': 50}), 'head_lowering_class_counts': Counter({1: 50})}}
+D: 219 archived tensors, 35 fresh tensors, 192 updates per epoch
+D epoch 1 update 1: det 4.523, pose 0.001202
+D epoch 1 update 40: det 5.183, pose 0.001205
+Terminated

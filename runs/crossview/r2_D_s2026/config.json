@@ -1,0 +1,67 @@
+{
+ "exp_id": "r2_D_s2026",
+ "model": "D",
+ "protocol": "r2",
+ "cfg": {
+  "depth": true,
+  "pose": true,
+  "aug": "base"
+ },
+ "args": {
+  "model": "D",
+  "seed": 2026,
+  "k_blocks": 4,
+  "exp_id": "r2_D_s2026",
+  "epochs_frozen": 2,
+  "epochs": 10,
+  "samples_per_epoch": 8000,
+  "bs": 64,
+  "lambda_pose": 100.0,
+  "patience": 4,
+  "max_steps": 0,
+  "resume": false,
+  "protocol": "r2"
+ },
+ "weight_transfer": {
+  "source_checkpoint": "/workspace/checkpoints/baseline/seed2026/best.pth",
+  "source": "RhinoViT V1 Standard-ViT baseline (DINO ViT-S/16, 2D PE)",
+  "v1_seed": 2026,
+  "v1_epoch": 66,
+  "v1_val_AP": 0.7338445050064154,
+  "loaded_tensors": 150,
+  "loaded_params": 21665664,
+  "total_params": 22878505,
+  "transfer_ratio": 0.9469877511664333,
+  "mismatched": [],
+  "unused_source_tensors": [],
+  "newly_initialised_modules": [
+   "f2c",
+   "spatial.depth_encoder",
+   "spatial.pose_head",
+   "species_head.attn",
+   "species_head.fc"
+  ],
+  "newly_initialised_params": 1212841,
+  "not_transferred_from_v1": "V1 heatmap head (256-ch deconv + BatchNorm) is architecturally different from model.py PatchHeatmapHead (128-ch + GroupNorm)",
+  "v1_training_data": "AP-10K split-1 rhino TRAIN (pose), selected on AP-10K rhino VAL; AP-10K test used once for the V1 final evaluation",
+  "model_py_experiment": "S1"
+ },
+ "train_counts": {
+  "Rhinoceros": 334,
+  "Elephant": 231,
+  "Hippopotamus": 406,
+  "Buffalo": 262,
+  "Zebra": 391,
+  "Giraffe": 271,
+  "Antelope": 380,
+  "Horse": 187,
+  "Cattle": 228,
+  "Other Animal": 7210,
+  "Background": 1931
+ },
+ "n_val": 1527,
+ "code_sha16": "7d3a59303184c299",
+ "manifest_sha16": "3588c63afe3f1184",
+ "command": "scripts/crossview/train_species.py --model D --seed 2026 --k-blocks 4 --exp-id r2_D_s2026 --protocol r2",
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU"
+}

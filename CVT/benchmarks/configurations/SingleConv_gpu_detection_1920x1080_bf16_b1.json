@@ -1,0 +1,17 @@
+{
+  "status": "incompatible",
+  "error": "The original stride-16 task grid requires dimensions divisible by 16",
+  "model": "SingleConv",
+  "mode": "gpu_detection",
+  "height": 1080,
+  "width": 1920,
+  "precision": "bf16",
+  "batch": 1,
+  "params": 10285556,
+  "encoder_params": 152448,
+  "trainable_params": 10285556,
+  "start_unix": 1796479134.6024773,
+  "spatial_tokens": 518400,
+  "end_unix": 1796479134.7046175,
+  "checkpoint_sha256": "aee2b7db58605f02f3196539ec4a1ed2fac4d5ff32c3d2b1dc162efa29a96e94"
+}

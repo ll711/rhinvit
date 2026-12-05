@@ -1,0 +1,95 @@
+{
+ "rules": {
+  "best_weights_finite": true,
+  "max_skipped_step_fraction": 0.01,
+  "nonfinite_update_allowed": false,
+  "max_val_fine_macroF1_drop_vs_fp32_same_model_seed": 0.02
+ },
+ "seed": 123,
+ "runs": {
+  "P0": {
+   "run_id": "P0_E_fp32_s123",
+   "checks": {
+    "best_weights_finite": true,
+    "no_nonfinite_update": true,
+    "skipped_fraction_ok": true,
+    "val_f1_within_tolerance_of_fp32": true
+   },
+   "pass": true,
+   "best_val_fine_macroF1": 0.9227797183342953,
+   "fp32_best_val_fine_macroF1": 0.9227797183342953,
+   "skipped_fraction": 0.0,
+   "loss_scale_min": null
+  },
+  "P1": {
+   "run_id": "P1_E_amp_fp16_s123",
+   "checks": {
+    "best_weights_finite": true,
+    "no_nonfinite_update": true,
+    "skipped_fraction_ok": true,
+    "val_f1_within_tolerance_of_fp32": true
+   },
+   "pass": true,
+   "best_val_fine_macroF1": 0.9211197607231345,
+   "fp32_best_val_fine_macroF1": 0.9227797183342953,
+   "skipped_fraction": 0.0026666666666666666,
+   "loss_scale_min": 4096.0
+  },
+  "P2": {
+   "run_id": "P2_E_amp_bf16_s123",
+   "checks": {
+    "best_weights_finite": true,
+    "no_nonfinite_update": true,
+    "skipped_fraction_ok": true,
+    "val_f1_within_tolerance_of_fp32": true
+   },
+   "pass": true,
+   "best_val_fine_macroF1": 0.9217557585054738,
+   "fp32_best_val_fine_macroF1": 0.9227797183342953,
+   "skipped_fraction": 0.0,
+   "loss_scale_min": null
+  },
+  "P3": {
+   "run_id": "P3_D_fp32_s123",
+   "checks": {
+    "best_weights_finite": true,
+    "no_nonfinite_update": true,
+    "skipped_fraction_ok": true,
+    "val_f1_within_tolerance_of_fp32": true
+   },
+   "pass": true,
+   "best_val_fine_macroF1": 0.9573762274742479,
+   "fp32_best_val_fine_macroF1": 0.9573762274742479,
+   "skipped_fraction": 0.0,
+   "loss_scale_min": null
+  },
+  "P4": {
+   "run_id": "P4_D_amp_fp16_s123",
+   "checks": {
+    "best_weights_finite": true,
+    "no_nonfinite_update": true,
+    "skipped_fraction_ok": true,
+    "val_f1_within_tolerance_of_fp32": true
+   },
+   "pass": true,
+   "best_val_fine_macroF1": 0.9612503434288793,
+   "fp32_best_val_fine_macroF1": 0.9573762274742479,
+   "skipped_fraction": 0.0026666666666666666,
+   "loss_scale_min": 4096.0
+  },
+  "P5": {
+   "run_id": "P5_D_amp_bf16_s123",
+   "checks": {
+    "best_weights_finite": true,
+    "no_nonfinite_update": true,
+    "skipped_fraction_ok": true,
+    "val_f1_within_tolerance_of_fp32": true
+   },
+   "pass": true,
+   "best_val_fine_macroF1": 0.9587033438983021,
+   "fp32_best_val_fine_macroF1": 0.9573762274742479,
+   "skipped_fraction": 0.0,
+   "loss_scale_min": null
+  }
+ }
+}

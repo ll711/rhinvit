@@ -1,0 +1,102 @@
+{
+ "input": "/workspace/deployments/rhinovit_v3_cvt_4060/selftest/frames",
+ "frames": 16,
+ "domain": "drone",
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "started": "2026-11-27T23:57:40",
+ "models": {
+  "A_CvT": {
+   "threshold": 0.275,
+   "unknown_threshold": 0.7825573980808258,
+   "seconds": 1.059804916381836,
+   "frames_per_s_incl_loading": 15.097118113608918,
+   "gpu_peak_alloc_MB": 729.15087890625,
+   "detections_written": 161,
+   "above_threshold": 64,
+   "rhinos": 13,
+   "per_source": {
+    "elep1__frame_000601.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 1,
+     "rhinos": 0
+    },
+    "elep3__frame_004612.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 9,
+     "rhinos": 0
+    },
+    "elep3__frame_005181.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 6,
+     "rhinos": 0
+    },
+    "gaze1__frame_000781.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 4,
+     "rhinos": 0
+    },
+    "gaze1__frame_003541.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 5,
+     "rhinos": 0
+    },
+    "rhin1__frame_001141.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 1,
+     "rhinos": 1
+    },
+    "rhin1__frame_001351.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 3,
+     "rhinos": 3
+    },
+    "rhin1__frame_001621.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 2,
+     "rhinos": 2
+    },
+    "rhin1__frame_003690.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 3,
+     "rhinos": 3
+    },
+    "rhin2__frame_003330.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 2,
+     "rhinos": 2
+    },
+    "rhin2__frame_009748.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 2,
+     "rhinos": 2
+    },
+    "zebr1__frame_000706.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 4,
+     "rhinos": 0
+    },
+    "zebr1__frame_003481.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 3,
+     "rhinos": 0
+    },
+    "zebr2__frame_002624.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 5,
+     "rhinos": 0
+    },
+    "zebr3__frame_002955.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 8,
+     "rhinos": 0
+    },
+    "zebr3__frame_005166.jpg": {
+     "frames": 1,
+     "animals_above_threshold": 6,
+     "rhinos": 0
+    }
+   }
+  }
+ },
+ "note": "detections only; thresholds fixed from the validation sets of the V3-CvT-D study"
+}

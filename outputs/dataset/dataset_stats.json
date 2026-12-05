@@ -1,0 +1,478 @@
+{
+  "category": {
+    "id": 45,
+    "name": "rhino",
+    "supercategory": "Rhinocerotidae",
+    "keypoints": [
+      "left_eye",
+      "right_eye",
+      "nose",
+      "neck",
+      "root_of_tail",
+      "left_shoulder",
+      "left_elbow",
+      "left_front_paw",
+      "right_shoulder",
+      "right_elbow",
+      "right_front_paw",
+      "left_hip",
+      "left_knee",
+      "left_back_paw",
+      "right_hip",
+      "right_knee",
+      "right_back_paw"
+    ],
+    "skeleton": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        17
+      ]
+    ]
+  },
+  "flip_permutation": [
+    1,
+    0,
+    2,
+    3,
+    4,
+    8,
+    9,
+    10,
+    5,
+    6,
+    7,
+    14,
+    15,
+    16,
+    11,
+    12,
+    13
+  ],
+  "train": {
+    "images": 140,
+    "instances": 179,
+    "instances_per_image": {
+      "3": 2,
+      "1": 105,
+      "2": 32,
+      "4": 1
+    },
+    "zero_keypoint_instances": 0,
+    "visibility_counts_per_keypoint": {
+      "left_eye": {
+        "v0_unlabelled": 98,
+        "v1": 0,
+        "v2": 81
+      },
+      "right_eye": {
+        "v0_unlabelled": 77,
+        "v1": 0,
+        "v2": 102
+      },
+      "nose": {
+        "v0_unlabelled": 12,
+        "v1": 0,
+        "v2": 167
+      },
+      "neck": {
+        "v0_unlabelled": 20,
+        "v1": 0,
+        "v2": 159
+      },
+      "root_of_tail": {
+        "v0_unlabelled": 66,
+        "v1": 0,
+        "v2": 113
+      },
+      "left_shoulder": {
+        "v0_unlabelled": 51,
+        "v1": 0,
+        "v2": 128
+      },
+      "left_elbow": {
+        "v0_unlabelled": 47,
+        "v1": 0,
+        "v2": 132
+      },
+      "left_front_paw": {
+        "v0_unlabelled": 55,
+        "v1": 0,
+        "v2": 124
+      },
+      "right_shoulder": {
+        "v0_unlabelled": 41,
+        "v1": 0,
+        "v2": 138
+      },
+      "right_elbow": {
+        "v0_unlabelled": 42,
+        "v1": 0,
+        "v2": 137
+      },
+      "right_front_paw": {
+        "v0_unlabelled": 48,
+        "v1": 0,
+        "v2": 131
+      },
+      "left_hip": {
+        "v0_unlabelled": 88,
+        "v1": 0,
+        "v2": 91
+      },
+      "left_knee": {
+        "v0_unlabelled": 79,
+        "v1": 0,
+        "v2": 100
+      },
+      "left_back_paw": {
+        "v0_unlabelled": 71,
+        "v1": 0,
+        "v2": 108
+      },
+      "right_hip": {
+        "v0_unlabelled": 87,
+        "v1": 0,
+        "v2": 92
+      },
+      "right_knee": {
+        "v0_unlabelled": 79,
+        "v1": 0,
+        "v2": 100
+      },
+      "right_back_paw": {
+        "v0_unlabelled": 70,
+        "v1": 0,
+        "v2": 109
+      }
+    },
+    "visibility_flag_totals": {
+      "0": 1031,
+      "1": 0,
+      "2": 2012
+    }
+  },
+  "val": {
+    "images": 20,
+    "instances": 26,
+    "instances_per_image": {
+      "1": 14,
+      "2": 6
+    },
+    "zero_keypoint_instances": 0,
+    "visibility_counts_per_keypoint": {
+      "left_eye": {
+        "v0_unlabelled": 17,
+        "v1": 0,
+        "v2": 9
+      },
+      "right_eye": {
+        "v0_unlabelled": 7,
+        "v1": 0,
+        "v2": 19
+      },
+      "nose": {
+        "v0_unlabelled": 1,
+        "v1": 0,
+        "v2": 25
+      },
+      "neck": {
+        "v0_unlabelled": 0,
+        "v1": 0,
+        "v2": 26
+      },
+      "root_of_tail": {
+        "v0_unlabelled": 9,
+        "v1": 0,
+        "v2": 17
+      },
+      "left_shoulder": {
+        "v0_unlabelled": 5,
+        "v1": 0,
+        "v2": 21
+      },
+      "left_elbow": {
+        "v0_unlabelled": 2,
+        "v1": 0,
+        "v2": 24
+      },
+      "left_front_paw": {
+        "v0_unlabelled": 4,
+        "v1": 0,
+        "v2": 22
+      },
+      "right_shoulder": {
+        "v0_unlabelled": 5,
+        "v1": 0,
+        "v2": 21
+      },
+      "right_elbow": {
+        "v0_unlabelled": 1,
+        "v1": 0,
+        "v2": 25
+      },
+      "right_front_paw": {
+        "v0_unlabelled": 5,
+        "v1": 0,
+        "v2": 21
+      },
+      "left_hip": {
+        "v0_unlabelled": 11,
+        "v1": 0,
+        "v2": 15
+      },
+      "left_knee": {
+        "v0_unlabelled": 10,
+        "v1": 0,
+        "v2": 16
+      },
+      "left_back_paw": {
+        "v0_unlabelled": 11,
+        "v1": 0,
+        "v2": 15
+      },
+      "right_hip": {
+        "v0_unlabelled": 9,
+        "v1": 0,
+        "v2": 17
+      },
+      "right_knee": {
+        "v0_unlabelled": 8,
+        "v1": 0,
+        "v2": 18
+      },
+      "right_back_paw": {
+        "v0_unlabelled": 11,
+        "v1": 0,
+        "v2": 15
+      }
+    },
+    "visibility_flag_totals": {
+      "0": 116,
+      "1": 0,
+      "2": 326
+    }
+  },
+  "test": {
+    "images": 40,
+    "instances": 57,
+    "instances_per_image": {
+      "1": 24,
+      "2": 15,
+      "3": 1
+    },
+    "zero_keypoint_instances": 0,
+    "visibility_counts_per_keypoint": {
+      "left_eye": {
+        "v0_unlabelled": 34,
+        "v1": 0,
+        "v2": 23
+      },
+      "right_eye": {
+        "v0_unlabelled": 25,
+        "v1": 0,
+        "v2": 32
+      },
+      "nose": {
+        "v0_unlabelled": 6,
+        "v1": 0,
+        "v2": 51
+      },
+      "neck": {
+        "v0_unlabelled": 3,
+        "v1": 0,
+        "v2": 54
+      },
+      "root_of_tail": {
+        "v0_unlabelled": 16,
+        "v1": 0,
+        "v2": 41
+      },
+      "left_shoulder": {
+        "v0_unlabelled": 10,
+        "v1": 0,
+        "v2": 47
+      },
+      "left_elbow": {
+        "v0_unlabelled": 11,
+        "v1": 0,
+        "v2": 46
+      },
+      "left_front_paw": {
+        "v0_unlabelled": 18,
+        "v1": 0,
+        "v2": 39
+      },
+      "right_shoulder": {
+        "v0_unlabelled": 10,
+        "v1": 0,
+        "v2": 47
+      },
+      "right_elbow": {
+        "v0_unlabelled": 10,
+        "v1": 0,
+        "v2": 47
+      },
+      "right_front_paw": {
+        "v0_unlabelled": 16,
+        "v1": 0,
+        "v2": 41
+      },
+      "left_hip": {
+        "v0_unlabelled": 24,
+        "v1": 0,
+        "v2": 33
+      },
+      "left_knee": {
+        "v0_unlabelled": 18,
+        "v1": 0,
+        "v2": 39
+      },
+      "left_back_paw": {
+        "v0_unlabelled": 21,
+        "v1": 0,
+        "v2": 36
+      },
+      "right_hip": {
+        "v0_unlabelled": 17,
+        "v1": 0,
+        "v2": 40
+      },
+      "right_knee": {
+        "v0_unlabelled": 18,
+        "v1": 0,
+        "v2": 39
+      },
+      "right_back_paw": {
+        "v0_unlabelled": 20,
+        "v1": 0,
+        "v2": 37
+      }
+    },
+    "visibility_flag_totals": {
+      "0": 277,
+      "1": 0,
+      "2": 692
+    }
+  },
+  "leakage": {
+    "image_id_overlap": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "file_overlap": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "identical_image_bytes_across_splits": []
+  },
+  "area_bins_COCO": {
+    "test": {
+      "small(<32^2)": 0,
+      "medium": 0,
+      "large(>=96^2)": 57
+    },
+    "train": {
+      "small(<32^2)": 0,
+      "medium": 2,
+      "large(>=96^2)": 177
+    },
+    "val": {
+      "small(<32^2)": 0,
+      "medium": 0,
+      "large(>=96^2)": 26
+    }
+  },
+  "background_id_counts": {
+    "test": {
+      "5": 21,
+      "1": 12,
+      "3": 4,
+      "8": 2,
+      "6": 1
+    },
+    "train": {
+      "5": 65,
+      "1": 45,
+      "3": 13,
+      "8": 12,
+      "6": 4,
+      "2": 1
+    },
+    "val": {
+      "5": 9,
+      "1": 6,
+      "6": 2,
+      "3": 1,
+      "2": 1,
+      "8": 1
+    }
+  },
+  "kp_outside_bbox_total": 0,
+  "problems": []
+}

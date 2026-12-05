@@ -1,0 +1,196 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "batch_size": 1,
+  "warmup": 3,
+  "iters": 10,
+  "notes": "Computational benchmark (batch size 1, on-board style).\n\nFLOPs are counted with torch.utils.flop_counter.FlopCounterMode, which counts\nmatmul / conv / attention ops as 2 x multiply-accumulates. MACs := FLOPs / 2 for\nthose ops. Element-wise ops (GELU, LayerNorm, softmax, adds) are NOT counted.\n\nLatency: GPU warm-up, torch.cuda.synchronize() around every timed region,\nN repeats -> mean / median / P95, FPS = 1000 / mean. Peak GPU memory via\ntorch.cuda.max_memory_allocated. Images come from the VALIDATION split (timing\nonly). Three pipelines are reported separately:\n  (1) Model A  : no depth at all\n  (2) Model D  : pre-computed depth cache (offline; NOT a real-time number)\n  (3) Model D  : live Depth Anything V2 Small on each frame (the real on-board path)\nObject detection is NOT included (GT boxes are used in V1).",
+  "example_image_hw": [
+    678,
+    1024
+  ],
+  "params": {
+    "A_total": 24292497,
+    "D_total": 24342290,
+    "vit_backbone": 21665664,
+    "depth_encoder": 49792,
+    "alpha": 1,
+    "keypoint_head": 2626833,
+    "A_trainable": 24292497,
+    "D_trainable": 24342290,
+    "depth_estimator_frozen": 24785089
+  },
+  "stage_latency": {
+    "1_rgb_preprocess_cpu": {
+      "mean_ms": 0.7143640999856871,
+      "median_ms": 0.7123479999791016,
+      "p95_ms": 0.7316743003684678,
+      "std_ms": 0.010577130543931612,
+      "fps": 1399.8463808862118,
+      "n": 10
+    },
+    "2_depth_estimation_DA2S_fp16": {
+      "mean_ms": 19.478379099746235,
+      "median_ms": 19.367101499483397,
+      "p95_ms": 20.734862548670208,
+      "std_ms": 0.9810126586140165,
+      "fps": 51.338974094257566,
+      "n": 10
+    },
+    "2b_depth_crop_normalise_cpu": {
+      "mean_ms": 1.6286761001538252,
+      "median_ms": 1.636188000702532,
+      "p95_ms": 1.655871200000547,
+      "std_ms": 0.028145266346152262,
+      "fps": 613.9956249775827,
+      "n": 10
+    },
+    "2c_depth_cache_load_fp16_npy": {
+      "mean_ms": 8.720412199909333,
+      "median_ms": 8.668856999975105,
+      "p95_ms": 8.96973640019496,
+      "std_ms": 0.16325823893067815,
+      "fps": 114.67347839479389,
+      "n": 10
+    },
+    "3_depth_patch_encoding": {
+      "mean_ms": 0.14460269994742703,
+      "median_ms": 0.12933299876749516,
+      "p95_ms": 0.24815835013214377,
+      "std_ms": 0.06536090577684843,
+      "fps": 6915.500197185588,
+      "n": 10
+    },
+    "4_vit_forward_A_bf16": {
+      "mean_ms": 2.8036654000970884,
+      "median_ms": 2.8118350010117865,
+      "p95_ms": 2.942356149924308,
+      "std_ms": 0.09477326565464347,
+      "fps": 356.6759428444532,
+      "n": 10
+    },
+    "4_vit_forward_D_bf16_incl_HDPE": {
+      "mean_ms": 3.0560168004740262,
+      "median_ms": 2.972710000904044,
+      "p95_ms": 3.448774100161245,
+      "std_ms": 0.2488273575799093,
+      "fps": 327.2233319675754,
+      "n": 10
+    },
+    "5_keypoint_decoder_bf16": {
+      "mean_ms": 0.316089699845179,
+      "median_ms": 0.3022704995601089,
+      "p95_ms": 0.4016727507405448,
+      "std_ms": 0.05150354142724686,
+      "fps": 3163.658924950104,
+      "n": 10
+    },
+    "6_postprocess_decode_cpu": {
+      "mean_ms": 0.1228291001098114,
+      "median_ms": 0.11914249989786185,
+      "p95_ms": 0.13558754963014508,
+      "std_ms": 0.006933065701714605,
+      "fps": 8141.393196774886,
+      "n": 10
+    }
+  },
+  "end_to_end": {
+    "A_no_depth": {
+      "mean_ms": 4.070594500080915,
+      "median_ms": 4.039334500703262,
+      "p95_ms": 4.301933750139142,
+      "std_ms": 0.12631180764904468,
+      "fps": 245.66436179779686,
+      "n": 10,
+      "peak_gpu_mem_MB": 301.9228515625
+    },
+    "D_precomputed_depth_cache": {
+      "mean_ms": 15.749382900139608,
+      "median_ms": 15.53694549966167,
+      "p95_ms": 16.694387450479553,
+      "std_ms": 0.5598712424959609,
+      "fps": 63.494551268490376,
+      "n": 10,
+      "peak_gpu_mem_MB": 302.2099609375
+    },
+    "D_live_depth_estimation": {
+      "mean_ms": 46.41123629971844,
+      "median_ms": 36.38166749988159,
+      "p95_ms": 86.30795264998592,
+      "std_ms": 23.638852680084092,
+      "fps": 21.54650640078008,
+      "n": 10,
+      "peak_gpu_mem_MB": 378.5146484375
+    }
+  },
+  "model_only": {
+    "A_fp32": {
+      "mean_ms": 3.1225125001583365,
+      "median_ms": 3.1160150001596776,
+      "p95_ms": 3.1565911495818,
+      "std_ms": 0.021606820083748104,
+      "fps": 320.25492290240373,
+      "n": 10,
+      "peak_gpu_mem_MB": 259.806640625
+    },
+    "A_bf16": {
+      "mean_ms": 3.4760754997478216,
+      "median_ms": 3.447823500209779,
+      "p95_ms": 3.8453410993497528,
+      "std_ms": 0.24400849227628865,
+      "fps": 287.6807480368441,
+      "n": 10,
+      "peak_gpu_mem_MB": 301.3486328125
+    },
+    "D_fp32": {
+      "mean_ms": 3.291585900115024,
+      "median_ms": 3.2941429999482352,
+      "p95_ms": 3.3593994496186497,
+      "std_ms": 0.04668874648197123,
+      "fps": 303.8049227167534,
+      "n": 10,
+      "peak_gpu_mem_MB": 259.806640625
+    },
+    "D_bf16": {
+      "mean_ms": 3.4744192997095524,
+      "median_ms": 3.478678499959642,
+      "p95_ms": 3.781596699718648,
+      "std_ms": 0.1986264473068653,
+      "fps": 287.8178808423025,
+      "n": 10,
+      "peak_gpu_mem_MB": 301.4443359375
+    }
+  },
+  "flops": {
+    "A_pose_model": {
+      "GFLOPs": 11.485022208,
+      "GMACs": 5.742511104
+    },
+    "D_pose_model": {
+      "GFLOPs": 11.504339968,
+      "GMACs": 5.752169984
+    },
+    "D_depth_encoder_only": {
+      "GFLOPs": 0.01931776,
+      "GMACs": 0.00965888
+    },
+    "D_keypoint_head_only": {
+      "GFLOPs": 2.2880256,
+      "GMACs": 1.1440128
+    },
+    "depth_estimator_DA2S": {
+      "GFLOPs": 201.23885568,
+      "GMACs": 100.61942784
+    }
+  },
+  "depth_estimator_input_hw": [
+    518,
+    784
+  ],
+  "storage": {
+    "checkpoint_MB_each": 92.7293586730957,
+    "checkpoints_total_MB": 1671.9965171813965,
+    "depth_cache_MB": 252.6906032562256
+  }
+}

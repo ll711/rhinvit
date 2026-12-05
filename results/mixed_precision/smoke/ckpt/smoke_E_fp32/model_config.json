@@ -1,0 +1,87 @@
+{
+ "model": "E",
+ "variant": {
+  "depth": true,
+  "pose": true,
+  "aug": "crossview"
+ },
+ "model_py_experiment": "S1",
+ "architecture": "model.py RhinoSpatialModel (ViT-S/16, 384-d, 12 layers, 6 heads, 2D PE, relative depth encoding, PatchHeatmapHead pose head) + SpeciesHead (CLS + attention-pooled patch tokens -> 11 classes)",
+ "spatial_config": {
+  "image_size": [
+   224,
+   224
+  ],
+  "patch_size": 16,
+  "embed_dim": 384,
+  "depth": 12,
+  "num_heads": 6,
+  "mlp_ratio": 4.0,
+  "num_keypoints": 17,
+  "head_channels": 128,
+  "heatmap_size": [
+   56,
+   56
+  ],
+  "depth_mode": "aligned",
+  "depth_alpha_init": 0.1,
+  "depth_clip": 3.0,
+  "dropout": 0.0,
+  "attention_dropout": 0.0,
+  "drop_path": 0.0
+ },
+ "n_params": 22878494,
+ "input": {
+  "size": 224,
+  "normalisation": "ImageNet mean/std",
+  "crop": "square 1.5x box, centre view zoom 1.2",
+  "depth": true
+ },
+ "class_mapping": {
+  "fine_classes": [
+   "Rhinoceros",
+   "Elephant",
+   "Hippopotamus",
+   "Buffalo",
+   "Zebra",
+   "Giraffe",
+   "Antelope",
+   "Horse",
+   "Cattle",
+   "Other Animal",
+   "Background"
+  ],
+  "coarse_classes": [
+   "Rhinoceros",
+   "Other Animal",
+   "Background"
+  ],
+  "fine_to_coarse": {
+   "Rhinoceros": "Rhinoceros",
+   "Elephant": "Other Animal",
+   "Hippopotamus": "Other Animal",
+   "Buffalo": "Other Animal",
+   "Zebra": "Other Animal",
+   "Giraffe": "Other Animal",
+   "Antelope": "Other Animal",
+   "Horse": "Other Animal",
+   "Cattle": "Other Animal",
+   "Other Animal": "Other Animal",
+   "Background": "Background"
+  },
+  "fine_to_coarse_index": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "decision": "fine = argmax of 11-way softmax; coarse = argmax of fine probabilities summed per coarse class; 'Unknown' when max fine probability < model's Unknown threshold (VALIDATION 5th percentile of correct max-probability)"
+ }
+}

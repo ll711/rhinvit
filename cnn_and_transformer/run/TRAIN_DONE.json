@@ -1,0 +1,21 @@
+{
+  "epoch": 3,
+  "offset": 0,
+  "updates": 1152,
+  "best": 0.08344938860244569,
+  "best_epoch": 3,
+  "train_s": 645.1843074970004,
+  "val_s": 123.19098122500009,
+  "peak_train_mib": 586.025390625,
+  "peak_reserved_mib": 760.0,
+  "optimizer_dtypes": [
+    "torch.float32"
+  ],
+  "master_dtypes": [
+    "torch.float32"
+  ],
+  "checkpoint_sha256": {
+    "best.pth": "aee2b7db58605f02f3196539ec4a1ed2fac4d5ff32c3d2b1dc162efa29a96e94",
+    "last.pth": "1c2c7c5f121aab94437b248d2925e7339d5f061c8ed9007fd1641282d50a777d"
+  }
+}

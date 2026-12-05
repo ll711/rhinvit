@@ -1,0 +1,305 @@
+{
+ "frames": [
+  "wildbox/elep1/DJI_20240119151048_0001_V/seg1/frame_000601.jpg",
+  "wildbox/elep1/DJI_20240119151048_0001_V/seg2/frame_004369.jpg",
+  "wildbox/elep3/DJI_20260227083814_0001_V/seg2/frame_002468.jpg",
+  "wildbox/elep3/DJI_20260227083814_0001_V/seg2/frame_002888.jpg",
+  "wildbox/elep3/DJI_20260227083814_0001_V/seg3/frame_003308.jpg",
+  "wildbox/elep3/DJI_20260227083814_0001_V/seg4/frame_003728.jpg",
+  "wildbox/elep3/DJI_20260227083814_0001_V/seg5/frame_004357.jpg",
+  "wildbox/elep3/DJI_20260227083814_0001_V/seg6/frame_004777.jpg",
+  "wildbox/elep3/DJI_20260227084135_0002_V/seg1/frame_001389.jpg",
+  "wildbox/elep3/DJI_20260227084135_0002_V/seg2/frame_001809.jpg",
+  "wildbox/elep3/DJI_20260227084135_0002_V/seg3/frame_002229.jpg",
+  "wildbox/elep3/DJI_20260227084135_0002_V/seg3/frame_002649.jpg",
+  "wildbox/elep3/DJI_20260227084135_0002_V/seg4/frame_003069.jpg",
+  "wildbox/elep3/DJI_20260227084135_0002_V/seg5/frame_005106.jpg",
+  "wildbox/elep3/DJI_20260227084135_0002_V/seg7/frame_005874.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg1/frame_000211.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg10/frame_005431.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg10/frame_005851.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg11/frame_006271.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg12/frame_006691.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg2/frame_000856.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg3/frame_001276.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg3/frame_001696.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg4/frame_002116.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg5/frame_002536.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg5/frame_002956.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg6/frame_003376.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg7/frame_003796.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg8/frame_004216.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg8/frame_004621.jpg",
+  "wildbox/gaze1/DJI_20240624151828_0003_V/seg9/frame_005041.jpg",
+  "wildbox/gira2/DJI_20250128082221_0004_V/seg1/frame_000061.jpg",
+  "wildbox/rhin1/DJI_20250228114837_0003_D/seg1/frame_000301.jpg",
+  "wildbox/rhin1/DJI_20250228114837_0003_D/seg1/frame_001141.jpg",
+  "wildbox/rhin1/DJI_20250228114837_0003_D/seg2/frame_001981.jpg",
+  "wildbox/rhin1/DJI_20250303174548_0001_D/seg1/frame_000901.jpg",
+  "wildbox/rhin1/DJI_20250303174548_0001_D/seg2/frame_002401.jpg",
+  "wildbox/rhin1/DJI_20250303174548_0001_D/seg3/frame_003241.jpg",
+  "wildbox/rhin1/DJI_20250303174548_0001_D/seg3/frame_004081.jpg",
+  "wildbox/rhin1/DJI_20250303174548_0001_D/seg4/frame_004921.jpg",
+  "wildbox/rhin1/DJI_20250304161638_0001_D/seg1/frame_004020.jpg",
+  "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_004860.jpg",
+  "wildbox/rhin1/DJI_20250304161638_0001_D/seg2/frame_005700.jpg",
+  "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009028.jpg",
+  "wildbox/rhin1/DJI_20250304161638_0001_D/seg4/frame_009868.jpg",
+  "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_000211.jpg",
+  "wildbox/rhin1/DJI_20250304161940_0002_D/seg1/frame_001183.jpg",
+  "wildbox/rhin1/DJI_20250304161940_0002_D/seg2/frame_002011.jpg",
+  "wildbox/rhin1/DJI_20250304161940_0002_D/seg3/frame_002851.jpg",
+  "wildbox/rhin1/DJI_20250304161940_0002_D/seg4/frame_003691.jpg",
+  "wildbox/rhin1/DJI_20250304162356_0004_D/seg1/frame_000061.jpg",
+  "wildbox/rhin1/DJI_20250305152334_0023_D/seg1/frame_000481.jpg",
+  "wildbox/rhin1/DJI_20250305152636_0024_D/seg1/frame_000961.jpg",
+  "wildbox/rhin1/DJI_20250305152636_0024_D/seg1/frame_001801.jpg",
+  "wildbox/rhin1/DJI_20250312171212_0026_D/seg1/frame_000481.jpg",
+  "wildbox/rhin1/DJI_20250312171212_0026_D/seg1/frame_001321.jpg",
+  "wildbox/rhin1/DJI_20250312171212_0026_D/seg2/frame_002161.jpg",
+  "wildbox/rhin1/DJI_20250312171212_0026_D/seg3/frame_004110.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg1/frame_000691.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg2/frame_002970.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg3/frame_003810.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg3/frame_004650.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg4/frame_005490.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg5/frame_007228.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg6/frame_008068.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg6/frame_008908.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg7/frame_009748.jpg",
+  "wildbox/rhin2/DJI_20250224155903_0001_D/seg8/frame_010588.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg1/frame_000241.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg10/frame_005461.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg10/frame_005881.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg11/frame_006286.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg12/frame_006706.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg2/frame_000871.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg3/frame_001291.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg3/frame_001711.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg4/frame_002131.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg5/frame_002551.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg5/frame_002971.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg6/frame_003391.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg7/frame_003811.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg8/frame_004231.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg8/frame_004651.jpg",
+  "wildbox/zebr1/DJI_20230607092100_0001_V/seg9/frame_005071.jpg",
+  "wildbox/zebr2/DJI_0143/seg1/frame_000433.jpg",
+  "wildbox/zebr2/DJI_0143/seg3/frame_001500.jpg",
+  "wildbox/zebr2/DJI_0143/seg4/frame_002699.jpg",
+  "wildbox/zebr2/DJI_0143/seg5/frame_003269.jpg",
+  "wildbox/zebr2/DJI_0143/seg6/frame_005516.jpg",
+  "wildbox/zebr3/DJI_20250802120510_0002_V/seg1/frame_003741.jpg",
+  "wildbox/zebr3/DJI_20250802120510_0002_V/seg1/frame_004161.jpg",
+  "wildbox/zebr3/DJI_20250802120510_0002_V/seg2/frame_004581.jpg",
+  "wildbox/zebr3/DJI_20250802120510_0002_V/seg3/frame_005001.jpg",
+  "wildbox/zebr3/DJI_20250802120510_0002_V/seg3/frame_005421.jpg",
+  "wildbox/zebr3/DJI_20250802125512_0006_V/seg1/frame_000466.jpg",
+  "wildbox/zebr3/DJI_20250802125512_0006_V/seg1/frame_000886.jpg",
+  "wildbox/zebr3/DJI_20250802125512_0006_V/seg2/frame_001306.jpg",
+  "wildbox/zebr3/DJI_20250802125512_0006_V/seg3/frame_002115.jpg",
+  "wildbox/zebr3/DJI_20250802125512_0006_V/seg4/frame_002535.jpg",
+  "wildbox/zebr3/DJI_20250802125512_0006_V/seg4/frame_002955.jpg"
+ ],
+ "protocol": "model-only: batch 1, one fixed preprocessed DA-test frame resident on the GPU, 30 warm-up + 200 timed calls (forward + post-processing + species), each synchronised; end-to-end: 100 DA-test 1080p frames, decode -> letterbox -> H2D -> [depth] -> model -> post-processing -> boxes in frame coordinates; FP16 AMP for V1-V5; V0 = OWLv2 FP16 AMP + Depth Anything V2 FP16 + RhinoViT FP32 (deployed profile)",
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "variants": {
+  "Baseline": {
+   "role": "original RhinoViT V3 (ViT-S/16 + 2D PE, DINO init), retrained under identical conditions",
+   "canvas": [
+    544,
+    960
+   ],
+   "params": {
+    "backbone": 21665664,
+    "neck": 2315328,
+    "dense": 1192712,
+    "decoder": 3889167,
+    "region_proj": 98688,
+    "species": 10380,
+    "total": 29171939
+   },
+   "gflops_per_frame": 220.5892352,
+   "model_latency_ms": {
+    "mean": 23.29516495704651,
+    "median": 22.682448387145996,
+    "p95": 25.949651813507078,
+    "p99": 30.167782459258998
+   },
+   "end_to_end_ms": {
+    "mean": 113.9307732899897,
+    "median": 117.89632399995753,
+    "p95": 145.9197522001432,
+    "p99": 148.56731255997153
+   },
+   "end_to_end_fps_median": 8.482028667834973,
+   "stage_median_ms": {
+    "decode": 38.53630549997433,
+    "preprocess": 50.97559099976934,
+    "depth": 0.07030200004010112,
+    "model_and_postprocess": 28.102542999931757,
+    "total": 117.89632399995753
+   },
+   "gpu_peak_alloc_MB": 229.92626953125,
+   "gpu_peak_reserved_MB": 258.0,
+   "device_used_MB_after": 1578.4375,
+   "uses_owlv2": false,
+   "uses_depth_anything": false
+  },
+  "A_CvT": {
+   "role": "V3 + CvT-13 encoder, no explicit position encoding, RGB only",
+   "canvas": [
+    544,
+    960
+   ],
+   "params": {
+    "backbone": 19611712,
+    "neck": 2315328,
+    "dense": 1192712,
+    "decoder": 3889167,
+    "region_proj": 98688,
+    "species": 10380,
+    "total": 27117987
+   },
+   "gflops_per_frame": 249.82654976,
+   "model_latency_ms": {
+    "mean": 33.18625882148743,
+    "median": 32.69638442993164,
+    "p95": 36.81297645568847,
+    "p99": 39.98558986663817
+   },
+   "end_to_end_ms": {
+    "mean": 130.47074216001874,
+    "median": 124.77332449998357,
+    "p95": 155.19215804984012,
+    "p99": 381.0173123799776
+   },
+   "end_to_end_fps_median": 8.014533587266337,
+   "stage_median_ms": {
+    "decode": 38.94192849998035,
+    "preprocess": 51.580337000132204,
+    "depth": 0.07208549982351542,
+    "model_and_postprocess": 33.83673999996972,
+    "total": 124.77332449998357
+   },
+   "gpu_peak_alloc_MB": 222.7451171875,
+   "gpu_peak_reserved_MB": 262.0,
+   "device_used_MB_after": 1582.4375,
+   "uses_owlv2": false,
+   "uses_depth_anything": false
+  },
+  "B_CvT_DepthInput": {
+   "role": "A + original relative-depth input (RelativeDepthEncoding added to each stage's tokens)",
+   "canvas": [
+    544,
+    960
+   ],
+   "params": {
+    "backbone": 19611712,
+    "neck": 2315328,
+    "dense": 1192712,
+    "decoder": 3889167,
+    "region_proj": 98688,
+    "species": 10380,
+    "depth_input": 194179,
+    "total": 27312166
+   },
+   "gflops_per_frame": 251.37708032,
+   "model_latency_ms": {
+    "mean": 31.416498460769652,
+    "median": 29.743855476379395,
+    "p95": 35.28255538940429,
+    "p99": 38.4898115158081
+   },
+   "end_to_end_ms": {
+    "mean": 163.86172572999385,
+    "median": 166.41949599988948,
+    "p95": 194.7330373502382,
+    "p99": 197.18721364986322
+   },
+   "end_to_end_fps_median": 6.0089113597643875,
+   "stage_median_ms": {
+    "decode": 38.49015299988423,
+    "preprocess": 50.374419500030854,
+    "depth": 44.178086499869096,
+    "model_and_postprocess": 34.98464949961999,
+    "total": 166.41949599988948
+   },
+   "gpu_peak_alloc_MB": 363.064453125,
+   "gpu_peak_reserved_MB": 478.0,
+   "device_used_MB_after": 1800.4375,
+   "uses_owlv2": false,
+   "uses_depth_anything": true
+  },
+  "C_CvT_DepthAttn": {
+   "role": "A + depth-aware attention softmax(QK^T s + lambda B_D)V, B_D = f_theta(D_i - D_j) per head",
+   "canvas": [
+    544,
+    960
+   ],
+   "params": {
+    "backbone": 19611712,
+    "neck": 2315328,
+    "dense": 1192712,
+    "decoder": 3889167,
+    "region_proj": 98688,
+    "species": 10380,
+    "depth_attn": 1189,
+    "total": 27119176
+   },
+   "gflops_per_frame": 290.99114432,
+   "model_latency_ms": {
+    "mean": 40.41330535888672,
+    "median": 40.154767990112305,
+    "p95": 43.1607608795166,
+    "p99": 43.978485527038565
+   },
+   "end_to_end_ms": {
+    "mean": 192.37029620000612,
+    "median": 175.65832449986374,
+    "p95": 330.9248546001069,
+    "p99": 659.4715925400856
+   },
+   "end_to_end_fps_median": 5.692869967006748,
+   "stage_median_ms": {
+    "decode": 38.60939149990372,
+    "preprocess": 50.45551299986073,
+    "depth": 44.90421100013009,
+    "model_and_postprocess": 42.485892500053524,
+    "total": 175.65832449986374
+   },
+   "gpu_peak_alloc_MB": 365.80908203125,
+   "gpu_peak_reserved_MB": 484.0,
+   "device_used_MB_after": 1806.4375,
+   "uses_owlv2": false,
+   "uses_depth_anything": true
+  },
+  "V0": {
+   "role": "OWLv2 + Depth Anything V2 + RhinoViT (existing pipeline)",
+   "end_to_end_ms": {
+    "mean": 457.5929082600125,
+    "median": 423.76145250000263,
+    "p95": 719.1245122999588,
+    "p99": 1030.4851626800703
+   },
+   "end_to_end_fps_median": 2.3598182281574887,
+   "stage_median_ms": {
+    "decode": 38.468398000077286,
+    "owlv2": 318.7869084999875,
+    "depth": 36.88070450016312,
+    "rhinovit_crops_and_model": 26.409312999703616,
+    "total": 423.76145250000263
+   },
+   "owlv2_share_of_median": 0.7522791575762439,
+   "gpu_peak_alloc_MB": 1755.25,
+   "gpu_peak_reserved_MB": 2360.0,
+   "device_used_MB_after": 3684.4375,
+   "params": {
+    "owlv2": 154966792,
+    "depth": 24785089,
+    "rhinovit": 22878494
+   },
+   "uses_owlv2": true
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "fine_macroF1": 0.3965507179128758,
+ "fine_acc": 0.45121152586771446,
+ "coarse_balanced_acc": 0.4292237442922375,
+ "coarse_macroF1": 0.46017676258955637,
+ "rhino_recall": 0.0,
+ "rhino_precision": NaN,
+ "unknown_threshold": 0.17403417825698853,
+ "unknown_threshold_source": "close_val, fp32, 5th percentile of correct max-probability",
+ "val_unknown_rate": 0.08055009823182711,
+ "val_cls_loss": 1.828717827796936,
+ "val_pose_loss": 0.0037645226934046533,
+ "best_val_fine_macroF1": 0.3965507179128758
+}

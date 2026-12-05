@@ -1,0 +1,12 @@
+true \ predicted,Rhinoceros,Elephant,Hippopotamus,Buffalo,Zebra,Giraffe,Antelope,Horse,Cattle,Other Animal,Background
+Rhinoceros,57,0,0,0,0,0,0,0,0,0,0
+Elephant,0,63,0,0,0,0,0,0,0,1,0
+Hippopotamus,0,0,61,0,0,0,0,0,0,2,0
+Buffalo,0,0,0,71,1,0,0,0,0,1,1
+Zebra,0,0,0,0,79,0,0,0,0,0,0
+Giraffe,0,0,0,0,0,72,0,0,0,0,0
+Antelope,0,0,0,0,0,0,73,0,0,2,0
+Horse,0,0,0,0,0,0,0,57,0,2,0
+Cattle,0,1,0,1,0,0,0,0,59,3,0
+Other Animal,2,0,8,2,2,7,66,1,20,1943,1
+Background,0,0,3,0,0,0,2,1,0,12,378

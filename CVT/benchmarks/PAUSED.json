@@ -1,0 +1,23 @@
+{
+  "status": "paused",
+  "paused_utc": "2026-12-05T03:49:50.884918+00:00",
+  "reason": "user requested a checkpoint pause",
+  "completed_training": [
+    "experiments/A_baseline/TRAIN_DONE.json",
+    "experiments/B_semantic_supervision/TRAIN_DONE.json",
+    "experiments/C_explicit_fusion/TRAIN_DONE.json",
+    "experiments/D_full_model/TRAIN_DONE.json",
+    "experiments/E_fusion_without_joint_tokens/TRAIN_DONE.json"
+  ],
+  "committed_sustained_result": "benchmarks/video/sustained_D_complete_pipeline_nestler_2_close_rep1.json",
+  "sustained_sha256": "e834ed60db5ad5747f77123a8b115d87d1b11e90a3d30d966c4b440d416b72fc",
+  "raw_trace_sha256": "7f14c28cd70885337e6e8b3349333801e90d0cad78bbcbf4c489a558fac843d9",
+  "seconds": 610.0093790880001,
+  "frames": 22200,
+  "fps": 36.3928830622085,
+  "one_percent_low_fps": 20.836412304312084,
+  "frames_with_pose": 18789,
+  "completed_sequence_cases": [],
+  "next_stage": "video_sequences",
+  "resume_skips_completed_sustained_runs": true
+}

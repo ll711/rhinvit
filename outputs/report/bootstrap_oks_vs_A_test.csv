@@ -1,0 +1,6 @@
+model,mean OKS diff vs A,95% bootstrap CI,instances,instances better / worse
+B  depth-only PE,-0.172,"[-0.2100, -0.1370]",57,5 / 52
+C  2D + fixed-α depth,-0.0015,"[-0.0134, 0.0101]",57,29 / 28
+D  RhinoViT (learnable α),-0.0082,"[-0.0151, -0.0011]",57,19 / 38
+D-ctrl constant depth,-0.0023,"[-0.0090, 0.0056]",57,27 / 30
+D-ctrl shuffled depth,-0.0067,"[-0.0140, -0.0001]",57,23 / 34

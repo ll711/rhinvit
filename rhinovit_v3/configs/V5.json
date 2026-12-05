@@ -1,0 +1,86 @@
+{
+ "canvas": [
+  544,
+  960
+ ],
+ "dim": 256,
+ "num_queries": 100,
+ "dec_layers": 3,
+ "heads": 8,
+ "epochs": 12,
+ "batch_size": 8,
+ "imgs_per_epoch": {
+  "wb": 4500,
+  "ap": 1500
+ },
+ "lr_backbone": 5e-05,
+ "lr": 0.0002,
+ "weight_decay": 0.05,
+ "warmup_iters": 500,
+ "clip": 1.0,
+ "seed": 123,
+ "precision": "amp_fp16",
+ "num_workers": 20,
+ "prefetch_factor": 4,
+ "loss_weights": {
+  "dense_obj": 1.0,
+  "dense_giou": 2.0,
+  "obj": 2.0,
+  "bbox_l1": 5.0,
+  "giou": 2.0,
+  "cls": 1.0,
+  "pose": 0.0
+ },
+ "match_cost": {
+  "obj": 2.0,
+  "bbox_l1": 5.0,
+  "giou": 2.0
+ },
+ "selection": "DA-val class-agnostic AP50:95 (COCO)",
+ "eval_frames": "every 5th annotated frame per WildBox segment (1 frame/s) for DA-val and DA-test; all AP-10K val/test images",
+ "decoder": true,
+ "multiscale": true,
+ "depth": false,
+ "init": "rhinovit",
+ "name": "V5",
+ "role": "V3 + RhinoViT-compatible initialisation (backbone + species head of the deployed RhinoViT E)",
+ "model_info": {
+  "init": "rhinovit",
+  "reused_modules": [
+   "backbone <- RhinoViT deployment deployments/rhinovit_amp/rhinovit_fp32.pth spatial.backbone.* (150 tensors)",
+   "species head <- RhinoViT species_head.* (6 tensors; attn + LayerNorm + Linear)"
+  ],
+  "source_sha256": "92d7262682ec6b20c18486fd1a22f33957eb9d81c070f4df498fad57e978402b",
+  "new_modules": [
+   "feature pyramid",
+   "dense head",
+   "region decoder",
+   "region projection"
+  ],
+  "params": {
+   "backbone": 21665664,
+   "neck": 2315328,
+   "dense": 1192712,
+   "decoder": 3889167,
+   "region_proj": 98688,
+   "species": 10380,
+   "total": 29171939
+  }
+ },
+ "data": {
+  "train": {
+   "wildbox": 15760,
+   "ap10k": 7023
+  },
+  "val": {
+   "wildbox": 693,
+   "ap10k": 995
+  }
+ },
+ "iters_per_epoch": 750,
+ "total_iters": 9000,
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "torch": "2.11.0+cu128",
+ "started": "2026-11-26T19:46:23",
+ "command": "/workspace/rhinovit_v3/rhinovit_v3.py"
+}

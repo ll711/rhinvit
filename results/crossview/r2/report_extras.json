@@ -1,0 +1,1710 @@
+{
+ "main_model_run": "r2_D_s123",
+ "drone_slices": {
+  "matched_crops": 9570,
+  "wildbox_animal_crops": 9570,
+  "box_px_consistency_max_abs_err": 0.0,
+  "slices": {
+   "box_px (sqrt w*h)": {
+    "0-32": {
+     "n_rhino": 2,
+     "n_other": 56,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.011904761904761904,
+       "sd": 0.020619652471058063,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.005952380952380952,
+       "sd": 0.010309826235529031,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     }
+    },
+    "32-64": {
+     "n_rhino": 28,
+     "n_other": 354,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.059523809523809514,
+       "sd": 0.020619652471058063,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.003766478342749529,
+       "sd": 0.0032618659276250047,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.15476190476190474,
+       "sd": 0.12542444943872308,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0009416195856873823,
+       "sd": 0.0016309329638125023,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.047619047619047616,
+       "sd": 0.041239304942116126,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.002824858757062147,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.16666666666666666,
+       "sd": 0.12542444943872308,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.5476190476190476,
+       "sd": 0.041239304942116105,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     }
+    },
+    "64-128": {
+     "n_rhino": 1398,
+     "n_other": 1878,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.32117310443490704,
+       "sd": 0.012202233268406266,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0007099751508697197,
+       "sd": 0.0008133787175995456,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.354554124940391,
+       "sd": 0.05043975240752355,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.00017749378771742992,
+       "sd": 0.00030742825835443333,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.335240820219361,
+       "sd": 0.04814574457491086,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.00035498757543485983,
+       "sd": 0.00030742825835443333,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.40963280877443964,
+       "sd": 0.00976423234594338,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.00017749378771742992,
+       "sd": 0.00030742825835443333,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.8252265140677159,
+       "sd": 0.07551267850879402,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.007632232871849485,
+       "sd": 0.0006148565167088664,
+       "runs": 3
+      }
+     }
+    },
+    "128-256": {
+     "n_rhino": 1819,
+     "n_other": 1961,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.5634964266080265,
+       "sd": 0.03437163063736252,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.00016998130205677376,
+       "sd": 0.0002944162514990443,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.5625801722558182,
+       "sd": 0.06216176376575171,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.5770569910207074,
+       "sd": 0.07932519348489216,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0005099439061703213,
+       "sd": 0.0008832487544971326,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.6283672347443651,
+       "sd": 0.006047278724573946,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.888583470771486,
+       "sd": 0.03928071211130796,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.022097569267380587,
+       "sd": 0.0010615328911097045,
+       "runs": 3
+      }
+     }
+    },
+    "256-inf": {
+     "n_rhino": 1369,
+     "n_other": 705,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.6708059410762113,
+       "sd": 0.010989319791961787,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.6613099586072558,
+       "sd": 0.032751454263413936,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0004728132387706856,
+       "sd": 0.0008189365520420224,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.677136596055515,
+       "sd": 0.023748383063562983,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.6975894813732652,
+       "sd": 0.02807286902932891,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.9457024592159727,
+       "sd": 0.013175309723368557,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     }
+    }
+   },
+   "visibility": {
+    "1.0": {
+     "n_rhino": 4616,
+     "n_other": 4954,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.5186308492201039,
+       "sd": 0.018747618835632508,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0007401426456735298,
+       "sd": 0.0006166835816116054,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.5261409589832466,
+       "sd": 0.043327736856931795,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.00026914278024491994,
+       "sd": 0.00011654224246863661,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.5300404390525707,
+       "sd": 0.05249448307797826,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0005382855604898399,
+       "sd": 0.00042019903097822623,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.5795782784517619,
+       "sd": 0.007817993015534173,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 6.728569506122998e-05,
+       "sd": 0.0001165422424686366,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.8838821490467937,
+       "sd": 0.04189967358763678,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.011640425245592787,
+       "sd": 0.0006488797443811706,
+       "runs": 3
+      }
+     }
+    },
+    "0.75-<1": {
+     "n_rhino": 0,
+     "n_other": 0,
+     "A": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "B": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "C": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "D": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "E": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     }
+    },
+    "0.5-<0.75": {
+     "n_rhino": 0,
+     "n_other": 0,
+     "A": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "B": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "C": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "D": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "E": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     }
+    },
+    "<0.5": {
+     "n_rhino": 0,
+     "n_other": 0,
+     "A": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "B": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "C": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "D": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "E": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     }
+    }
+   },
+   "truncation": {
+    "0": {
+     "n_rhino": 4616,
+     "n_other": 4954,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.5186308492201039,
+       "sd": 0.018747618835632508,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0007401426456735298,
+       "sd": 0.0006166835816116054,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.5261409589832466,
+       "sd": 0.043327736856931795,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.00026914278024491994,
+       "sd": 0.00011654224246863661,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.5300404390525707,
+       "sd": 0.05249448307797826,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0005382855604898399,
+       "sd": 0.00042019903097822623,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.5795782784517619,
+       "sd": 0.007817993015534173,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 6.728569506122998e-05,
+       "sd": 0.0001165422424686366,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.8838821490467937,
+       "sd": 0.04189967358763678,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.011640425245592787,
+       "sd": 0.0006488797443811706,
+       "runs": 3
+      }
+     }
+    },
+    ">0": {
+     "n_rhino": 0,
+     "n_other": 0,
+     "A": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "B": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "C": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "D": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "E": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     }
+    }
+   },
+   "camera elevation (deg)": {
+    "0-30": {
+     "n_rhino": 4327,
+     "n_other": 4627,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.5190663277097295,
+       "sd": 0.018044114902651377,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0007924501116634248,
+       "sd": 0.0006602659311225185,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.5306987135043525,
+       "sd": 0.04721846553368407,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0002881636769685181,
+       "sd": 0.00012477853235133473,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.5328557121947461,
+       "sd": 0.05287470304002117,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0005763273539370362,
+       "sd": 0.00044989539646987957,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.5832370387489408,
+       "sd": 0.005281861094344629,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 7.204091924212953e-05,
+       "sd": 0.00012477853235133473,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.889068638779755,
+       "sd": 0.04014149678574976,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.01246307902888841,
+       "sd": 0.0006947374656719943,
+       "runs": 3
+      }
+     }
+    },
+    "30-50": {
+     "n_rhino": 289,
+     "n_other": 322,
+     "A": {
+      "rhino_recall": {
+       "mean": 0.5121107266435986,
+       "sd": 0.029564026800406686,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": {
+       "mean": 0.45790080738177624,
+       "sd": 0.02355314631679599,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": {
+       "mean": 0.48788927335640137,
+       "sd": 0.062283737024221436,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": {
+       "mean": 0.52479815455594,
+       "sd": 0.0460783952835944,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": {
+       "mean": 0.8062283737024222,
+       "sd": 0.06946318304458382,
+       "runs": 3
+      },
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     }
+    },
+    "50-70": {
+     "n_rhino": 0,
+     "n_other": 5,
+     "A": {
+      "rhino_recall": null,
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "B": {
+      "rhino_recall": null,
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "C": {
+      "rhino_recall": null,
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "D": {
+      "rhino_recall": null,
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     },
+     "E": {
+      "rhino_recall": null,
+      "other_as_rhino": {
+       "mean": 0.0,
+       "sd": 0.0,
+       "runs": 3
+      }
+     }
+    },
+    "70-90": {
+     "n_rhino": 0,
+     "n_other": 0,
+     "A": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "B": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "C": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "D": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     },
+     "E": {
+      "rhino_recall": null,
+      "other_as_rhino": null
+     }
+    }
+   }
+  },
+  "per_video_main_run": {
+   "DJI_0143": {
+    "species": [
+     "grevys_zebra"
+    ],
+    "n_animal": 350,
+    "pred_rhino_rate_animals": 0.0,
+    "fine_correct_animals": 0.8228571428571428,
+    "n_background": 70,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20230607092100_0001_V": {
+    "species": [
+     "plains_zebra"
+    ],
+    "n_animal": 458,
+    "pred_rhino_rate_animals": 0.0,
+    "fine_correct_animals": 1.0,
+    "n_background": 229,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20240119151048_0001_V": {
+    "species": [
+     "elephant"
+    ],
+    "n_animal": 21,
+    "pred_rhino_rate_animals": 0.0,
+    "fine_correct_animals": 0.5238095238095238,
+    "n_background": 21,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20240624151828_0003_V": {
+    "species": [
+     "gazelle"
+    ],
+    "n_animal": 1616,
+    "pred_rhino_rate_animals": 0.0006188118811881188,
+    "fine_correct_animals": 0.7153465346534653,
+    "n_background": 229,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250128082221_0004_V": {
+    "species": [
+     "giraffe"
+    ],
+    "n_animal": 11,
+    "pred_rhino_rate_animals": 0.0,
+    "fine_correct_animals": 1.0,
+    "n_background": 11,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250217155025_0002_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 355,
+    "pred_rhino_rate_animals": 0.7323943661971831,
+    "fine_correct_animals": 0.7943661971830986,
+    "n_background": 179,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250218113812_0013_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 180,
+    "pred_rhino_rate_animals": 0.9722222222222222,
+    "fine_correct_animals": 0.9888888888888889,
+    "n_background": 180,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250218123544_0017_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 180,
+    "pred_rhino_rate_animals": 0.55,
+    "fine_correct_animals": 0.6333333333333333,
+    "n_background": 180,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250218175311_0031_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 830,
+    "pred_rhino_rate_animals": 0.38433734939759034,
+    "fine_correct_animals": 0.5626506024096386,
+    "n_background": 166,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250218175613_0032_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 640,
+    "pred_rhino_rate_animals": 0.4796875,
+    "fine_correct_animals": 0.7015625,
+    "n_background": 128,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250218175916_0033_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 185,
+    "pred_rhino_rate_animals": 0.6324324324324324,
+    "fine_correct_animals": 0.827027027027027,
+    "n_background": 37,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250218180030_0034_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 746,
+    "pred_rhino_rate_animals": 0.6179624664879356,
+    "fine_correct_animals": 0.7962466487935657,
+    "n_background": 169,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250224155903_0001_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 285,
+    "pred_rhino_rate_animals": 0.6877192982456141,
+    "fine_correct_animals": 0.7964912280701755,
+    "n_background": 144,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250225095936_0004_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 240,
+    "pred_rhino_rate_animals": 0.625,
+    "fine_correct_animals": 0.8,
+    "n_background": 80,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250225100239_0005_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 138,
+    "pred_rhino_rate_animals": 0.2826086956521739,
+    "fine_correct_animals": 0.35507246376811596,
+    "n_background": 46,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250225165243_0018_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 157,
+    "pred_rhino_rate_animals": 0.6242038216560509,
+    "fine_correct_animals": 0.7261146496815286,
+    "n_background": 157,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250228114837_0003_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 40,
+    "pred_rhino_rate_animals": 0.45,
+    "fine_correct_animals": 0.675,
+    "n_background": 40,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250303174548_0001_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 67,
+    "pred_rhino_rate_animals": 1.0,
+    "fine_correct_animals": 1.0,
+    "n_background": 67,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250304161638_0001_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 198,
+    "pred_rhino_rate_animals": 0.7474747474747475,
+    "fine_correct_animals": 0.8333333333333334,
+    "n_background": 76,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250304161940_0002_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 216,
+    "pred_rhino_rate_animals": 0.7777777777777778,
+    "fine_correct_animals": 0.8148148148148148,
+    "n_background": 73,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250304162356_0004_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 21,
+    "pred_rhino_rate_animals": 1.0,
+    "fine_correct_animals": 1.0,
+    "n_background": 7,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250305152334_0023_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 36,
+    "pred_rhino_rate_animals": 0.16666666666666666,
+    "fine_correct_animals": 0.19444444444444445,
+    "n_background": 18,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250305152636_0024_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 55,
+    "pred_rhino_rate_animals": 0.5272727272727272,
+    "fine_correct_animals": 0.6363636363636364,
+    "n_background": 29,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250312171212_0026_D": {
+    "species": [
+     "rhino"
+    ],
+    "n_animal": 47,
+    "pred_rhino_rate_animals": 0.8297872340425532,
+    "fine_correct_animals": 0.851063829787234,
+    "n_background": 47,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250802120510_0002_V": {
+    "species": [
+     "plains_zebra"
+    ],
+    "n_animal": 371,
+    "pred_rhino_rate_animals": 0.0,
+    "fine_correct_animals": 0.9460916442048517,
+    "n_background": 70,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20250802125512_0006_V": {
+    "species": [
+     "plains_zebra"
+    ],
+    "n_animal": 437,
+    "pred_rhino_rate_animals": 0.0,
+    "fine_correct_animals": 1.0,
+    "n_background": 74,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20260227083814_0001_V": {
+    "species": [
+     "elephant"
+    ],
+    "n_animal": 824,
+    "pred_rhino_rate_animals": 0.0,
+    "fine_correct_animals": 0.8143203883495146,
+    "n_background": 78,
+    "background_as_rhino": 0.0
+   },
+   "DJI_20260227084135_0002_V": {
+    "species": [
+     "elephant"
+    ],
+    "n_animal": 866,
+    "pred_rhino_rate_animals": 0.0,
+    "fine_correct_animals": 0.8545034642032333,
+    "n_background": 103,
+    "background_as_rhino": 0.0
+   }
+  }
+ },
+ "bootstrap_close_test": {
+  "clusters": 1998,
+  "cluster_key": "group",
+  "n_boot": 2000,
+  "main_run": {
+   "coarse_balanced_accuracy": {
+    "point": 0.9823125397481155,
+    "ci95": [
+     0.9690937196365484,
+     0.9925768527806005
+    ]
+   },
+   "rhino_recall": {
+    "point": 0.9824561403508771,
+    "ci95": [
+     0.9444444444444444,
+     1.0
+    ]
+   },
+   "rhino_precision": {
+    "point": 0.9824561403508771,
+    "ci95": [
+     0.9423007246376811,
+     1.0
+    ]
+   },
+   "other_animal_as_rhino": {
+    "point": 0.0003843197540353574,
+    "ci95": [
+     0.0,
+     0.0011765052310676919
+    ]
+   },
+   "background_as_rhino": {
+    "point": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "diff_vs_A_seed_mean": {
+   "B": {
+    "coarse_balanced_accuracy": {
+     "point": 0.00374615844834425,
+     "ci95": [
+      -0.0006365563171800342,
+      0.010187201366992074
+     ]
+    },
+    "rhino_recall": {
+     "point": 0.011695906432748648,
+     "ci95": [
+      0.0,
+      0.030303030303030276
+     ]
+    },
+    "rhino_precision": {
+     "point": 0.00023249948771297824,
+     "ci95": [
+      0.0,
+      0.001124783388186204
+     ]
+    },
+    "other_animal_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "background_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "C": {
+    "coarse_balanced_accuracy": {
+     "point": 0.008605922487956441,
+     "ci95": [
+      0.00010130015930177325,
+      0.019748147229548846
+     ]
+    },
+    "rhino_recall": {
+     "point": 0.029239766081871288,
+     "ci95": [
+      0.005555555555555536,
+      0.061728395061728336
+     ]
+    },
+    "rhino_precision": {
+     "point": 0.0005495800679515828,
+     "ci95": [
+      0.0,
+      0.002311638849207277
+     ]
+    },
+    "other_animal_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "background_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "D": {
+    "coarse_balanced_accuracy": {
+     "point": 0.008404704569597854,
+     "ci95": [
+      2.2848471113029466e-05,
+      0.019461256395668494
+     ]
+    },
+    "rhino_recall": {
+     "point": 0.029239766081871288,
+     "ci95": [
+      0.005555555555555536,
+      0.061728395061728336
+     ]
+    },
+    "rhino_precision": {
+     "point": 0.0005495800679515828,
+     "ci95": [
+      0.0,
+      0.002311638849207277
+     ]
+    },
+    "other_animal_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "background_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "E": {
+    "coarse_balanced_accuracy": {
+     "point": 0.0005814626888834828,
+     "ci95": [
+      -0.007064394323071971,
+      0.009354887965847668
+     ]
+    },
+    "rhino_recall": {
+     "point": 0.023391812865497075,
+     "ci95": [
+      0.00520833333333337,
+      0.04583692528735625
+     ]
+    },
+    "rhino_precision": {
+     "point": -0.016504000210428083,
+     "ci95": [
+      -0.047503691191191175,
+      0.0006998984025813795
+     ]
+    },
+    "other_animal_as_rhino": {
+     "point": 0.00038431975403535726,
+     "ci95": [
+      0.0,
+      0.0010400517464319327
+     ]
+    },
+    "background_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ },
+ "bootstrap_drone_test": {
+  "clusters": 28,
+  "cluster_key": "video",
+  "n_boot": 2000,
+  "main_run": {
+   "coarse_balanced_accuracy": {
+    "point": 0.8507157124740917,
+    "ci95": [
+     0.8226430215356821,
+     0.8883568061508137
+    ]
+   },
+   "rhino_recall": {
+    "point": 0.5886048526863085,
+    "ci95": [
+     0.5077686994527029,
+     0.6951747404739381
+    ]
+   },
+   "rhino_precision": {
+    "point": 0.9996320824135394,
+    "ci95": [
+     0.9984395484012638,
+     1.0
+    ]
+   },
+   "other_animal_as_rhino": {
+    "point": 0.00020185708518368994,
+    "ci95": [
+     0.0,
+     0.00045341963931945414
+    ]
+   },
+   "background_as_rhino": {
+    "point": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "diff_vs_A_seed_mean": {
+   "B": {
+    "coarse_balanced_accuracy": {
+     "point": 0.003767022440358425,
+     "ci95": [
+      -0.005039032483823322,
+      0.009486305280267032
+     ]
+    },
+    "rhino_recall": {
+     "point": 0.007510109763142703,
+     "ci95": [
+      -0.018206303063861222,
+      0.024950282460907396
+     ]
+    },
+    "rhino_precision": {
+     "point": 0.001012113644452306,
+     "ci95": [
+      -0.0001989703425825079,
+      0.003943769873431493
+     ]
+    },
+    "other_animal_as_rhino": {
+     "point": -0.00047099986542860985,
+     "ci95": [
+      -0.0009703563410188018,
+      0.00015628728148227528
+     ]
+    },
+    "background_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "C": {
+    "coarse_balanced_accuracy": {
+     "point": 0.0039382980704282256,
+     "ci95": [
+      -0.003192701283410157,
+      0.009785086154365193
+     ]
+    },
+    "rhino_recall": {
+     "point": 0.01140958983246676,
+     "ci95": [
+      -0.009107131167687549,
+      0.028713812604061816
+     ]
+    },
+    "rhino_precision": {
+     "point": 0.0005018038827975246,
+     "ci95": [
+      -0.0006071035179265466,
+      0.002268899378157499
+     ]
+    },
+    "other_animal_as_rhino": {
+     "point": -0.0002018570851836899,
+     "ci95": [
+      -0.0006864426402137848,
+      0.0003861880038772799
+     ]
+    },
+    "background_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "D": {
+    "coarse_balanced_accuracy": {
+     "point": 0.02314722558399218,
+     "ci95": [
+      0.010125453601753672,
+      0.034304239372952246
+     ]
+    },
+    "rhino_recall": {
+     "point": 0.06094742923165797,
+     "ci95": [
+      0.023521033453481097,
+      0.09374741322352025
+     ]
+    },
+    "rhino_precision": {
+     "point": 0.001428057309115105,
+     "ci95": [
+      0.0,
+      0.004935483948810156
+     ]
+    },
+    "other_animal_as_rhino": {
+     "point": -0.0006728569506122998,
+     "ci95": [
+      -0.001220690207560612,
+      0.0
+     ]
+    },
+    "background_as_rhino": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "E": {
+    "coarse_balanced_accuracy": {
+     "point": 0.12476593230848476,
+     "ci95": [
+      0.09195021996331347,
+      0.14844215197728064
+     ]
+    },
+    "rhino_recall": {
+     "point": 0.3652512998266898,
+     "ci95": [
+      0.27459006886814197,
+      0.434585076082151
+     ]
+    },
+    "rhino_precision": {
+     "point": -0.012500444132434119,
+     "ci95": [
+      -0.04651344783147193,
+      0.002396633354387411
+     ]
+    },
+    "other_animal_as_rhino": {
+     "point": 0.010900282599919257,
+     "ci95": [
+      -0.0012584013407835341,
+      0.02985340846123914
+     ]
+    },
+    "background_as_rhino": {
+     "point": 0.00012309207287050715,
+     "ci95": [
+      0.0,
+      0.00038182512409316535
+     ]
+    }
+   }
+  }
+ },
+ "close_test_near_duplicate_sensitivity": {
+  "test_groups_excluded": 24,
+  "test_crops_excluded": 30,
+  "per_letter": {
+   "A": {
+    "coarse_balanced_accuracy": {
+     "all": 0.9735749464837751,
+     "excluding_near_dups": 0.9732110373431647
+    },
+    "rhino_recall": {
+     "all": 0.9473684210526315,
+     "excluding_near_dups": 0.9464285714285713
+    },
+    "rhino_precision": {
+     "all": 0.981802132546919,
+     "excluding_near_dups": 0.9814645231311898
+    },
+    "other_animal_as_rhino": {
+     "all": 0.0003843197540353575,
+     "excluding_near_dups": 0.0003883495145631068
+    }
+   },
+   "B": {
+    "coarse_balanced_accuracy": {
+     "all": 0.9773211049321193,
+     "excluding_near_dups": 0.9770267332533855
+    },
+    "rhino_recall": {
+     "all": 0.9590643274853802,
+     "excluding_near_dups": 0.9583333333333334
+    },
+    "rhino_precision": {
+     "all": 0.9820346320346319,
+     "excluding_near_dups": 0.981705948372615
+    },
+    "other_animal_as_rhino": {
+     "all": 0.0003843197540353575,
+     "excluding_near_dups": 0.0003883495145631068
+    }
+   },
+   "C": {
+    "coarse_balanced_accuracy": {
+     "all": 0.9821808689717315,
+     "excluding_near_dups": 0.9819835989526985
+    },
+    "rhino_recall": {
+     "all": 0.9766081871345028,
+     "excluding_near_dups": 0.9761904761904762
+    },
+    "rhino_precision": {
+     "all": 0.9823517126148705,
+     "excluding_near_dups": 0.9820346320346319
+    },
+    "other_animal_as_rhino": {
+     "all": 0.0003843197540353575,
+     "excluding_near_dups": 0.0003883495145631068
+    }
+   },
+   "D": {
+    "coarse_balanced_accuracy": {
+     "all": 0.9819796510533729,
+     "excluding_near_dups": 0.9817848244549738
+    },
+    "rhino_recall": {
+     "all": 0.9766081871345028,
+     "excluding_near_dups": 0.9761904761904762
+    },
+    "rhino_precision": {
+     "all": 0.9823517126148705,
+     "excluding_near_dups": 0.9820346320346319
+    },
+    "other_animal_as_rhino": {
+     "all": 0.0003843197540353575,
+     "excluding_near_dups": 0.0003883495145631068
+    }
+   },
+   "E": {
+    "coarse_balanced_accuracy": {
+     "all": 0.9741564091726586,
+     "excluding_near_dups": 0.9738985733764207
+    },
+    "rhino_recall": {
+     "all": 0.9707602339181286,
+     "excluding_near_dups": 0.9702380952380952
+    },
+    "rhino_precision": {
+     "all": 0.9652981323364909,
+     "excluding_near_dups": 0.9646850276160621
+    },
+    "other_animal_as_rhino": {
+     "all": 0.0007686395080707147,
+     "excluding_near_dups": 0.0007766990291262136
+    }
+   }
+  }
+ },
+ "failures_close_test": {
+  "rhino_missed": {
+   "n": 1,
+   "shown": 1,
+   "examples": [
+    {
+     "group": "ap10k/img50887",
+     "file_path": null,
+     "gt": "Rhinoceros",
+     "pred": "Rhinoceros",
+     "p_max": 0.335,
+     "box_px": 401.7
+    }
+   ]
+  },
+  "false_rhino_other_animal": {
+   "n": 1,
+   "shown": 1,
+   "examples": [
+    {
+     "group": "ap10k/img1780",
+     "file_path": null,
+     "gt": "Other Animal",
+     "pred": "Rhinoceros",
+     "p_max": 0.8,
+     "box_px": 207.6
+    }
+   ]
+  },
+  "false_rhino_background": {
+   "n": 0,
+   "shown": 0,
+   "examples": []
+  }
+ },
+ "failures_drone_test": {
+  "rhino_missed": {
+   "n": 1899,
+   "shown": 16,
+   "examples": [
+    {
+     "group": "wildbox/DJI_20250218123544_0017_D",
+     "file_path": "rhin2/DJI_20250218123544_0017_D/seg9/frame_009721.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.76,
+     "box_px": 233.5
+    },
+    {
+     "group": "wildbox/DJI_20250218175311_0031_D",
+     "file_path": "rhin2/DJI_20250218175311_0031_D/seg5/frame_005761.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.422,
+     "box_px": 102.3
+    },
+    {
+     "group": "wildbox/DJI_20250218180030_0034_D",
+     "file_path": "rhin2/DJI_20250218180030_0034_D/seg3/frame_003541.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.545,
+     "box_px": 114.5
+    },
+    {
+     "group": "wildbox/DJI_20250218175613_0032_D",
+     "file_path": "rhin2/DJI_20250218175613_0032_D/seg4/frame_003601.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Rhinoceros",
+     "p_max": 0.399,
+     "box_px": 149.4
+    },
+    {
+     "group": "wildbox/DJI_20250218175613_0032_D",
+     "file_path": "rhin2/DJI_20250218175613_0032_D/seg1/frame_000721.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.307,
+     "box_px": 171.4
+    },
+    {
+     "group": "wildbox/DJI_20250218123544_0017_D",
+     "file_path": "rhin2/DJI_20250218123544_0017_D/seg6/frame_006721.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.4,
+     "box_px": 318.1
+    },
+    {
+     "group": "wildbox/DJI_20250225100239_0005_D",
+     "file_path": "rhin1/DJI_20250225100239_0005_D/seg1/frame_005519.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Rhinoceros",
+     "p_max": 0.361,
+     "box_px": 369.2
+    },
+    {
+     "group": "wildbox/DJI_20250218175311_0031_D",
+     "file_path": "rhin2/DJI_20250218175311_0031_D/seg4/frame_004561.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Rhinoceros",
+     "p_max": 0.382,
+     "box_px": 66.2
+    },
+    {
+     "group": "wildbox/DJI_20250218123544_0017_D",
+     "file_path": "rhin2/DJI_20250218123544_0017_D/seg6/frame_006601.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.637,
+     "box_px": 277.6
+    },
+    {
+     "group": "wildbox/DJI_20250224155903_0001_D",
+     "file_path": "rhin2/DJI_20250224155903_0001_D/seg5/frame_006958.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.662,
+     "box_px": 242.0
+    },
+    {
+     "group": "wildbox/DJI_20250225100239_0005_D",
+     "file_path": "rhin1/DJI_20250225100239_0005_D/seg2/frame_007079.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.773,
+     "box_px": 213.4
+    },
+    {
+     "group": "wildbox/DJI_20250218123544_0017_D",
+     "file_path": "rhin2/DJI_20250218123544_0017_D/seg5/frame_004801.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.403,
+     "box_px": 374.7
+    },
+    {
+     "group": "wildbox/DJI_20250225095936_0004_D",
+     "file_path": "rhin1/DJI_20250225095936_0004_D/seg1/frame_001021.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.5,
+     "box_px": 107.9
+    },
+    {
+     "group": "wildbox/DJI_20250218175311_0031_D",
+     "file_path": "rhin2/DJI_20250218175311_0031_D/seg2/frame_002161.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Rhinoceros",
+     "p_max": 0.357,
+     "box_px": 115.9
+    },
+    {
+     "group": "wildbox/DJI_20250305152334_0023_D",
+     "file_path": "rhin1/DJI_20250305152334_0023_D/seg1/frame_001021.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Other Animal",
+     "p_max": 0.866,
+     "box_px": 129.4
+    },
+    {
+     "group": "wildbox/DJI_20250218175311_0031_D",
+     "file_path": "rhin2/DJI_20250218175311_0031_D/seg2/frame_001501.jpg",
+     "gt": "Rhinoceros",
+     "pred": "Rhinoceros",
+     "p_max": 0.396,
+     "box_px": 76.8
+    }
+   ]
+  },
+  "false_rhino_other_animal": {
+   "n": 1,
+   "shown": 1,
+   "examples": [
+    {
+     "group": "wildbox/DJI_20240624151828_0003_V",
+     "file_path": "gaze1/DJI_20240624151828_0003_V/seg10/frame_005401.jpg",
+     "gt": "Antelope",
+     "pred": "Rhinoceros",
+     "p_max": 0.503,
+     "box_px": 75.7
+    }
+   ]
+  },
+  "false_rhino_background": {
+   "n": 0,
+   "shown": 0,
+   "examples": []
+  }
+ }
+}

@@ -1,0 +1,462 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "parameters": {
+    "encoder.conv": 1792,
+    "encoder.rgb": 256,
+    "encoder.gate": 8256,
+    "encoder.cross": 16640,
+    "encoder.cross_norm": 128,
+    "encoder.blocks": 99968,
+    "encoder.out_norm": 128,
+    "encoder.readout": 24960,
+    "encoder.queries": 320,
+    "neck": 2315328,
+    "dense": 1192712,
+    "decoder": 3889167,
+    "region_proj": 98688,
+    "species": 10380,
+    "pose_head": 2626833,
+    "total": 10285556
+  },
+  "initialisation": {
+    "detection": {
+      "path": "rhinovit_v3/checkpoints/V5/best.pth",
+      "sha256": "85ad313a2d99bcc2cf3d60f8bc8344f99018e668a73b2c1c16a1aa5bbec1e3f9",
+      "tensors": {
+        "neck": 28,
+        "dense": 13,
+        "decoder": 103,
+        "region_proj": 2,
+        "species": 6
+      }
+    },
+    "pose": {
+      "path": "checkpoints/rhinovit/seed123/best.pth",
+      "sha256": "90ffa408b364b19a772a9ad6f29d99dab9e879eef425c1155bbad0b48d496543",
+      "tensors": {
+        "pose_head": 14
+      }
+    }
+  },
+  "preflight_data": {
+    "ap_train": 7023,
+    "wb_train": 15760,
+    "pose_train": 179
+  },
+  "total_memory_mib": 16275.4375,
+  "master_dtype": "torch.float32",
+  "checks": [
+    {
+      "canvas": [
+        544,
+        960
+      ],
+      "batch": 1,
+      "status": "ok",
+      "det_loss": 20.695220947265625,
+      "pose_loss": 0.0023620515130460262,
+      "det_fwd_backward_s": 20.550092060999987,
+      "det_fwd_s": 0.286984122666676,
+      "peak_train_allocated_mib": 714.970703125,
+      "peak_train_reserved_mib": 864.0,
+      "grad_norms": {
+        "conv": 9.565274238586426,
+        "rgb": 4.333898067474365,
+        "gate": 5.137235641479492,
+        "cross": 0.002238019136711955,
+        "cross_norm": 0.00016817721188999712,
+        "joint": 45.427467346191406,
+        "readout": 43.27729034423828,
+        "neck": 69.86572265625,
+        "dense": 73.73171997070312,
+        "decoder": 47.05388259887695,
+        "region_proj": 17.168764114379883,
+        "species": 31.492816925048828,
+        "pose_head": 0.01800917461514473,
+        "Head structure": 0.00012249477731529623,
+        "Feeding": 0.00012340699322521687,
+        "Body posture": 0.00012388674076646566,
+        "Environment": 0.00012219503696542233,
+        "Appearance": 0.0001256535033462569
+      },
+      "ops": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention"
+      ],
+      "det_shapes": {
+        "shape_image": [
+          1,
+          130560,
+          64
+        ],
+        "shape_joint": [
+          1,
+          130565,
+          64
+        ],
+        "shape_fmap": [
+          1,
+          64,
+          272,
+          480
+        ],
+        "shape_task": [
+          1,
+          2040,
+          384
+        ]
+      },
+      "pose_shapes": {
+        "shape_image": [
+          1,
+          12544,
+          64
+        ],
+        "shape_joint": [
+          1,
+          12549,
+          64
+        ],
+        "shape_fmap": [
+          1,
+          64,
+          112,
+          112
+        ],
+        "shape_task": [
+          1,
+          196,
+          384
+        ]
+      },
+      "pose_output": [
+        1,
+        17,
+        56,
+        56
+      ],
+      "det_dtypes": {
+        "input": "torch.float32",
+        "conv": "torch.bfloat16",
+        "rgb": "torch.bfloat16",
+        "gate": "torch.bfloat16",
+        "joint": "torch.float32",
+        "task_tokens": "torch.bfloat16"
+      },
+      "pose_gate_mean_absolute_delta": 0.08569346368312836,
+      "attention_normalisation_error": 5.960464477539063e-08,
+      "first_pose_token_cosine": [
+        [
+          1.0000001192092896,
+          0.9905012845993042,
+          0.9927470088005066,
+          0.989933967590332,
+          0.9926005005836487
+        ],
+        [
+          0.9905012845993042,
+          1.0000001192092896,
+          0.9921327829360962,
+          0.9927128553390503,
+          0.9931178689002991
+        ],
+        [
+          0.9927470088005066,
+          0.9921327829360962,
+          1.0,
+          0.9930000901222229,
+          0.9927148222923279
+        ],
+        [
+          0.989933967590332,
+          0.9927128553390503,
+          0.9930000901222229,
+          0.9999999403953552,
+          0.992408037185669
+        ],
+        [
+          0.9926005005836487,
+          0.9931178689002991,
+          0.9927148222923279,
+          0.992408037185669,
+          0.9999999403953552
+        ]
+      ]
+    },
+    {
+      "canvas": [
+        544,
+        960
+      ],
+      "batch": 2,
+      "status": "ok",
+      "det_loss": 23.827810287475586,
+      "pose_loss": 0.0023620515130460262,
+      "det_fwd_backward_s": 3.025857406,
+      "det_fwd_s": 0.5590723483333212,
+      "peak_train_allocated_mib": 1343.4091796875,
+      "peak_train_reserved_mib": 1526.0,
+      "grad_norms": {
+        "conv": 4.229762077331543,
+        "rgb": 2.2250754833221436,
+        "gate": 2.0210399627685547,
+        "cross": 0.0012036544503644109,
+        "cross_norm": 8.579090354032815e-05,
+        "joint": 26.245838165283203,
+        "readout": 23.547616958618164,
+        "neck": 41.39393615722656,
+        "dense": 44.44845962524414,
+        "decoder": 25.680706024169922,
+        "region_proj": 9.419618606567383,
+        "species": 21.98287582397461,
+        "pose_head": 0.01800917461514473,
+        "Head structure": 6.790479528717697e-05,
+        "Feeding": 6.842803122708574e-05,
+        "Body posture": 6.85406630509533e-05,
+        "Environment": 6.751880573574454e-05,
+        "Appearance": 6.951476098038256e-05
+      }
+    },
+    {
+      "canvas": [
+        544,
+        960
+      ],
+      "batch": 4,
+      "status": "ok",
+      "det_loss": 23.533309936523438,
+      "pose_loss": 0.0023620515130460262,
+      "det_fwd_backward_s": 5.704969769000002,
+      "det_fwd_s": 1.0963999396666584,
+      "peak_train_allocated_mib": 2602.21728515625,
+      "peak_train_reserved_mib": 2944.0,
+      "grad_norms": {
+        "conv": 2.9089109897613525,
+        "rgb": 1.7893719673156738,
+        "gate": 1.3476639986038208,
+        "cross": 0.0010589529993012547,
+        "cross_norm": 7.11686079739593e-05,
+        "joint": 23.232248306274414,
+        "readout": 19.789457321166992,
+        "neck": 35.12417984008789,
+        "dense": 32.121524810791016,
+        "decoder": 17.971492767333984,
+        "region_proj": 9.994784355163574,
+        "species": 21.716938018798828,
+        "pose_head": 0.01800917461514473,
+        "Head structure": 6.005980321788229e-05,
+        "Feeding": 6.037779894541018e-05,
+        "Body posture": 6.118311284808442e-05,
+        "Environment": 5.963184230495244e-05,
+        "Appearance": 6.160148041089997e-05
+      }
+    },
+    {
+      "canvas": [
+        224,
+        384
+      ],
+      "batch": 1,
+      "status": "ok",
+      "det_loss": 23.77268409729004,
+      "pose_loss": 0.0023620515130460262,
+      "det_fwd_backward_s": 0.2965303309999854,
+      "det_fwd_s": 0.01865502433332722,
+      "peak_train_allocated_mib": 235.818359375,
+      "peak_train_reserved_mib": 336.0,
+      "grad_norms": {
+        "conv": 10.449475288391113,
+        "rgb": 4.152331352233887,
+        "gate": 5.939523220062256,
+        "cross": 0.010676058940589428,
+        "cross_norm": 0.0007343022734858096,
+        "joint": 43.58719253540039,
+        "readout": 45.51853561401367,
+        "neck": 62.520389556884766,
+        "dense": 10.155562400817871,
+        "decoder": 69.8310546875,
+        "region_proj": 15.519977569580078,
+        "species": 29.55214500427246,
+        "pose_head": 0.01800917461514473,
+        "Head structure": 0.0005640535964630544,
+        "Feeding": 0.0005657141446135938,
+        "Body posture": 0.0005634634871967137,
+        "Environment": 0.0005657803267240524,
+        "Appearance": 0.0005692830891348422
+      },
+      "ops": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention"
+      ],
+      "det_shapes": {
+        "shape_image": [
+          1,
+          21504,
+          64
+        ],
+        "shape_joint": [
+          1,
+          21509,
+          64
+        ],
+        "shape_fmap": [
+          1,
+          64,
+          112,
+          192
+        ],
+        "shape_task": [
+          1,
+          336,
+          384
+        ]
+      },
+      "pose_shapes": {
+        "shape_image": [
+          1,
+          12544,
+          64
+        ],
+        "shape_joint": [
+          1,
+          12549,
+          64
+        ],
+        "shape_fmap": [
+          1,
+          64,
+          112,
+          112
+        ],
+        "shape_task": [
+          1,
+          196,
+          384
+        ]
+      },
+      "pose_output": [
+        1,
+        17,
+        56,
+        56
+      ],
+      "det_dtypes": {
+        "input": "torch.float32",
+        "conv": "torch.bfloat16",
+        "rgb": "torch.bfloat16",
+        "gate": "torch.bfloat16",
+        "joint": "torch.float32",
+        "task_tokens": "torch.bfloat16"
+      },
+      "pose_gate_mean_absolute_delta": 0.08569346368312836,
+      "attention_normalisation_error": 5.960464477539063e-08,
+      "first_pose_token_cosine": [
+        [
+          1.0000001192092896,
+          0.9905012845993042,
+          0.9927470088005066,
+          0.989933967590332,
+          0.9926005005836487
+        ],
+        [
+          0.9905012845993042,
+          1.0000001192092896,
+          0.9921327829360962,
+          0.9927128553390503,
+          0.9931178689002991
+        ],
+        [
+          0.9927470088005066,
+          0.9921327829360962,
+          1.0,
+          0.9930000901222229,
+          0.9927148222923279
+        ],
+        [
+          0.989933967590332,
+          0.9927128553390503,
+          0.9930000901222229,
+          0.9999999403953552,
+          0.992408037185669
+        ],
+        [
+          0.9926005005836487,
+          0.9931178689002991,
+          0.9927148222923279,
+          0.992408037185669,
+          0.9999999403953552
+        ]
+      ]
+    },
+    {
+      "canvas": [
+        224,
+        384
+      ],
+      "batch": 2,
+      "status": "ok",
+      "det_loss": 24.990131378173828,
+      "pose_loss": 0.0023620515130460262,
+      "det_fwd_backward_s": 0.3230151489999571,
+      "det_fwd_s": 0.025605975333329905,
+      "peak_train_allocated_mib": 299.17822265625,
+      "peak_train_reserved_mib": 418.0,
+      "grad_norms": {
+        "conv": 4.166326522827148,
+        "rgb": 1.8922168016433716,
+        "gate": 2.299651861190796,
+        "cross": 0.005670076236128807,
+        "cross_norm": 0.0004403446801006794,
+        "joint": 23.5279483795166,
+        "readout": 24.980365753173828,
+        "neck": 33.75954055786133,
+        "dense": 7.5683088302612305,
+        "decoder": 31.597875595092773,
+        "region_proj": 9.549208641052246,
+        "species": 22.222124099731445,
+        "pose_head": 0.01800917461514473,
+        "Head structure": 0.00032175719388760626,
+        "Feeding": 0.00031883144401945174,
+        "Body posture": 0.0003206553519703448,
+        "Environment": 0.0003170044219586998,
+        "Appearance": 0.00032063978142105043
+      }
+    },
+    {
+      "canvas": [
+        224,
+        384
+      ],
+      "batch": 4,
+      "status": "ok",
+      "det_loss": 22.30504608154297,
+      "pose_loss": 0.0023620515130460262,
+      "det_fwd_backward_s": 0.6145892979999985,
+      "det_fwd_s": 0.042632181333336426,
+      "peak_train_allocated_mib": 505.83984375,
+      "peak_train_reserved_mib": 656.0,
+      "grad_norms": {
+        "conv": 2.8276426792144775,
+        "rgb": 1.544561505317688,
+        "gate": 1.7245453596115112,
+        "cross": 0.005124039016664028,
+        "cross_norm": 0.0004100181977264583,
+        "joint": 20.870906829833984,
+        "readout": 20.912534713745117,
+        "neck": 26.71979331970215,
+        "dense": 7.462272644042969,
+        "decoder": 17.087230682373047,
+        "region_proj": 9.660618782043457,
+        "species": 21.273202896118164,
+        "pose_head": 0.01800917461514473,
+        "Head structure": 0.00029573545907624066,
+        "Feeding": 0.0002957653487101197,
+        "Body posture": 0.00029826140962541103,
+        "Environment": 0.00029239716241136193,
+        "Appearance": 0.000296361482469365
+      }
+    }
+  ]
+}

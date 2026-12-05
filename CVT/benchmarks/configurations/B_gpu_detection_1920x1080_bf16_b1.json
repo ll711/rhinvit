@@ -1,0 +1,25 @@
+{
+  "status": "runtime_budget",
+  "trial_ms": [
+    4461.091457605362,
+    4447.77613401413,
+    4443.718067824841
+  ],
+  "projected_one_repeat_s": 1556.7216469049454,
+  "allocated_mib": 1155.5771484375,
+  "reserved_mib": 1718.0,
+  "error": "Exact input exceeded the predeclared high-resolution per-config runtime cap",
+  "model": "B",
+  "mode": "gpu_detection",
+  "height": 1080,
+  "width": 1920,
+  "precision": "bf16",
+  "batch": 1,
+  "params": 10288861,
+  "encoder_params": 155753,
+  "trainable_params": 10288861,
+  "start_unix": 1796478084.8785086,
+  "spatial_tokens": 518400,
+  "end_unix": 1796478107.2802417,
+  "checkpoint_sha256": "576d81a9c5304364d6e5e98e6d55af05bf45966858a22af5370c736ccdac8fdb"
+}

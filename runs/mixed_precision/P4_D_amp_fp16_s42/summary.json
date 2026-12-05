@@ -1,0 +1,60 @@
+{
+ "run_id": "P4_D_amp_fp16_s42",
+ "experiment": "P4",
+ "model": "D",
+ "precision": "amp_fp16",
+ "seed": 42,
+ "protocol_identical_to_round2": true,
+ "best_epoch": 7,
+ "best_phase": "unfrozen",
+ "best_val_fine_macroF1": 0.9517525796878736,
+ "val_at_best": {
+  "fine_macroF1": 0.9517525796878736,
+  "fine_acc": 0.9803536345776032,
+  "coarse_balanced_acc": 0.9830953055473817,
+  "coarse_macroF1": 0.9880082062737957,
+  "rhino_recall": 0.9615384615384616,
+  "rhino_precision": 1.0,
+  "unknown_threshold": 0.7855744361877441,
+  "unknown_threshold_source": "close_val, amp_fp16, 5th percentile of correct max-probability",
+  "val_unknown_rate": 0.06352324819908317,
+  "val_cls_loss": 0.1579013615846634,
+  "val_pose_loss": 0.0024986826550385454,
+  "best_val_fine_macroF1": 0.9517525796878736
+ },
+ "unknown_threshold": 0.7855744361877441,
+ "epochs_run": 12,
+ "steps": 1500,
+ "skipped_steps": 4,
+ "skipped_fraction": 0.0026666666666666666,
+ "nonfinite_loss_steps": 0,
+ "nonfinite_loss_not_skipped": 0,
+ "loss_scale_min": 4096.0,
+ "loss_scale_final": 4096.0,
+ "wall_time_s": 236.8913962841034,
+ "train_loop_time_s": 173.81462885100063,
+ "samples_per_s_mean": 584.212423035436,
+ "samples_per_s_unfrozen_mean": 613.7397917099529,
+ "gpu_peak_alloc_MB_max": 2366.87255859375,
+ "gpu_peak_reserved_MB_max": 2834.0,
+ "cpu_rss_main_MB_max": 8702.609375,
+ "cpu_rss_incl_workers_MB_max": 40436.75,
+ "gpu_power_mean_W": 82.50264230383999,
+ "gpu_energy_kJ_train_loop": 13.803140795440102,
+ "best_weights_finite": true,
+ "files": {
+  "best.pth": {
+   "bytes": 91581787,
+   "sha256": "0c22317feec7558147a218b1e2c4cd320e5eb93b85adc4a5d5aebc82a4558bc1"
+  },
+  "last.pth": {
+   "bytes": 158151049,
+   "sha256": "6b19510a293b6ed41c2d79144c9b2d09e905fc1875294a7111e96f80d431b9bf"
+  }
+ },
+ "file_contents": {
+  "best.pth": "FP32 master weights + metadata (no optimizer)",
+  "last.pth": "FP32 master weights + AdamW state + LR scheduler + GradScaler state + RNG states"
+ },
+ "finished": "2026-11-24T16:03:51"
+}

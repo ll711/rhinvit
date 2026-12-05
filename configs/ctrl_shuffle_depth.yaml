@@ -1,0 +1,3 @@
+_base_: rhinovit.yaml
+name: D_ctrl_shuffled_depth  # control: RhinoViT with spatially shuffled depth patches
+model: {depth_control: shuffle}

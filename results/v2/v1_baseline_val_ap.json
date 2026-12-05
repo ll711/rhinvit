@@ -1,0 +1,8 @@
+{
+ "baseline/seed42": 0.7127,
+ "baseline/seed123": 0.7242,
+ "baseline/seed2026": 0.7338,
+ "rhinovit/seed42": 0.664,
+ "rhinovit/seed123": 0.7436,
+ "rhinovit/seed2026": 0.7174
+}

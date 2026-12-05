@@ -1,0 +1,73 @@
+{
+  "initialisation": {
+    "detection": {
+      "path": "rhinovit_v3/checkpoints/V5/best.pth",
+      "sha256": "85ad313a2d99bcc2cf3d60f8bc8344f99018e668a73b2c1c16a1aa5bbec1e3f9",
+      "tensors": {
+        "neck": 28,
+        "dense": 13,
+        "decoder": 103,
+        "region_proj": 2,
+        "species": 6
+      }
+    },
+    "pose": {
+      "path": "checkpoints/rhinovit/seed123/best.pth",
+      "sha256": "90ffa408b364b19a772a9ad6f29d99dab9e879eef425c1155bbad0b48d496543",
+      "tensors": {
+        "pose_head": 14
+      }
+    }
+  },
+  "parameters": {
+    "encoder.conv": 1792,
+    "encoder.rgb": 256,
+    "encoder.gate": 8256,
+    "encoder.cross": 16640,
+    "encoder.cross_norm": 128,
+    "encoder.blocks": 99968,
+    "encoder.out_norm": 128,
+    "encoder.readout": 24960,
+    "encoder.queries": 320,
+    "neck": 2315328,
+    "dense": 1192712,
+    "decoder": 3889167,
+    "region_proj": 98688,
+    "species": 10380,
+    "pose_head": 2626833,
+    "total": 10285556
+  },
+  "master_dtypes": [
+    "torch.float32"
+  ],
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "cuda": "12.8",
+  "torch": "2.11.0+cu128",
+  "microbatch_selected": 4,
+  "microbatches_per_full_update": 2,
+  "steps_per_epoch": 384,
+  "total_updates": 1152,
+  "train_source_sizes": {
+    "wb": 15760,
+    "ap": 7023
+  },
+  "val_source_sizes": {
+    "wb": 693,
+    "ap": 995
+  },
+  "pose_train_instances": 179,
+  "pose_val_instances": 26,
+  "source_sha256": {
+    "rhinovit_v3/data/manifests/ap_train.json": "27baa7f4c5d28af5918fddf4010f6093c2e9a2d3f7b12da58716b4961447ba91",
+    "rhinovit_v3/data/manifests/ap_val.json": "74d56ca3ecb0f057d9c81dec9b35c9fe00cf93f21ae4cbe6412a83694814870b",
+    "rhinovit_v3/data/manifests/wb_train.json": "9a5a9faae8300ecb3493f4de60b12d7fedfaff4e049cd988119865f37754c246",
+    "rhinovit_v3/data/manifests/wb_val.json": "153eff6cdf0a0e32a35c9aed6b4b74acb88c8e5d533d1b790bfb63b4f7dade58",
+    "datasets/ap10k/ap-10k/annotations/ap10k-train-split1.json": "d4d7e0f0d2db63bc175568faa434b5108b3e160e300020a72ce0108cd7faef96",
+    "datasets/ap10k/ap-10k/annotations/ap10k-val-split1.json": "54fd15a6ebbda9d6cfa3a53310d52e66352753c46ea2a87a8d601afb8021d967",
+    "cnn_and_transformer/model.py": "da0a9eada07c1dc04ddb3541c30216c8468eca52dd3ab5142b6eba0439fe42c5",
+    "cnn_and_transformer/common.py": "036ee83512b11e6a82f315c31e279e470145980c9e3a44c4e8d1ea1d713cd509",
+    "cnn_and_transformer/train.py": "7fd5d4e2f17d57fb274b118c99142cc702808b45d25418fd15d57d9ad9d3633f",
+    "cnn_and_transformer/v3_reference/rhinovit_v3.py": "618c68029ba8715ce74d27b3047d1a83c6af712c81fb844a7bc5768be7a5fb49",
+    "cnn_and_transformer/v3_reference/rhinovit_v1_model.py": "c4a0ec6a8cafba9a5c2560b42f6882972c4f0d3b1ec38c3491bab0ccd5f6d78c"
+  }
+}

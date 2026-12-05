@@ -1,0 +1,569 @@
+[13:04:12] process start pid=1 argv=[] cwd=/workspace
+[13:04:14] === RhinoViT V3-CvT-D --mode prepare | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128 | original V3 code sha256 618c68029ba8
+[13:04:14] [setup] pycocotools missing in this container -> pip install 'pycocotools>=2.0.8,<3' (declared in the project requirements.txt)
+[13:04:20] [verify] SHA-256 of 29234 image files ...
+[13:05:11] [verify] hashed in 52s
+[13:05:13] [verify] PASS -> experiments/v3_cvt_depth_comparison/reports/DATA_ISOLATION_AUDIT.md
+[13:05:13] [smoke] depth-aware attention / CvT checks ...
+[13:05:54] [smoke] depth-attention checks: {"hf_equivalence": true, "lambda0_equivalence": true, "bias_active": true, "constant_depth_equivalence": true, "invalid_depth_equivalence": true, "gradients": true, "alignment": true, "precision": true, "backends": true, "memory_stage1_MB": true}
+[13:05:54] [depth] Depth Anything V2 Small for 18 images -> experiments/v3_cvt_depth_comparison/data/depth_cache
+[13:05:55] [depth] 0/18 (0s)
+[13:06:34] [train] Baseline ep0: loss 13.906 | DA-val AP50:95 0.0128 AP50 0.0443 | AP-10K val AP50:95 0.0412 | 9.4 img/s peak 5225 MB skipped 3
+[13:06:50] [train] Baseline ep1: loss 7.958 | DA-val AP50:95 0.0696 AP50 0.3637 | AP-10K val AP50:95 0.0999 | 17.7 img/s peak 5225 MB skipped 0
+[13:07:11] [train] Baseline ep2: loss 6.455 | DA-val AP50:95 0.1863 AP50 0.5590 | AP-10K val AP50:95 0.1794 | 17.0 img/s peak 5224 MB skipped 0
+[13:07:25] [train] Baseline ep3 step 100/400 loss 4.547 gn 24.61 scale 8192.0 | 16.9 img/s, data wait 23%
+[13:07:28] [train] Baseline ep3: loss 5.841 | DA-val AP50:95 0.3334 AP50 0.8030 | AP-10K val AP50:95 0.4079 | 16.7 img/s peak 5224 MB skipped 0
+[13:07:44] [train] Baseline ep4: loss 5.130 | DA-val AP50:95 0.4184 AP50 0.8814 | AP-10K val AP50:95 0.4930 | 17.5 img/s peak 5224 MB skipped 0
+[13:08:01] [train] Baseline ep5: loss 4.847 | DA-val AP50:95 0.2951 AP50 0.7671 | AP-10K val AP50:95 0.4429 | 17.2 img/s peak 5224 MB skipped 0
+[13:08:18] [train] Baseline ep6: loss 4.531 | DA-val AP50:95 0.4478 AP50 0.8069 | AP-10K val AP50:95 0.5343 | 16.8 img/s peak 5224 MB skipped 0
+[13:08:32] [train] Baseline ep7 step 200/400 loss 4.177 gn 15.76 scale 8192.0 | 16.7 img/s, data wait 32%
+[13:08:35] [train] Baseline ep7: loss 4.311 | DA-val AP50:95 0.4230 AP50 0.8976 | AP-10K val AP50:95 0.5339 | 16.6 img/s peak 5224 MB skipped 0
+[13:08:52] [train] Baseline ep8: loss 3.990 | DA-val AP50:95 0.5746 AP50 1.0000 | AP-10K val AP50:95 0.6302 | 18.0 img/s peak 5224 MB skipped 0
+[13:09:09] [train] Baseline ep9: loss 3.721 | DA-val AP50:95 0.5741 AP50 1.0000 | AP-10K val AP50:95 0.5759 | 18.2 img/s peak 5224 MB skipped 0
+[13:09:26] [train] Baseline ep10: loss 3.392 | DA-val AP50:95 0.5461 AP50 1.0000 | AP-10K val AP50:95 0.6154 | 17.3 img/s peak 5224 MB skipped 0
+[13:09:40] [train] Baseline ep11 step 300/400 loss 2.800 gn 10.89 scale 8192.0 | 16.7 img/s, data wait 24%
+[13:09:43] [train] Baseline ep11: loss 3.096 | DA-val AP50:95 0.6972 AP50 1.0000 | AP-10K val AP50:95 0.7109 | 16.6 img/s peak 5224 MB skipped 0
+[13:10:00] [train] Baseline ep12: loss 2.713 | DA-val AP50:95 0.7142 AP50 1.0000 | AP-10K val AP50:95 0.7250 | 17.0 img/s peak 5224 MB skipped 0
+[13:10:17] [train] Baseline ep13: loss 2.711 | DA-val AP50:95 0.7446 AP50 1.0000 | AP-10K val AP50:95 0.7228 | 16.4 img/s peak 5224 MB skipped 0
+[13:10:34] [train] Baseline ep14: loss 2.480 | DA-val AP50:95 0.7389 AP50 1.0000 | AP-10K val AP50:95 0.7553 | 17.0 img/s peak 5224 MB skipped 0
+[13:10:48] [train] Baseline ep15 step 400/400 loss 2.334 gn 12.42 scale 8192.0 | 16.5 img/s, data wait 32%
+[13:10:51] [train] Baseline ep15: loss 2.398 | DA-val AP50:95 0.7472 AP50 1.0000 | AP-10K val AP50:95 0.7573 | 16.4 img/s peak 5224 MB skipped 0
+[13:11:00] [train] Baseline DONE best ep15 DA-val AP50:95 0.7472 thr 0.225/0.275 tau 0.889
+[13:11:30] [train] A_CvT ep0: loss 17.414 | DA-val AP50:95 0.0005 AP50 0.0023 | AP-10K val AP50:95 0.0275 | 8.5 img/s peak 7099 MB skipped 5
+[13:11:49] [train] A_CvT ep1: loss 9.928 | DA-val AP50:95 0.0090 AP50 0.0388 | AP-10K val AP50:95 0.0331 | 14.0 img/s peak 7092 MB skipped 0
+[13:12:09] [train] A_CvT ep2: loss 8.223 | DA-val AP50:95 0.0726 AP50 0.2753 | AP-10K val AP50:95 0.1130 | 14.9 img/s peak 7092 MB skipped 0
+[13:12:24] [train] A_CvT ep3 step 100/400 loss 5.169 gn 17.90 scale 2048.0 | 15.6 img/s, data wait 22%
+[13:12:27] [train] A_CvT ep3: loss 6.705 | DA-val AP50:95 0.2205 AP50 0.7533 | AP-10K val AP50:95 0.3431 | 15.5 img/s peak 7092 MB skipped 0
+[13:12:46] [train] A_CvT ep4: loss 6.070 | DA-val AP50:95 0.2925 AP50 0.8511 | AP-10K val AP50:95 0.3428 | 15.4 img/s peak 7092 MB skipped 0
+[13:13:04] [train] A_CvT ep5: loss 5.407 | DA-val AP50:95 0.3557 AP50 0.9957 | AP-10K val AP50:95 0.4251 | 15.4 img/s peak 7092 MB skipped 0
+[13:13:24] [train] A_CvT ep6: loss 5.289 | DA-val AP50:95 0.4362 AP50 0.9918 | AP-10K val AP50:95 0.4729 | 14.9 img/s peak 7092 MB skipped 0
+[13:13:40] [train] A_CvT ep7 step 200/400 loss 4.230 gn 10.60 scale 2048.0 | 15.0 img/s, data wait 23%
+[13:13:43] [train] A_CvT ep7: loss 4.678 | DA-val AP50:95 0.4931 AP50 1.0000 | AP-10K val AP50:95 0.5348 | 14.9 img/s peak 7092 MB skipped 0
+[13:14:02] [train] A_CvT ep8: loss 4.314 | DA-val AP50:95 0.4115 AP50 0.8957 | AP-10K val AP50:95 0.6271 | 15.3 img/s peak 7092 MB skipped 0
+[13:14:20] [train] A_CvT ep9: loss 3.935 | DA-val AP50:95 0.5104 AP50 1.0000 | AP-10K val AP50:95 0.6040 | 15.2 img/s peak 7092 MB skipped 0
+[13:14:40] [train] A_CvT ep10: loss 3.666 | DA-val AP50:95 0.5758 AP50 1.0000 | AP-10K val AP50:95 0.5597 | 14.7 img/s peak 7092 MB skipped 0
+[13:14:55] [train] A_CvT ep11 step 300/400 loss 3.301 gn 8.45 scale 2048.0 | 15.3 img/s, data wait 24%
+[13:14:59] [train] A_CvT ep11: loss 3.517 | DA-val AP50:95 0.6733 AP50 0.9957 | AP-10K val AP50:95 0.6426 | 15.2 img/s peak 7092 MB skipped 0
+[13:15:17] [train] A_CvT ep12: loss 3.231 | DA-val AP50:95 0.6582 AP50 1.0000 | AP-10K val AP50:95 0.6692 | 15.3 img/s peak 7092 MB skipped 0
+[13:15:35] [train] A_CvT ep13: loss 3.147 | DA-val AP50:95 0.6765 AP50 1.0000 | AP-10K val AP50:95 0.6725 | 15.5 img/s peak 7092 MB skipped 0
+[13:15:55] [train] A_CvT ep14: loss 3.049 | DA-val AP50:95 0.6996 AP50 1.0000 | AP-10K val AP50:95 0.6885 | 15.0 img/s peak 7092 MB skipped 0
+[13:16:10] [train] A_CvT ep15 step 400/400 loss 3.267 gn 4.73 scale 2048.0 | 15.1 img/s, data wait 25%
+[13:16:14] [train] A_CvT ep15: loss 2.958 | DA-val AP50:95 0.7367 AP50 1.0000 | AP-10K val AP50:95 0.6926 | 15.0 img/s peak 7092 MB skipped 0
+[13:16:22] [train] A_CvT DONE best ep15 DA-val AP50:95 0.7367 thr 0.375/0.150 tau 0.851
+[13:16:47] [train] B_CvT_DepthInput ep0: loss 17.373 | DA-val AP50:95 0.0000 AP50 0.0001 | AP-10K val AP50:95 0.0393 | 13.1 img/s peak 7332 MB skipped 5
+[13:17:08] [train] B_CvT_DepthInput ep1: loss 9.989 | DA-val AP50:95 0.0139 AP50 0.0492 | AP-10K val AP50:95 0.0176 | 13.6 img/s peak 7327 MB skipped 0
+[13:17:28] [train] B_CvT_DepthInput ep2: loss 8.533 | DA-val AP50:95 0.1079 AP50 0.3055 | AP-10K val AP50:95 0.0921 | 14.2 img/s peak 7326 MB skipped 0
+[13:17:45] [train] B_CvT_DepthInput ep3 step 100/400 loss 5.755 gn 14.86 scale 2048.0 | 13.8 img/s, data wait 33%
+[13:17:49] [train] B_CvT_DepthInput ep3: loss 6.989 | DA-val AP50:95 0.1722 AP50 0.5897 | AP-10K val AP50:95 0.2692 | 13.6 img/s peak 7326 MB skipped 0
+[13:18:08] [train] B_CvT_DepthInput ep4: loss 5.791 | DA-val AP50:95 0.3492 AP50 0.9509 | AP-10K val AP50:95 0.3824 | 15.1 img/s peak 7326 MB skipped 0
+[13:18:28] [train] B_CvT_DepthInput ep5: loss 5.839 | DA-val AP50:95 0.3593 AP50 0.8092 | AP-10K val AP50:95 0.4149 | 14.3 img/s peak 7326 MB skipped 0
+[13:18:49] [train] B_CvT_DepthInput ep6: loss 5.102 | DA-val AP50:95 0.4295 AP50 0.9957 | AP-10K val AP50:95 0.4825 | 13.9 img/s peak 7326 MB skipped 0
+[13:19:05] [train] B_CvT_DepthInput ep7 step 200/400 loss 4.519 gn 10.84 scale 2048.0 | 14.5 img/s, data wait 27%
+[13:19:09] [train] B_CvT_DepthInput ep7: loss 4.656 | DA-val AP50:95 0.4275 AP50 1.0000 | AP-10K val AP50:95 0.4997 | 14.4 img/s peak 7326 MB skipped 0
+[13:19:29] [train] B_CvT_DepthInput ep8: loss 4.080 | DA-val AP50:95 0.5344 AP50 1.0000 | AP-10K val AP50:95 0.6111 | 14.1 img/s peak 7326 MB skipped 0
+[13:19:49] [train] B_CvT_DepthInput ep9: loss 3.885 | DA-val AP50:95 0.5218 AP50 1.0000 | AP-10K val AP50:95 0.6065 | 14.0 img/s peak 7326 MB skipped 0
+[13:20:08] [train] B_CvT_DepthInput ep10: loss 3.476 | DA-val AP50:95 0.5669 AP50 1.0000 | AP-10K val AP50:95 0.5953 | 14.3 img/s peak 7326 MB skipped 0
+[13:20:25] [train] B_CvT_DepthInput ep11 step 300/400 loss 3.028 gn 9.53 scale 2048.0 | 14.4 img/s, data wait 30%
+[13:20:28] [train] B_CvT_DepthInput ep11: loss 3.393 | DA-val AP50:95 0.6891 AP50 1.0000 | AP-10K val AP50:95 0.6538 | 14.3 img/s peak 7326 MB skipped 0
+[13:20:49] [train] B_CvT_DepthInput ep12: loss 3.112 | DA-val AP50:95 0.6550 AP50 1.0000 | AP-10K val AP50:95 0.6952 | 14.4 img/s peak 7326 MB skipped 0
+[13:21:07] [train] B_CvT_DepthInput ep13: loss 2.995 | DA-val AP50:95 0.6843 AP50 1.0000 | AP-10K val AP50:95 0.6825 | 14.8 img/s peak 7326 MB skipped 0
+[13:21:26] [train] B_CvT_DepthInput ep14: loss 2.976 | DA-val AP50:95 0.7137 AP50 1.0000 | AP-10K val AP50:95 0.6631 | 14.5 img/s peak 7326 MB skipped 0
+[13:21:43] [train] B_CvT_DepthInput ep15 step 400/400 loss 3.011 gn 6.75 scale 2048.0 | 14.6 img/s, data wait 30%
+[13:21:47] [train] B_CvT_DepthInput ep15: loss 2.893 | DA-val AP50:95 0.6993 AP50 1.0000 | AP-10K val AP50:95 0.6832 | 14.5 img/s peak 7326 MB skipped 0
+[13:21:56] [train] B_CvT_DepthInput DONE best ep14 DA-val AP50:95 0.7137 thr 0.175/0.350 tau 0.887
+[13:22:20] [train] C_CvT_DepthAttn ep0: loss 17.386 | DA-val AP50:95 0.0019 AP50 0.0100 | AP-10K val AP50:95 0.0338 | 12.0 img/s peak 7627 MB skipped 5
+[13:22:44] [train] C_CvT_DepthAttn ep1: loss 9.954 | DA-val AP50:95 0.0435 AP50 0.2841 | AP-10K val AP50:95 0.0476 | 13.1 img/s peak 7629 MB skipped 0
+[13:23:06] [train] C_CvT_DepthAttn ep2: loss 8.497 | DA-val AP50:95 0.0823 AP50 0.1962 | AP-10K val AP50:95 0.1361 | 13.2 img/s peak 7629 MB skipped 0
+[13:23:22] [train] C_CvT_DepthAttn ep3 step 100/400 loss 6.056 gn 27.94 scale 2048.0 | 14.1 img/s, data wait 21%
+[13:23:26] [train] C_CvT_DepthAttn ep3: loss 6.783 | DA-val AP50:95 0.2445 AP50 0.6518 | AP-10K val AP50:95 0.3244 | 14.0 img/s peak 7629 MB skipped 0
+[13:23:47] [train] C_CvT_DepthAttn ep4: loss 5.545 | DA-val AP50:95 0.4270 AP50 0.8911 | AP-10K val AP50:95 0.4565 | 13.9 img/s peak 7629 MB skipped 0
+[13:24:09] [train] C_CvT_DepthAttn ep5: loss 5.026 | DA-val AP50:95 0.4683 AP50 0.9913 | AP-10K val AP50:95 0.4438 | 13.1 img/s peak 7630 MB skipped 0
+[13:24:30] [train] C_CvT_DepthAttn ep6: loss 4.747 | DA-val AP50:95 0.4727 AP50 0.9089 | AP-10K val AP50:95 0.5353 | 13.0 img/s peak 7628 MB skipped 0
+[13:24:48] [train] C_CvT_DepthAttn ep7 step 200/400 loss 3.944 gn 8.97 scale 2048.0 | 13.1 img/s, data wait 28%
+[13:24:51] [train] C_CvT_DepthAttn ep7: loss 4.607 | DA-val AP50:95 0.4464 AP50 0.9432 | AP-10K val AP50:95 0.5398 | 13.0 img/s peak 7629 MB skipped 0
+[13:25:11] [train] C_CvT_DepthAttn ep8: loss 4.220 | DA-val AP50:95 0.5035 AP50 0.9101 | AP-10K val AP50:95 0.6249 | 13.5 img/s peak 7630 MB skipped 0
+[13:25:33] [train] C_CvT_DepthAttn ep9: loss 3.911 | DA-val AP50:95 0.5265 AP50 1.0000 | AP-10K val AP50:95 0.5700 | 13.5 img/s peak 7629 MB skipped 0
+[13:25:53] [train] C_CvT_DepthAttn ep10: loss 3.692 | DA-val AP50:95 0.6340 AP50 1.0000 | AP-10K val AP50:95 0.6259 | 13.8 img/s peak 7628 MB skipped 0
+[13:26:12] [train] C_CvT_DepthAttn ep11 step 300/400 loss 3.348 gn 16.44 scale 2048.0 | 13.0 img/s, data wait 27%
+[13:26:16] [train] C_CvT_DepthAttn ep11: loss 3.289 | DA-val AP50:95 0.7057 AP50 1.0000 | AP-10K val AP50:95 0.6570 | 12.9 img/s peak 7629 MB skipped 0
+[13:26:37] [train] C_CvT_DepthAttn ep12: loss 3.090 | DA-val AP50:95 0.7529 AP50 1.0000 | AP-10K val AP50:95 0.6541 | 12.7 img/s peak 7628 MB skipped 0
+[13:26:59] [train] C_CvT_DepthAttn ep13: loss 2.973 | DA-val AP50:95 0.7694 AP50 1.0000 | AP-10K val AP50:95 0.6977 | 13.7 img/s peak 7627 MB skipped 0
+[13:27:19] [train] C_CvT_DepthAttn ep14: loss 2.951 | DA-val AP50:95 0.7863 AP50 1.0000 | AP-10K val AP50:95 0.7143 | 13.7 img/s peak 7630 MB skipped 0
+[13:27:36] [train] C_CvT_DepthAttn ep15 step 400/400 loss 2.987 gn 4.36 scale 2048.0 | 13.5 img/s, data wait 23%
+[13:27:40] [train] C_CvT_DepthAttn ep15: loss 2.806 | DA-val AP50:95 0.7715 AP50 1.0000 | AP-10K val AP50:95 0.7137 | 13.4 img/s peak 7628 MB skipped 0
+[13:27:49] [train] C_CvT_DepthAttn DONE best ep14 DA-val AP50:95 0.7863 thr 0.100/0.225 tau 0.895
+[13:27:52] [smoke] PASS -> experiments/v3_cvt_depth_comparison/results/smoke/smoke_report.json
+[13:28:56] [estimate] {"Baseline": 1.67, "A_CvT": 1.87, "B_CvT_DepthInput": 1.98, "C_CvT_DepthAttn": 2.12} h train; total ~9.1 h, ~3.2 GB
+[13:28:56] [analyse] experiments/v3_cvt_depth_comparison/reports/V3_CVT_D_COMPARISON_REPORT.md
+[13:28:56] [prepare] phases 1-4 done; set DEFAULT_MODE = 'all' (or --mode all) to train
+[13:32:31] process start pid=1 argv=[] cwd=/workspace
+[13:32:32] === RhinoViT V3-CvT-D --mode all | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128 | original V3 code sha256 618c68029ba8
+[13:32:32] [setup] pycocotools missing in this container -> pip install 'pycocotools>=2.0.8,<3' (declared in the project requirements.txt)
+[13:32:36] [verify] PASS -> experiments/v3_cvt_depth_comparison/reports/DATA_ISOLATION_AUDIT.md
+[13:32:36] [smoke] passed earlier -> skipped
+[13:33:39] [estimate] {"Baseline": 1.67, "A_CvT": 1.87, "B_CvT_DepthInput": 1.98, "C_CvT_DepthAttn": 2.12} h train; total ~9.1 h, ~3.2 GB
+[13:34:41] [depth] Depth Anything V2 Small for 29217 images -> experiments/v3_cvt_depth_comparison/data/depth_cache
+[13:34:59] [depth] 0/29217 (15s)
+[13:38:34] [depth] 2000/29217 (229s)
+[13:42:03] [depth] 4000/29217 (438s)
+[13:44:31] [depth] 6000/29217 (586s)
+[13:47:00] [depth] 8000/29217 (736s)
+[13:49:51] [depth] 10000/29217 (907s)
+[13:52:54] [depth] 12000/29217 (1090s)
+[13:55:48] [depth] 14000/29217 (1264s)
+[13:59:33] [depth] 16000/29217 (1488s)
+[14:02:44] [depth] 18000/29217 (1680s)
+[14:05:47] [depth] 20000/29217 (1863s)
+[14:07:56] [depth] 22000/29217 (1992s)
+[14:09:52] [depth] 24000/29217 (2108s)
+[14:11:56] [depth] 26000/29217 (2232s)
+[14:14:00] [depth] 28000/29217 (2356s)
+[14:16:06] [train] Baseline ep0 step 100/9000 loss 7.092 gn 32.79 scale 16384.0 | 14.8 img/s, data wait 13%
+[14:16:42] [train] Baseline ep0 step 200/9000 loss 4.794 gn 38.84 scale 8192.0 | 17.9 img/s, data wait 8%
+[14:17:18] [train] Baseline ep0 step 300/9000 loss 5.833 gn 40.43 scale 8192.0 | 19.1 img/s, data wait 6%
+[14:17:53] [train] Baseline ep0 step 400/9000 loss 5.200 gn 24.83 scale 4096.0 | 19.9 img/s, data wait 4%
+[14:18:29] [train] Baseline ep0 step 500/9000 loss 6.138 gn 48.69 scale 4096.0 | 20.4 img/s, data wait 4%
+[14:19:03] [train] Baseline ep0 step 600/9000 loss 6.741 gn 77.56 scale 4096.0 | 20.7 img/s, data wait 3%
+[14:19:38] [train] Baseline ep0 step 700/9000 loss 5.518 gn 38.02 scale 4096.0 | 21.1 img/s, data wait 3%
+[14:20:24] [train] Baseline ep0: loss 6.657 | DA-val AP50:95 0.2788 AP50 0.7385 | AP-10K val AP50:95 0.1585 | 21.3 img/s peak 5208 MB skipped 4
+[14:20:52] [train] Baseline ep1 step 800/9000 loss 6.340 gn 56.88 scale 4096.0 | 15.9 img/s, data wait 22%
+[14:21:28] [train] Baseline ep1 step 900/9000 loss 4.576 gn 30.55 scale 4096.0 | 19.7 img/s, data wait 9%
+[14:22:03] [train] Baseline ep1 step 1000/9000 loss 4.020 gn 22.72 scale 4096.0 | 20.8 img/s, data wait 6%
+[14:22:38] [train] Baseline ep1 step 1100/9000 loss 6.237 gn 58.94 scale 4096.0 | 21.3 img/s, data wait 4%
+[14:23:14] [train] Baseline ep1 step 1200/9000 loss 4.540 gn 22.96 scale 4096.0 | 21.5 img/s, data wait 3%
+[14:23:50] [train] Baseline ep1 step 1300/9000 loss 3.356 gn 21.47 scale 4096.0 | 21.7 img/s, data wait 3%
+[14:24:25] [train] Baseline ep1 step 1400/9000 loss 3.993 gn 22.95 scale 4096.0 | 21.8 img/s, data wait 2%
+[14:24:58] [train] Baseline ep1 step 1500/9000 loss 5.824 gn 31.22 scale 4096.0 | 22.1 img/s, data wait 2%
+[14:25:21] [train] Baseline ep1: loss 4.527 | DA-val AP50:95 0.3529 AP50 0.8095 | AP-10K val AP50:95 0.2053 | 22.1 img/s peak 5208 MB skipped 0
+[14:26:05] [train] Baseline ep2 step 1600/9000 loss 4.686 gn 15.63 scale 4096.0 | 19.5 img/s, data wait 6%
+[14:26:40] [train] Baseline ep2 step 1700/9000 loss 3.685 gn 22.51 scale 4096.0 | 21.0 img/s, data wait 3%
+[14:27:16] [train] Baseline ep2 step 1800/9000 loss 6.266 gn 50.49 scale 4096.0 | 21.3 img/s, data wait 2%
+[14:27:53] [train] Baseline ep2 step 1900/9000 loss 3.151 gn 20.76 scale 4096.0 | 21.5 img/s, data wait 2%
+[14:28:29] [train] Baseline ep2 step 2000/9000 loss 4.246 gn 45.64 scale 4096.0 | 21.6 img/s, data wait 1%
+[14:29:04] [train] Baseline ep2 step 2100/9000 loss 4.474 gn 33.15 scale 4096.0 | 21.8 img/s, data wait 1%
+[14:29:39] [train] Baseline ep2 step 2200/9000 loss 4.004 gn 24.13 scale 4096.0 | 22.0 img/s, data wait 1%
+[14:30:19] [train] Baseline ep2: loss 3.974 | DA-val AP50:95 0.3365 AP50 0.8234 | AP-10K val AP50:95 0.2808 | 22.1 img/s peak 5208 MB skipped 0
+[14:30:44] [train] Baseline ep3 step 2300/9000 loss 5.315 gn 43.03 scale 4096.0 | 16.8 img/s, data wait 11%
+[14:31:20] [train] Baseline ep3 step 2400/9000 loss 3.109 gn 16.57 scale 4096.0 | 20.1 img/s, data wait 4%
+[14:31:57] [train] Baseline ep3 step 2500/9000 loss 3.514 gn 25.81 scale 4096.0 | 20.7 img/s, data wait 3%
+[14:32:33] [train] Baseline ep3 step 2600/9000 loss 4.083 gn 34.26 scale 4096.0 | 21.1 img/s, data wait 2%
+[14:33:10] [train] Baseline ep3 step 2700/9000 loss 2.748 gn 10.16 scale 4096.0 | 21.2 img/s, data wait 2%
+[14:33:46] [train] Baseline ep3 step 2800/9000 loss 3.648 gn 11.03 scale 4096.0 | 21.4 img/s, data wait 1%
+[14:34:22] [train] Baseline ep3 step 2900/9000 loss 5.003 gn 24.63 scale 4096.0 | 21.5 img/s, data wait 1%
+[14:34:56] [train] Baseline ep3 step 3000/9000 loss 2.645 gn 52.59 scale 4096.0 | 21.8 img/s, data wait 1%
+[14:35:19] [train] Baseline ep3: loss 3.603 | DA-val AP50:95 0.3940 AP50 0.8590 | AP-10K val AP50:95 0.2908 | 21.8 img/s peak 5208 MB skipped 1
+[14:36:02] [train] Baseline ep4 step 3100/9000 loss 4.396 gn 45.80 scale 4096.0 | 19.5 img/s, data wait 10%
+[14:36:38] [train] Baseline ep4 step 3200/9000 loss 3.186 gn 21.36 scale 4096.0 | 20.8 img/s, data wait 5%
+[14:37:15] [train] Baseline ep4 step 3300/9000 loss 3.161 gn 23.66 scale 4096.0 | 21.1 img/s, data wait 4%
+[14:37:50] [train] Baseline ep4 step 3400/9000 loss 2.452 gn 22.29 scale 4096.0 | 21.5 img/s, data wait 3%
+[14:38:26] [train] Baseline ep4 step 3500/9000 loss 5.624 gn 30.11 scale 4096.0 | 21.6 img/s, data wait 2%
+[14:39:02] [train] Baseline ep4 step 3600/9000 loss 2.720 gn 13.47 scale 4096.0 | 21.7 img/s, data wait 2%
+[14:39:37] [train] Baseline ep4 step 3700/9000 loss 2.698 gn 15.80 scale 4096.0 | 21.9 img/s, data wait 2%
+[14:40:17] [train] Baseline ep4: loss 3.322 | DA-val AP50:95 0.4568 AP50 0.9096 | AP-10K val AP50:95 0.3622 | 22.0 img/s peak 5208 MB skipped 0
+[14:40:46] [train] Baseline ep5 step 3800/9000 loss 2.051 gn 9.29 scale 4096.0 | 15.5 img/s, data wait 9%
+[14:41:40] [train] Baseline ep5 step 3900/9000 loss 2.433 gn 15.79 scale 4096.0 | 15.0 img/s, data wait 3%
+[14:42:34] [train] Baseline ep5 step 4000/9000 loss 2.784 gn 17.82 scale 4096.0 | 15.0 img/s, data wait 2%
+[14:43:27] [train] Baseline ep5 step 4100/9000 loss 2.924 gn 15.29 scale 4096.0 | 15.0 img/s, data wait 1%
+[14:44:20] [train] Baseline ep5 step 4200/9000 loss 2.852 gn 13.19 scale 4096.0 | 15.0 img/s, data wait 1%
+[14:45:13] [train] Baseline ep5 step 4300/9000 loss 2.872 gn 9.06 scale 4096.0 | 15.0 img/s, data wait 1%
+[14:46:07] [train] Baseline ep5 step 4400/9000 loss 4.095 gn 72.48 scale 8192.0 | 15.0 img/s, data wait 1%
+[14:47:01] [train] Baseline ep5 step 4500/9000 loss 3.688 gn 19.29 scale 8192.0 | 15.0 img/s, data wait 1%
+[14:47:34] [train] Baseline ep5: loss 3.116 | DA-val AP50:95 0.4714 AP50 0.9415 | AP-10K val AP50:95 0.3469 | 15.0 img/s peak 5208 MB skipped 0
+[14:48:35] [train] Baseline ep6 step 4600/9000 loss 3.570 gn 60.82 scale 4096.0 | 13.7 img/s, data wait 4%
+[14:49:29] [train] Baseline ep6 step 4700/9000 loss 2.065 gn 9.86 scale 4096.0 | 14.2 img/s, data wait 2%
+[14:50:23] [train] Baseline ep6 step 4800/9000 loss 2.525 gn 11.80 scale 4096.0 | 14.4 img/s, data wait 2%
+[14:51:17] [train] Baseline ep6 step 4900/9000 loss 2.791 gn 9.55 scale 4096.0 | 14.5 img/s, data wait 1%
+[14:52:11] [train] Baseline ep6 step 5000/9000 loss 2.617 gn 20.36 scale 4096.0 | 14.6 img/s, data wait 1%
+[14:53:05] [train] Baseline ep6 step 5100/9000 loss 3.168 gn 48.89 scale 4096.0 | 14.6 img/s, data wait 1%
+[14:53:58] [train] Baseline ep6 step 5200/9000 loss 1.994 gn 6.68 scale 4096.0 | 14.7 img/s, data wait 1%
+[14:54:58] [train] Baseline ep6: loss 2.835 | DA-val AP50:95 0.4980 AP50 0.9369 | AP-10K val AP50:95 0.3960 | 14.7 img/s peak 5208 MB skipped 1
+[14:55:32] [train] Baseline ep7 step 5300/9000 loss 4.434 gn 30.03 scale 4096.0 | 12.3 img/s, data wait 12%
+[14:56:26] [train] Baseline ep7 step 5400/9000 loss 3.461 gn 20.32 scale 4096.0 | 13.9 img/s, data wait 4%
+[14:57:20] [train] Baseline ep7 step 5500/9000 loss 2.561 gn 56.02 scale 4096.0 | 14.3 img/s, data wait 3%
+[14:58:15] [train] Baseline ep7 step 5600/9000 loss 2.478 gn 11.88 scale 4096.0 | 14.4 img/s, data wait 2%
+[14:59:09] [train] Baseline ep7 step 5700/9000 loss 2.754 gn 213.81 scale 4096.0 | 14.4 img/s, data wait 2%
+[15:00:03] [train] Baseline ep7 step 5800/9000 loss 2.238 gn 13.69 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:00:58] [train] Baseline ep7 step 5900/9000 loss 1.882 gn 9.46 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:01:51] [train] Baseline ep7 step 6000/9000 loss 3.168 gn 44.74 scale 4096.0 | 14.6 img/s, data wait 1%
+[15:02:23] [train] Baseline ep7: loss 2.670 | DA-val AP50:95 0.5493 AP50 0.9466 | AP-10K val AP50:95 0.4284 | 14.6 img/s peak 5208 MB skipped 0
+[15:03:25] [train] Baseline ep8 step 6100/9000 loss 2.713 gn 17.54 scale 4096.0 | 13.6 img/s, data wait 4%
+[15:04:19] [train] Baseline ep8 step 6200/9000 loss 2.202 gn 10.75 scale 4096.0 | 14.1 img/s, data wait 2%
+[15:05:14] [train] Baseline ep8 step 6300/9000 loss 2.375 gn 10.91 scale 4096.0 | 14.3 img/s, data wait 1%
+[15:06:09] [train] Baseline ep8 step 6400/9000 loss 3.464 gn 19.75 scale 4096.0 | 14.4 img/s, data wait 1%
+[15:07:03] [train] Baseline ep8 step 6500/9000 loss 3.994 gn 45.68 scale 4096.0 | 14.4 img/s, data wait 1%
+[15:07:57] [train] Baseline ep8 step 6600/9000 loss 1.872 gn 10.39 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:08:51] [train] Baseline ep8 step 6700/9000 loss 2.252 gn 16.51 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:09:50] [train] Baseline ep8: loss 2.474 | DA-val AP50:95 0.5268 AP50 0.9627 | AP-10K val AP50:95 0.4410 | 14.6 img/s peak 5208 MB skipped 1
+[15:10:25] [train] Baseline ep9 step 6800/9000 loss 1.839 gn 5.98 scale 4096.0 | 12.2 img/s, data wait 12%
+[15:11:19] [train] Baseline ep9 step 6900/9000 loss 1.808 gn 16.35 scale 4096.0 | 13.8 img/s, data wait 4%
+[15:12:13] [train] Baseline ep9 step 7000/9000 loss 2.442 gn 9.24 scale 4096.0 | 14.1 img/s, data wait 3%
+[15:13:08] [train] Baseline ep9 step 7100/9000 loss 2.106 gn 6.52 scale 4096.0 | 14.3 img/s, data wait 2%
+[15:14:02] [train] Baseline ep9 step 7200/9000 loss 1.802 gn 11.23 scale 4096.0 | 14.4 img/s, data wait 2%
+[15:14:56] [train] Baseline ep9 step 7300/9000 loss 3.858 gn 17.95 scale 4096.0 | 14.4 img/s, data wait 1%
+[15:15:51] [train] Baseline ep9 step 7400/9000 loss 1.663 gn 4.43 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:16:44] [train] Baseline ep9 step 7500/9000 loss 3.452 gn 94.03 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:17:17] [train] Baseline ep9: loss 2.356 | DA-val AP50:95 0.5439 AP50 0.9647 | AP-10K val AP50:95 0.4654 | 14.5 img/s peak 5208 MB skipped 0
+[15:18:18] [train] Baseline ep10 step 7600/9000 loss 3.333 gn 25.34 scale 4096.0 | 13.5 img/s, data wait 5%
+[15:19:12] [train] Baseline ep10 step 7700/9000 loss 2.072 gn 9.78 scale 4096.0 | 14.1 img/s, data wait 2%
+[15:20:06] [train] Baseline ep10 step 7800/9000 loss 1.976 gn 15.34 scale 4096.0 | 14.3 img/s, data wait 2%
+[15:21:00] [train] Baseline ep10 step 7900/9000 loss 2.641 gn 22.49 scale 4096.0 | 14.4 img/s, data wait 1%
+[15:21:54] [train] Baseline ep10 step 8000/9000 loss 2.464 gn 26.68 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:22:49] [train] Baseline ep10 step 8100/9000 loss 2.560 gn 27.85 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:23:43] [train] Baseline ep10 step 8200/9000 loss 2.867 gn 32.31 scale 4096.0 | 14.6 img/s, data wait 1%
+[15:24:43] [train] Baseline ep10: loss 2.240 | DA-val AP50:95 0.5631 AP50 0.9678 | AP-10K val AP50:95 0.4786 | 14.6 img/s peak 5208 MB skipped 0
+[15:25:18] [train] Baseline ep11 step 8300/9000 loss 2.057 gn 5.66 scale 4096.0 | 12.2 img/s, data wait 8%
+[15:26:12] [train] Baseline ep11 step 8400/9000 loss 1.762 gn 6.07 scale 4096.0 | 13.8 img/s, data wait 3%
+[15:27:07] [train] Baseline ep11 step 8500/9000 loss 1.954 gn 15.77 scale 4096.0 | 14.2 img/s, data wait 2%
+[15:28:01] [train] Baseline ep11 step 8600/9000 loss 1.401 gn 9.09 scale 4096.0 | 14.3 img/s, data wait 1%
+[15:28:55] [train] Baseline ep11 step 8700/9000 loss 2.308 gn 9.16 scale 4096.0 | 14.4 img/s, data wait 1%
+[15:29:50] [train] Baseline ep11 step 8800/9000 loss 2.705 gn 21.85 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:30:44] [train] Baseline ep11 step 8900/9000 loss 2.249 gn 11.03 scale 4096.0 | 14.5 img/s, data wait 1%
+[15:31:37] [train] Baseline ep11 step 9000/9000 loss 1.388 gn 3.79 scale 4096.0 | 14.6 img/s, data wait 1%
+[15:32:11] [train] Baseline ep11: loss 2.208 | DA-val AP50:95 0.5509 AP50 0.9682 | AP-10K val AP50:95 0.4797 | 14.6 img/s peak 5208 MB skipped 1
+[15:32:46] [train] Baseline DONE best ep10 DA-val AP50:95 0.5631 thr 0.425/0.325 tau 0.747
+[15:34:09] [eval] Baseline wb_test: AP50:95 0.3591 AP50 0.6885 R 0.5025 P 0.8294
+[15:35:03] [eval] Baseline ap_test: AP50:95 0.4754 AP50 0.8566 R 0.7692 P 0.8797
+[15:36:23] [train] A_CvT ep0 step 100/9000 loss 10.071 gn 26.77 scale 8192.0 | 10.2 img/s, data wait 5%
+[15:37:24] [train] A_CvT ep0 step 200/9000 loss 6.436 gn 19.43 scale 8192.0 | 11.5 img/s, data wait 3%
+[15:38:26] [train] A_CvT ep0 step 300/9000 loss 6.428 gn 17.72 scale 8192.0 | 11.9 img/s, data wait 2%
+[15:39:27] [train] A_CvT ep0 step 400/9000 loss 5.050 gn 17.07 scale 8192.0 | 12.2 img/s, data wait 2%
+[15:40:28] [train] A_CvT ep0 step 500/9000 loss 5.369 gn 17.19 scale 8192.0 | 12.4 img/s, data wait 1%
+[15:41:29] [train] A_CvT ep0 step 600/9000 loss 5.612 gn 12.23 scale 8192.0 | 12.5 img/s, data wait 1%
+[15:42:30] [train] A_CvT ep0 step 700/9000 loss 4.698 gn 19.01 scale 4096.0 | 12.6 img/s, data wait 1%
+[15:43:39] [train] A_CvT ep0: loss 7.109 | DA-val AP50:95 0.4184 AP50 0.8979 | AP-10K val AP50:95 0.1859 | 12.6 img/s peak 7082 MB skipped 4
+[15:44:18] [train] A_CvT ep1 step 800/9000 loss 4.133 gn 13.63 scale 4096.0 | 10.9 img/s, data wait 10%
+[15:45:18] [train] A_CvT ep1 step 900/9000 loss 3.993 gn 16.45 scale 4096.0 | 12.3 img/s, data wait 4%
+[15:46:19] [train] A_CvT ep1 step 1000/9000 loss 4.320 gn 12.46 scale 4096.0 | 12.6 img/s, data wait 2%
+[15:47:20] [train] A_CvT ep1 step 1100/9000 loss 4.122 gn 9.65 scale 4096.0 | 12.8 img/s, data wait 2%
+[15:48:21] [train] A_CvT ep1 step 1200/9000 loss 4.420 gn 16.46 scale 4096.0 | 12.9 img/s, data wait 1%
+[15:49:22] [train] A_CvT ep1 step 1300/9000 loss 3.467 gn 15.85 scale 4096.0 | 12.9 img/s, data wait 1%
+[15:50:23] [train] A_CvT ep1 step 1400/9000 loss 2.767 gn 10.63 scale 4096.0 | 12.9 img/s, data wait 1%
+[15:51:23] [train] A_CvT ep1 step 1500/9000 loss 6.653 gn 20.35 scale 4096.0 | 13.0 img/s, data wait 1%
+[15:51:59] [train] A_CvT ep1: loss 3.866 | DA-val AP50:95 0.4694 AP50 0.9468 | AP-10K val AP50:95 0.2714 | 13.0 img/s peak 7076 MB skipped 0
+[15:53:04] [train] A_CvT ep2 step 1600/9000 loss 3.859 gn 10.37 scale 4096.0 | 12.6 img/s, data wait 4%
+[15:54:04] [train] A_CvT ep2 step 1700/9000 loss 3.410 gn 16.71 scale 2048.0 | 13.1 img/s, data wait 2%
+[15:55:03] [train] A_CvT ep2 step 1800/9000 loss 4.249 gn 14.36 scale 2048.0 | 13.2 img/s, data wait 1%
+[15:56:01] [train] A_CvT ep2 step 1900/9000 loss 2.605 gn 6.36 scale 2048.0 | 13.3 img/s, data wait 1%
+[15:57:02] [train] A_CvT ep2 step 2000/9000 loss 2.885 gn 29.63 scale 2048.0 | 13.3 img/s, data wait 1%
+[15:58:02] [train] A_CvT ep2 step 2100/9000 loss 4.155 gn 8.81 scale 2048.0 | 13.3 img/s, data wait 1%
+[15:59:01] [train] A_CvT ep2 step 2200/9000 loss 2.702 gn 7.52 scale 2048.0 | 13.3 img/s, data wait 1%
+[16:00:05] [train] A_CvT ep2: loss 3.319 | DA-val AP50:95 0.5532 AP50 0.9509 | AP-10K val AP50:95 0.3623 | 13.3 img/s peak 7072 MB skipped 1
+[16:00:42] [train] A_CvT ep3 step 2300/9000 loss 4.185 gn 18.02 scale 2048.0 | 11.8 img/s, data wait 7%
+[16:01:40] [train] A_CvT ep3 step 2400/9000 loss 3.204 gn 26.28 scale 2048.0 | 13.1 img/s, data wait 3%
+[16:02:35] [train] A_CvT ep3 step 2500/9000 loss 3.434 gn 12.93 scale 2048.0 | 13.6 img/s, data wait 2%
+[16:03:30] [train] A_CvT ep3 step 2600/9000 loss 3.531 gn 8.94 scale 2048.0 | 13.9 img/s, data wait 1%
+[16:04:25] [train] A_CvT ep3 step 2700/9000 loss 2.501 gn 11.56 scale 2048.0 | 14.1 img/s, data wait 1%
+[16:05:19] [train] A_CvT ep3 step 2800/9000 loss 2.709 gn 7.36 scale 2048.0 | 14.2 img/s, data wait 1%
+[16:06:14] [train] A_CvT ep3 step 2900/9000 loss 4.159 gn 11.57 scale 2048.0 | 14.2 img/s, data wait 1%
+[16:07:07] [train] A_CvT ep3 step 3000/9000 loss 2.229 gn 6.25 scale 2048.0 | 14.3 img/s, data wait 1%
+[16:07:42] [train] A_CvT ep3: loss 3.052 | DA-val AP50:95 0.5835 AP50 0.9725 | AP-10K val AP50:95 0.3856 | 14.3 img/s peak 7072 MB skipped 0
+[16:08:45] [train] A_CvT ep4 step 3100/9000 loss 3.773 gn 10.89 scale 2048.0 | 13.3 img/s, data wait 5%
+[16:09:39] [train] A_CvT ep4 step 3200/9000 loss 2.825 gn 13.14 scale 1024.0 | 14.0 img/s, data wait 3%
+[16:10:34] [train] A_CvT ep4 step 3300/9000 loss 2.568 gn 35.02 scale 1024.0 | 14.2 img/s, data wait 2%
+[16:11:29] [train] A_CvT ep4 step 3400/9000 loss 2.232 gn 7.98 scale 1024.0 | 14.2 img/s, data wait 1%
+[16:12:24] [train] A_CvT ep4 step 3500/9000 loss 3.719 gn 7.76 scale 1024.0 | 14.3 img/s, data wait 1%
+[16:13:18] [train] A_CvT ep4 step 3600/9000 loss 2.307 gn 13.37 scale 1024.0 | 14.4 img/s, data wait 1%
+[16:14:12] [train] A_CvT ep4 step 3700/9000 loss 2.208 gn 9.56 scale 1024.0 | 14.5 img/s, data wait 1%
+[16:15:14] [train] A_CvT ep4: loss 2.763 | DA-val AP50:95 0.6063 AP50 0.9791 | AP-10K val AP50:95 0.4180 | 14.5 img/s peak 7072 MB skipped 1
+[16:15:48] [train] A_CvT ep5 step 3800/9000 loss 2.033 gn 7.52 scale 1024.0 | 12.4 img/s, data wait 9%
+[16:16:42] [train] A_CvT ep5 step 3900/9000 loss 2.083 gn 12.92 scale 1024.0 | 13.9 img/s, data wait 3%
+[16:17:36] [train] A_CvT ep5 step 4000/9000 loss 2.399 gn 6.73 scale 1024.0 | 14.3 img/s, data wait 2%
+[16:18:31] [train] A_CvT ep5 step 4100/9000 loss 2.668 gn 37.86 scale 1024.0 | 14.4 img/s, data wait 1%
+[16:19:26] [train] A_CvT ep5 step 4200/9000 loss 3.097 gn 9.15 scale 1024.0 | 14.4 img/s, data wait 1%
+[16:20:20] [train] A_CvT ep5 step 4300/9000 loss 2.165 gn 6.71 scale 1024.0 | 14.5 img/s, data wait 1%
+[16:21:14] [train] A_CvT ep5 step 4400/9000 loss 3.284 gn 8.38 scale 1024.0 | 14.5 img/s, data wait 1%
+[16:22:07] [train] A_CvT ep5 step 4500/9000 loss 2.617 gn 13.25 scale 1024.0 | 14.6 img/s, data wait 1%
+[16:22:42] [train] A_CvT ep5: loss 2.663 | DA-val AP50:95 0.6180 AP50 0.9790 | AP-10K val AP50:95 0.4426 | 14.6 img/s peak 7072 MB skipped 0
+[16:23:44] [train] A_CvT ep6 step 4600/9000 loss 2.957 gn 14.22 scale 1024.0 | 13.3 img/s, data wait 5%
+[16:24:39] [train] A_CvT ep6 step 4700/9000 loss 1.766 gn 14.28 scale 1024.0 | 14.0 img/s, data wait 3%
+[16:25:33] [train] A_CvT ep6 step 4800/9000 loss 2.192 gn 5.97 scale 1024.0 | 14.2 img/s, data wait 2%
+[16:26:27] [train] A_CvT ep6 step 4900/9000 loss 2.341 gn 8.24 scale 1024.0 | 14.4 img/s, data wait 1%
+[16:27:22] [train] A_CvT ep6 step 5000/9000 loss 2.278 gn 13.65 scale 1024.0 | 14.4 img/s, data wait 1%
+[16:28:16] [train] A_CvT ep6 step 5100/9000 loss 3.620 gn 26.87 scale 1024.0 | 14.5 img/s, data wait 1%
+[16:29:11] [train] A_CvT ep6 step 5200/9000 loss 1.882 gn 9.84 scale 2048.0 | 14.5 img/s, data wait 1%
+[16:30:12] [train] A_CvT ep6: loss 2.473 | DA-val AP50:95 0.6316 AP50 0.9811 | AP-10K val AP50:95 0.4475 | 14.5 img/s peak 7072 MB skipped 0
+[16:30:47] [train] A_CvT ep7 step 5300/9000 loss 4.185 gn 13.98 scale 2048.0 | 12.3 img/s, data wait 9%
+[16:31:41] [train] A_CvT ep7 step 5400/9000 loss 2.533 gn 6.31 scale 2048.0 | 13.9 img/s, data wait 3%
+[16:32:35] [train] A_CvT ep7 step 5500/9000 loss 2.776 gn 14.12 scale 2048.0 | 14.2 img/s, data wait 2%
+[16:33:30] [train] A_CvT ep7 step 5600/9000 loss 2.283 gn 10.98 scale 2048.0 | 14.4 img/s, data wait 1%
+[16:34:24] [train] A_CvT ep7 step 5700/9000 loss 2.080 gn 5.09 scale 2048.0 | 14.4 img/s, data wait 1%
+[16:35:18] [train] A_CvT ep7 step 5800/9000 loss 2.027 gn 13.20 scale 2048.0 | 14.5 img/s, data wait 1%
+[16:36:13] [train] A_CvT ep7 step 5900/9000 loss 1.767 gn 5.52 scale 2048.0 | 14.5 img/s, data wait 1%
+[16:37:06] [train] A_CvT ep7 step 6000/9000 loss 3.171 gn 86.05 scale 2048.0 | 14.6 img/s, data wait 1%
+[16:37:41] [train] A_CvT ep7: loss 2.363 | DA-val AP50:95 0.6560 AP50 0.9835 | AP-10K val AP50:95 0.4524 | 14.6 img/s peak 7072 MB skipped 0
+[16:38:44] [train] A_CvT ep8 step 6100/9000 loss 2.301 gn 8.42 scale 2048.0 | 13.2 img/s, data wait 4%
+[16:39:39] [train] A_CvT ep8 step 6200/9000 loss 1.748 gn 5.04 scale 2048.0 | 13.8 img/s, data wait 2%
+[16:40:35] [train] A_CvT ep8 step 6300/9000 loss 2.012 gn 4.75 scale 2048.0 | 14.0 img/s, data wait 1%
+[16:41:30] [train] A_CvT ep8 step 6400/9000 loss 2.479 gn 6.04 scale 2048.0 | 14.1 img/s, data wait 1%
+[16:42:25] [train] A_CvT ep8 step 6500/9000 loss 2.989 gn 14.34 scale 2048.0 | 14.2 img/s, data wait 1%
+[16:43:19] [train] A_CvT ep8 step 6600/9000 loss 2.029 gn 12.25 scale 2048.0 | 14.3 img/s, data wait 1%
+[16:44:14] [train] A_CvT ep8 step 6700/9000 loss 2.080 gn 8.21 scale 2048.0 | 14.3 img/s, data wait 1%
+[16:45:15] [train] A_CvT ep8: loss 2.249 | DA-val AP50:95 0.6483 AP50 0.9836 | AP-10K val AP50:95 0.4866 | 14.4 img/s peak 7072 MB skipped 0
+[16:45:49] [train] A_CvT ep9 step 6800/9000 loss 1.579 gn 5.60 scale 2048.0 | 12.4 img/s, data wait 8%
+[16:46:43] [train] A_CvT ep9 step 6900/9000 loss 1.501 gn 3.78 scale 2048.0 | 13.9 img/s, data wait 3%
+[16:47:38] [train] A_CvT ep9 step 7000/9000 loss 2.048 gn 9.53 scale 2048.0 | 14.2 img/s, data wait 2%
+[16:48:33] [train] A_CvT ep9 step 7100/9000 loss 1.893 gn 6.82 scale 2048.0 | 14.3 img/s, data wait 1%
+[16:49:27] [train] A_CvT ep9 step 7200/9000 loss 1.770 gn 8.06 scale 4096.0 | 14.4 img/s, data wait 1%
+[16:50:22] [train] A_CvT ep9 step 7300/9000 loss 3.537 gn 11.92 scale 2048.0 | 14.4 img/s, data wait 1%
+[16:51:16] [train] A_CvT ep9 step 7400/9000 loss 1.457 gn 3.93 scale 2048.0 | 14.5 img/s, data wait 1%
+[16:52:09] [train] A_CvT ep9 step 7500/9000 loss 2.969 gn 11.34 scale 2048.0 | 14.6 img/s, data wait 1%
+[16:52:44] [train] A_CvT ep9: loss 2.199 | DA-val AP50:95 0.6618 AP50 0.9852 | AP-10K val AP50:95 0.4891 | 14.6 img/s peak 7072 MB skipped 1
+[16:53:46] [train] A_CvT ep10 step 7600/9000 loss 3.098 gn 12.91 scale 2048.0 | 13.4 img/s, data wait 5%
+[16:54:41] [train] A_CvT ep10 step 7700/9000 loss 2.107 gn 7.21 scale 2048.0 | 14.0 img/s, data wait 2%
+[16:55:35] [train] A_CvT ep10 step 7800/9000 loss 2.192 gn 7.39 scale 2048.0 | 14.2 img/s, data wait 2%
+[16:56:30] [train] A_CvT ep10 step 7900/9000 loss 2.627 gn 14.62 scale 2048.0 | 14.3 img/s, data wait 1%
+[16:57:24] [train] A_CvT ep10 step 8000/9000 loss 2.129 gn 9.32 scale 2048.0 | 14.4 img/s, data wait 1%
+[16:58:19] [train] A_CvT ep10 step 8100/9000 loss 2.133 gn 4.09 scale 2048.0 | 14.4 img/s, data wait 1%
+[16:59:13] [train] A_CvT ep10 step 8200/9000 loss 2.476 gn 5.54 scale 2048.0 | 14.5 img/s, data wait 1%
+[17:00:13] [train] A_CvT ep10: loss 2.120 | DA-val AP50:95 0.6644 AP50 0.9869 | AP-10K val AP50:95 0.4906 | 14.5 img/s peak 7072 MB skipped 0
+[17:00:48] [train] A_CvT ep11 step 8300/9000 loss 1.915 gn 6.62 scale 2048.0 | 12.3 img/s, data wait 8%
+[17:01:43] [train] A_CvT ep11 step 8400/9000 loss 1.711 gn 6.15 scale 2048.0 | 13.8 img/s, data wait 3%
+[17:02:37] [train] A_CvT ep11 step 8500/9000 loss 2.074 gn 5.70 scale 2048.0 | 14.1 img/s, data wait 2%
+[17:03:32] [train] A_CvT ep11 step 8600/9000 loss 1.554 gn 16.67 scale 2048.0 | 14.3 img/s, data wait 1%
+[17:04:27] [train] A_CvT ep11 step 8700/9000 loss 2.254 gn 6.43 scale 2048.0 | 14.4 img/s, data wait 1%
+[17:05:21] [train] A_CvT ep11 step 8800/9000 loss 3.969 gn 14.43 scale 2048.0 | 14.4 img/s, data wait 1%
+[17:06:15] [train] A_CvT ep11 step 8900/9000 loss 2.372 gn 13.11 scale 2048.0 | 14.5 img/s, data wait 1%
+[17:07:08] [train] A_CvT ep11 step 9000/9000 loss 1.356 gn 4.92 scale 2048.0 | 14.6 img/s, data wait 1%
+[17:07:42] [train] A_CvT ep11: loss 2.124 | DA-val AP50:95 0.6634 AP50 0.9869 | AP-10K val AP50:95 0.4973 | 14.6 img/s peak 7072 MB skipped 0
+[17:08:18] [train] A_CvT DONE best ep10 DA-val AP50:95 0.6644 thr 0.275/0.325 tau 0.783
+[17:09:44] [eval] A_CvT wb_test: AP50:95 0.5038 AP50 0.8476 R 0.7802 P 0.8637
+[17:10:39] [eval] A_CvT ap_test: AP50:95 0.4916 AP50 0.8936 R 0.8083 P 0.9145
+[17:11:48] [train] B_CvT_DepthInput ep0 step 100/9000 loss 10.055 gn 23.76 scale 8192.0 | 11.7 img/s, data wait 5%
+[17:12:45] [train] B_CvT_DepthInput ep0 step 200/9000 loss 6.026 gn 16.70 scale 4096.0 | 12.8 img/s, data wait 3%
+[17:13:41] [train] B_CvT_DepthInput ep0 step 300/9000 loss 6.366 gn 18.53 scale 4096.0 | 13.3 img/s, data wait 2%
+[17:14:37] [train] B_CvT_DepthInput ep0 step 400/9000 loss 6.858 gn 22.21 scale 4096.0 | 13.5 img/s, data wait 2%
+[17:15:33] [train] B_CvT_DepthInput ep0 step 500/9000 loss 5.364 gn 17.84 scale 4096.0 | 13.7 img/s, data wait 1%
+[17:16:29] [train] B_CvT_DepthInput ep0 step 600/9000 loss 5.642 gn 22.58 scale 2048.0 | 13.8 img/s, data wait 1%
+[17:17:24] [train] B_CvT_DepthInput ep0 step 700/9000 loss 5.208 gn 19.37 scale 2048.0 | 13.9 img/s, data wait 1%
+[17:18:28] [train] B_CvT_DepthInput ep0: loss 7.122 | DA-val AP50:95 0.3646 AP50 0.8883 | AP-10K val AP50:95 0.1569 | 13.9 img/s peak 7316 MB skipped 5
+[17:19:07] [train] B_CvT_DepthInput ep1 step 800/9000 loss 4.945 gn 22.43 scale 1024.0 | 10.9 img/s, data wait 11%
+[17:20:04] [train] B_CvT_DepthInput ep1 step 900/9000 loss 3.907 gn 17.81 scale 1024.0 | 12.9 img/s, data wait 4%
+[17:21:00] [train] B_CvT_DepthInput ep1 step 1000/9000 loss 3.877 gn 11.11 scale 1024.0 | 13.4 img/s, data wait 3%
+[17:21:56] [train] B_CvT_DepthInput ep1 step 1100/9000 loss 4.169 gn 9.75 scale 1024.0 | 13.6 img/s, data wait 2%
+[17:22:53] [train] B_CvT_DepthInput ep1 step 1200/9000 loss 3.850 gn 9.66 scale 1024.0 | 13.7 img/s, data wait 2%
+[17:23:49] [train] B_CvT_DepthInput ep1 step 1300/9000 loss 3.148 gn 12.46 scale 1024.0 | 13.8 img/s, data wait 1%
+[17:24:46] [train] B_CvT_DepthInput ep1 step 1400/9000 loss 3.323 gn 30.96 scale 1024.0 | 13.9 img/s, data wait 1%
+[17:25:40] [train] B_CvT_DepthInput ep1 step 1500/9000 loss 6.897 gn 13.71 scale 1024.0 | 14.0 img/s, data wait 1%
+[17:26:18] [train] B_CvT_DepthInput ep1: loss 3.916 | DA-val AP50:95 0.4312 AP50 0.9050 | AP-10K val AP50:95 0.2179 | 14.0 img/s peak 7309 MB skipped 1
+[17:27:22] [train] B_CvT_DepthInput ep2 step 1600/9000 loss 4.139 gn 12.89 scale 1024.0 | 12.9 img/s, data wait 5%
+[17:28:18] [train] B_CvT_DepthInput ep2 step 1700/9000 loss 2.932 gn 13.31 scale 1024.0 | 13.6 img/s, data wait 3%
+[17:29:14] [train] B_CvT_DepthInput ep2 step 1800/9000 loss 3.537 gn 11.25 scale 1024.0 | 13.8 img/s, data wait 2%
+[17:30:11] [train] B_CvT_DepthInput ep2 step 1900/9000 loss 2.551 gn 13.05 scale 1024.0 | 13.9 img/s, data wait 2%
+[17:31:09] [train] B_CvT_DepthInput ep2 step 2000/9000 loss 3.031 gn 20.30 scale 1024.0 | 13.9 img/s, data wait 1%
+[17:32:06] [train] B_CvT_DepthInput ep2 step 2100/9000 loss 4.251 gn 7.81 scale 1024.0 | 13.9 img/s, data wait 1%
+[17:33:02] [train] B_CvT_DepthInput ep2 step 2200/9000 loss 2.587 gn 6.79 scale 1024.0 | 13.9 img/s, data wait 1%
+[17:34:08] [train] B_CvT_DepthInput ep2: loss 3.328 | DA-val AP50:95 0.5455 AP50 0.9611 | AP-10K val AP50:95 0.3677 | 13.9 img/s peak 7309 MB skipped 0
+[17:34:49] [train] B_CvT_DepthInput ep3 step 2300/9000 loss 5.192 gn 18.82 scale 1024.0 | 10.5 img/s, data wait 11%
+[17:35:47] [train] B_CvT_DepthInput ep3 step 2400/9000 loss 2.665 gn 8.89 scale 1024.0 | 12.4 img/s, data wait 4%
+[17:36:44] [train] B_CvT_DepthInput ep3 step 2500/9000 loss 3.203 gn 10.30 scale 1024.0 | 13.0 img/s, data wait 3%
+[17:37:41] [train] B_CvT_DepthInput ep3 step 2600/9000 loss 3.300 gn 9.12 scale 1024.0 | 13.3 img/s, data wait 2%
+[17:38:38] [train] B_CvT_DepthInput ep3 step 2700/9000 loss 2.706 gn 14.79 scale 1024.0 | 13.5 img/s, data wait 2%
+[17:39:35] [train] B_CvT_DepthInput ep3 step 2800/9000 loss 2.602 gn 7.72 scale 2048.0 | 13.6 img/s, data wait 1%
+[17:40:31] [train] B_CvT_DepthInput ep3 step 2900/9000 loss 3.818 gn 11.52 scale 2048.0 | 13.7 img/s, data wait 1%
+[17:41:29] [train] B_CvT_DepthInput ep3 step 3000/9000 loss 2.225 gn 6.18 scale 2048.0 | 13.7 img/s, data wait 1%
+[17:42:08] [train] B_CvT_DepthInput ep3: loss 3.031 | DA-val AP50:95 0.5648 AP50 0.9670 | AP-10K val AP50:95 0.4066 | 13.7 img/s peak 7309 MB skipped 0
+[17:43:19] [train] B_CvT_DepthInput ep4 step 3100/9000 loss 3.604 gn 11.63 scale 2048.0 | 11.8 img/s, data wait 7%
+[17:44:16] [train] B_CvT_DepthInput ep4 step 3200/9000 loss 2.836 gn 6.54 scale 2048.0 | 12.8 img/s, data wait 4%
+[17:45:13] [train] B_CvT_DepthInput ep4 step 3300/9000 loss 2.415 gn 7.47 scale 2048.0 | 13.1 img/s, data wait 3%
+[17:46:10] [train] B_CvT_DepthInput ep4 step 3400/9000 loss 2.109 gn 45.78 scale 2048.0 | 13.4 img/s, data wait 2%
+[17:47:07] [train] B_CvT_DepthInput ep4 step 3500/9000 loss 4.205 gn 8.24 scale 2048.0 | 13.5 img/s, data wait 2%
+[17:48:04] [train] B_CvT_DepthInput ep4 step 3600/9000 loss 2.230 gn 10.44 scale 2048.0 | 13.6 img/s, data wait 1%
+[17:49:00] [train] B_CvT_DepthInput ep4 step 3700/9000 loss 2.107 gn 14.19 scale 2048.0 | 13.7 img/s, data wait 1%
+[17:50:06] [train] B_CvT_DepthInput ep4: loss 2.757 | DA-val AP50:95 0.6041 AP50 0.9766 | AP-10K val AP50:95 0.4150 | 13.7 img/s peak 7309 MB skipped 0
+[17:50:45] [train] B_CvT_DepthInput ep5 step 3800/9000 loss 2.076 gn 5.35 scale 2048.0 | 11.0 img/s, data wait 10%
+[17:51:43] [train] B_CvT_DepthInput ep5 step 3900/9000 loss 2.279 gn 13.87 scale 2048.0 | 12.8 img/s, data wait 4%
+[17:52:40] [train] B_CvT_DepthInput ep5 step 4000/9000 loss 2.350 gn 6.62 scale 2048.0 | 13.2 img/s, data wait 2%
+[17:53:38] [train] B_CvT_DepthInput ep5 step 4100/9000 loss 2.605 gn 14.40 scale 2048.0 | 13.4 img/s, data wait 2%
+[17:54:35] [train] B_CvT_DepthInput ep5 step 4200/9000 loss 3.046 gn 10.93 scale 2048.0 | 13.5 img/s, data wait 1%
+[17:55:33] [train] B_CvT_DepthInput ep5 step 4300/9000 loss 2.085 gn 6.34 scale 2048.0 | 13.6 img/s, data wait 1%
+[17:56:34] [train] B_CvT_DepthInput ep5 step 4400/9000 loss 3.394 gn 8.11 scale 2048.0 | 13.5 img/s, data wait 1%
+[17:57:34] [train] B_CvT_DepthInput ep5 step 4500/9000 loss 2.473 gn 15.04 scale 2048.0 | 13.5 img/s, data wait 1%
+[17:58:12] [train] B_CvT_DepthInput ep5: loss 2.659 | DA-val AP50:95 0.6134 AP50 0.9745 | AP-10K val AP50:95 0.4565 | 13.5 img/s peak 7309 MB skipped 0
+[17:59:23] [train] B_CvT_DepthInput ep6 step 4600/9000 loss 2.750 gn 10.21 scale 2048.0 | 11.7 img/s, data wait 8%
+[18:00:25] [train] B_CvT_DepthInput ep6 step 4700/9000 loss 1.780 gn 15.86 scale 2048.0 | 12.3 img/s, data wait 4%
+[18:01:27] [train] B_CvT_DepthInput ep6 step 4800/9000 loss 2.185 gn 5.74 scale 4096.0 | 12.5 img/s, data wait 3%
+[18:02:28] [train] B_CvT_DepthInput ep6 step 4900/9000 loss 2.329 gn 8.89 scale 4096.0 | 12.6 img/s, data wait 2%
+[18:03:29] [train] B_CvT_DepthInput ep6 step 5000/9000 loss 2.248 gn 7.55 scale 2048.0 | 12.7 img/s, data wait 2%
+[18:04:29] [train] B_CvT_DepthInput ep6 step 5100/9000 loss 3.243 gn 15.81 scale 2048.0 | 12.8 img/s, data wait 1%
+[18:05:30] [train] B_CvT_DepthInput ep6 step 5200/9000 loss 1.761 gn 13.20 scale 2048.0 | 12.9 img/s, data wait 1%
+[18:06:36] [train] B_CvT_DepthInput ep6: loss 2.453 | DA-val AP50:95 0.6289 AP50 0.9740 | AP-10K val AP50:95 0.4450 | 12.9 img/s peak 7309 MB skipped 1
+[18:07:17] [train] B_CvT_DepthInput ep7 step 5300/9000 loss 4.182 gn 10.84 scale 2048.0 | 10.6 img/s, data wait 11%
+[18:08:18] [train] B_CvT_DepthInput ep7 step 5400/9000 loss 2.845 gn 11.29 scale 2048.0 | 12.1 img/s, data wait 4%
+[18:09:19] [train] B_CvT_DepthInput ep7 step 5500/9000 loss 2.697 gn 8.29 scale 1024.0 | 12.5 img/s, data wait 3%
+[18:10:22] [train] B_CvT_DepthInput ep7 step 5600/9000 loss 2.180 gn 9.53 scale 1024.0 | 12.6 img/s, data wait 2%
+[18:11:24] [train] B_CvT_DepthInput ep7 step 5700/9000 loss 1.958 gn 15.82 scale 1024.0 | 12.6 img/s, data wait 2%
+[18:12:26] [train] B_CvT_DepthInput ep7 step 5800/9000 loss 1.939 gn 10.35 scale 1024.0 | 12.7 img/s, data wait 1%
+[18:13:29] [train] B_CvT_DepthInput ep7 step 5900/9000 loss 1.767 gn 7.35 scale 1024.0 | 12.7 img/s, data wait 1%
+[18:14:27] [train] B_CvT_DepthInput ep7 step 6000/9000 loss 2.958 gn 11.14 scale 1024.0 | 12.8 img/s, data wait 1%
+[18:15:06] [train] B_CvT_DepthInput ep7: loss 2.353 | DA-val AP50:95 0.6538 AP50 0.9814 | AP-10K val AP50:95 0.4333 | 12.8 img/s peak 7309 MB skipped 1
+[18:16:15] [train] B_CvT_DepthInput ep8 step 6100/9000 loss 2.230 gn 6.72 scale 1024.0 | 12.0 img/s, data wait 5%
+[18:17:15] [train] B_CvT_DepthInput ep8 step 6200/9000 loss 1.859 gn 3.34 scale 1024.0 | 12.6 img/s, data wait 3%
+[18:18:15] [train] B_CvT_DepthInput ep8 step 6300/9000 loss 1.958 gn 6.38 scale 1024.0 | 12.8 img/s, data wait 2%
+[18:19:15] [train] B_CvT_DepthInput ep8 step 6400/9000 loss 2.499 gn 4.51 scale 1024.0 | 12.9 img/s, data wait 1%
+[18:20:13] [train] B_CvT_DepthInput ep8 step 6500/9000 loss 2.964 gn 5.84 scale 1024.0 | 13.1 img/s, data wait 1%
+[18:21:14] [train] B_CvT_DepthInput ep8 step 6600/9000 loss 1.963 gn 7.20 scale 1024.0 | 13.1 img/s, data wait 1%
+[18:22:14] [train] B_CvT_DepthInput ep8 step 6700/9000 loss 2.075 gn 10.22 scale 1024.0 | 13.2 img/s, data wait 1%
+[18:23:19] [train] B_CvT_DepthInput ep8: loss 2.237 | DA-val AP50:95 0.6520 AP50 0.9830 | AP-10K val AP50:95 0.4902 | 13.2 img/s peak 7309 MB skipped 0
+[18:23:59] [train] B_CvT_DepthInput ep9 step 6800/9000 loss 1.577 gn 6.78 scale 1024.0 | 10.6 img/s, data wait 10%
+[18:24:59] [train] B_CvT_DepthInput ep9 step 6900/9000 loss 1.476 gn 2.30 scale 1024.0 | 12.3 img/s, data wait 4%
+[18:25:59] [train] B_CvT_DepthInput ep9 step 7000/9000 loss 2.391 gn 22.91 scale 1024.0 | 12.6 img/s, data wait 2%
+[18:27:00] [train] B_CvT_DepthInput ep9 step 7100/9000 loss 1.830 gn 7.18 scale 1024.0 | 12.8 img/s, data wait 2%
+[18:28:02] [train] B_CvT_DepthInput ep9 step 7200/9000 loss 1.686 gn 5.49 scale 1024.0 | 12.8 img/s, data wait 1%
+[18:29:03] [train] B_CvT_DepthInput ep9 step 7300/9000 loss 3.390 gn 20.27 scale 1024.0 | 12.9 img/s, data wait 1%
+[18:30:04] [train] B_CvT_DepthInput ep9 step 7400/9000 loss 1.583 gn 4.10 scale 1024.0 | 12.9 img/s, data wait 1%
+[18:31:04] [train] B_CvT_DepthInput ep9 step 7500/9000 loss 2.845 gn 14.45 scale 2048.0 | 13.0 img/s, data wait 1%
+[18:31:43] [train] B_CvT_DepthInput ep9: loss 2.197 | DA-val AP50:95 0.6623 AP50 0.9827 | AP-10K val AP50:95 0.4753 | 13.0 img/s peak 7309 MB skipped 0
+[18:32:53] [train] B_CvT_DepthInput ep10 step 7600/9000 loss 2.929 gn 11.89 scale 2048.0 | 11.9 img/s, data wait 8%
+[18:33:53] [train] B_CvT_DepthInput ep10 step 7700/9000 loss 2.183 gn 15.24 scale 2048.0 | 12.5 img/s, data wait 4%
+[18:34:53] [train] B_CvT_DepthInput ep10 step 7800/9000 loss 2.104 gn 8.68 scale 2048.0 | 12.8 img/s, data wait 3%
+[18:35:54] [train] B_CvT_DepthInput ep10 step 7900/9000 loss 2.652 gn 28.83 scale 2048.0 | 12.9 img/s, data wait 2%
+[18:36:55] [train] B_CvT_DepthInput ep10 step 8000/9000 loss 2.176 gn 21.04 scale 2048.0 | 12.9 img/s, data wait 2%
+[18:37:57] [train] B_CvT_DepthInput ep10 step 8100/9000 loss 2.133 gn 4.90 scale 2048.0 | 12.9 img/s, data wait 1%
+[18:38:57] [train] B_CvT_DepthInput ep10 step 8200/9000 loss 2.426 gn 9.74 scale 2048.0 | 13.0 img/s, data wait 1%
+[18:40:04] [train] B_CvT_DepthInput ep10: loss 2.124 | DA-val AP50:95 0.6654 AP50 0.9850 | AP-10K val AP50:95 0.4873 | 13.0 img/s peak 7309 MB skipped 0
+[18:40:44] [train] B_CvT_DepthInput ep11 step 8300/9000 loss 1.902 gn 6.76 scale 2048.0 | 10.6 img/s, data wait 11%
+[18:41:46] [train] B_CvT_DepthInput ep11 step 8400/9000 loss 1.660 gn 7.85 scale 2048.0 | 12.1 img/s, data wait 4%
+[18:42:46] [train] B_CvT_DepthInput ep11 step 8500/9000 loss 2.099 gn 6.40 scale 2048.0 | 12.6 img/s, data wait 3%
+[18:43:47] [train] B_CvT_DepthInput ep11 step 8600/9000 loss 1.455 gn 5.71 scale 2048.0 | 12.7 img/s, data wait 2%
+[18:44:47] [train] B_CvT_DepthInput ep11 step 8700/9000 loss 2.270 gn 7.25 scale 2048.0 | 12.8 img/s, data wait 2%
+[18:45:47] [train] B_CvT_DepthInput ep11 step 8800/9000 loss 3.128 gn 19.44 scale 2048.0 | 12.9 img/s, data wait 1%
+[18:46:48] [train] B_CvT_DepthInput ep11 step 8900/9000 loss 2.208 gn 7.63 scale 2048.0 | 13.0 img/s, data wait 1%
+[18:47:50] [train] B_CvT_DepthInput ep11 step 9000/9000 loss 1.268 gn 4.08 scale 2048.0 | 13.0 img/s, data wait 1%
+[18:48:28] [train] B_CvT_DepthInput ep11: loss 2.123 | DA-val AP50:95 0.6625 AP50 0.9838 | AP-10K val AP50:95 0.4920 | 12.9 img/s peak 7309 MB skipped 0
+[18:49:10] [train] B_CvT_DepthInput DONE best ep10 DA-val AP50:95 0.6654 thr 0.400/0.350 tau 0.732
+[18:50:37] [eval] B_CvT_DepthInput wb_test: AP50:95 0.4963 AP50 0.8348 R 0.7189 P 0.8747
+[18:51:37] [eval] B_CvT_DepthInput ap_test: AP50:95 0.4837 AP50 0.8944 R 0.7927 P 0.9309
+[18:52:55] [train] C_CvT_DepthAttn ep0 step 100/9000 loss 10.113 gn 27.46 scale 8192.0 | 10.3 img/s, data wait 4%
+[18:54:05] [train] C_CvT_DepthAttn ep0 step 200/9000 loss 6.037 gn 17.31 scale 4096.0 | 10.9 img/s, data wait 2%
+[18:55:13] [train] C_CvT_DepthAttn ep0 step 300/9000 loss 6.268 gn 13.63 scale 4096.0 | 11.1 img/s, data wait 1%
+[18:56:21] [train] C_CvT_DepthAttn ep0 step 400/9000 loss 6.107 gn 25.60 scale 4096.0 | 11.3 img/s, data wait 1%
+[18:57:30] [train] C_CvT_DepthAttn ep0 step 500/9000 loss 5.415 gn 21.93 scale 4096.0 | 11.4 img/s, data wait 1%
+[18:58:37] [train] C_CvT_DepthAttn ep0 step 600/9000 loss 5.717 gn 11.58 scale 4096.0 | 11.5 img/s, data wait 1%
+[18:59:44] [train] C_CvT_DepthAttn ep0 step 700/9000 loss 4.902 gn 22.80 scale 4096.0 | 11.5 img/s, data wait 1%
+[19:00:59] [train] C_CvT_DepthAttn ep0: loss 7.116 | DA-val AP50:95 0.4036 AP50 0.8679 | AP-10K val AP50:95 0.1381 | 11.5 img/s peak 7617 MB skipped 4
+[19:01:45] [train] C_CvT_DepthAttn ep1 step 800/9000 loss 4.614 gn 20.88 scale 4096.0 | 9.2 img/s, data wait 11%
+[19:02:52] [train] C_CvT_DepthAttn ep1 step 900/9000 loss 3.670 gn 18.68 scale 4096.0 | 10.8 img/s, data wait 4%
+[19:03:55] [train] C_CvT_DepthAttn ep1 step 1000/9000 loss 3.544 gn 14.50 scale 4096.0 | 11.5 img/s, data wait 3%
+[19:04:58] [train] C_CvT_DepthAttn ep1 step 1100/9000 loss 4.352 gn 10.27 scale 2048.0 | 11.8 img/s, data wait 2%
+[19:06:00] [train] C_CvT_DepthAttn ep1 step 1200/9000 loss 4.037 gn 15.32 scale 2048.0 | 12.0 img/s, data wait 2%
+[19:07:02] [train] C_CvT_DepthAttn ep1 step 1300/9000 loss 3.359 gn 17.07 scale 2048.0 | 12.2 img/s, data wait 1%
+[19:08:04] [train] C_CvT_DepthAttn ep1 step 1400/9000 loss 3.068 gn 16.72 scale 2048.0 | 12.3 img/s, data wait 1%
+[19:09:04] [train] C_CvT_DepthAttn ep1 step 1500/9000 loss 6.476 gn 24.99 scale 2048.0 | 12.4 img/s, data wait 1%
+[19:09:44] [train] C_CvT_DepthAttn ep1: loss 3.882 | DA-val AP50:95 0.4657 AP50 0.9419 | AP-10K val AP50:95 0.3176 | 12.4 img/s peak 7614 MB skipped 1
+[19:10:56] [train] C_CvT_DepthAttn ep2 step 1600/9000 loss 4.113 gn 16.92 scale 2048.0 | 11.6 img/s, data wait 6%
+[19:11:57] [train] C_CvT_DepthAttn ep2 step 1700/9000 loss 2.991 gn 14.83 scale 2048.0 | 12.3 img/s, data wait 3%
+[19:12:58] [train] C_CvT_DepthAttn ep2 step 1800/9000 loss 4.295 gn 19.89 scale 2048.0 | 12.5 img/s, data wait 2%
+[19:14:01] [train] C_CvT_DepthAttn ep2 step 1900/9000 loss 2.461 gn 10.74 scale 2048.0 | 12.6 img/s, data wait 2%
+[19:15:02] [train] C_CvT_DepthAttn ep2 step 2000/9000 loss 3.031 gn 9.45 scale 2048.0 | 12.7 img/s, data wait 1%
+[19:16:04] [train] C_CvT_DepthAttn ep2 step 2100/9000 loss 4.553 gn 7.43 scale 2048.0 | 12.7 img/s, data wait 1%
+[19:17:04] [train] C_CvT_DepthAttn ep2 step 2200/9000 loss 2.456 gn 13.13 scale 2048.0 | 12.8 img/s, data wait 1%
+[19:18:14] [train] C_CvT_DepthAttn ep2: loss 3.328 | DA-val AP50:95 0.5595 AP50 0.9507 | AP-10K val AP50:95 0.3602 | 12.8 img/s peak 7614 MB skipped 0
+[19:18:55] [train] C_CvT_DepthAttn ep3 step 2300/9000 loss 4.463 gn 57.29 scale 2048.0 | 10.5 img/s, data wait 8%
+[19:19:56] [train] C_CvT_DepthAttn ep3 step 2400/9000 loss 2.768 gn 10.39 scale 2048.0 | 12.1 img/s, data wait 3%
+[19:20:58] [train] C_CvT_DepthAttn ep3 step 2500/9000 loss 3.058 gn 7.09 scale 2048.0 | 12.4 img/s, data wait 2%
+[19:22:00] [train] C_CvT_DepthAttn ep3 step 2600/9000 loss 3.482 gn 11.53 scale 2048.0 | 12.6 img/s, data wait 1%
+[19:23:02] [train] C_CvT_DepthAttn ep3 step 2700/9000 loss 2.472 gn 14.88 scale 2048.0 | 12.6 img/s, data wait 1%
+[19:24:03] [train] C_CvT_DepthAttn ep3 step 2800/9000 loss 3.096 gn 9.62 scale 2048.0 | 12.7 img/s, data wait 1%
+[19:25:05] [train] C_CvT_DepthAttn ep3 step 2900/9000 loss 3.884 gn 9.86 scale 2048.0 | 12.8 img/s, data wait 1%
+[19:26:06] [train] C_CvT_DepthAttn ep3 step 3000/9000 loss 2.237 gn 6.77 scale 2048.0 | 12.8 img/s, data wait 1%
+[19:26:48] [train] C_CvT_DepthAttn ep3: loss 3.021 | DA-val AP50:95 0.5830 AP50 0.9742 | AP-10K val AP50:95 0.3865 | 12.8 img/s peak 7614 MB skipped 0
+[19:28:03] [train] C_CvT_DepthAttn ep4 step 3100/9000 loss 3.613 gn 12.75 scale 4096.0 | 11.1 img/s, data wait 7%
+[19:29:05] [train] C_CvT_DepthAttn ep4 step 3200/9000 loss 2.766 gn 13.72 scale 2048.0 | 11.9 img/s, data wait 4%
+[19:30:06] [train] C_CvT_DepthAttn ep4 step 3300/9000 loss 2.247 gn 10.02 scale 2048.0 | 12.3 img/s, data wait 3%
+[19:31:07] [train] C_CvT_DepthAttn ep4 step 3400/9000 loss 2.160 gn 6.31 scale 2048.0 | 12.5 img/s, data wait 2%
+[19:32:09] [train] C_CvT_DepthAttn ep4 step 3500/9000 loss 4.107 gn 9.59 scale 2048.0 | 12.6 img/s, data wait 2%
+[19:33:12] [train] C_CvT_DepthAttn ep4 step 3600/9000 loss 2.326 gn 15.27 scale 2048.0 | 12.6 img/s, data wait 1%
+[19:34:13] [train] C_CvT_DepthAttn ep4 step 3700/9000 loss 2.071 gn 7.56 scale 2048.0 | 12.7 img/s, data wait 1%
+[19:35:27] [train] C_CvT_DepthAttn ep4: loss 2.771 | DA-val AP50:95 0.6074 AP50 0.9800 | AP-10K val AP50:95 0.4174 | 12.6 img/s peak 7614 MB skipped 1
+[19:36:08] [train] C_CvT_DepthAttn ep5 step 3800/9000 loss 1.932 gn 8.21 scale 2048.0 | 10.3 img/s, data wait 8%
+[19:37:16] [train] C_CvT_DepthAttn ep5 step 3900/9000 loss 2.261 gn 7.81 scale 2048.0 | 11.3 img/s, data wait 3%
+[19:38:19] [train] C_CvT_DepthAttn ep5 step 4000/9000 loss 2.369 gn 10.91 scale 2048.0 | 11.8 img/s, data wait 2%
+[19:39:21] [train] C_CvT_DepthAttn ep5 step 4100/9000 loss 2.509 gn 11.29 scale 2048.0 | 12.1 img/s, data wait 1%
+[19:40:23] [train] C_CvT_DepthAttn ep5 step 4200/9000 loss 3.059 gn 9.94 scale 2048.0 | 12.3 img/s, data wait 1%
+[19:41:26] [train] C_CvT_DepthAttn ep5 step 4300/9000 loss 2.182 gn 6.19 scale 2048.0 | 12.4 img/s, data wait 1%
+[19:42:29] [train] C_CvT_DepthAttn ep5 step 4400/9000 loss 3.101 gn 8.28 scale 2048.0 | 12.4 img/s, data wait 1%
+[19:43:30] [train] C_CvT_DepthAttn ep5 step 4500/9000 loss 2.761 gn 15.26 scale 2048.0 | 12.5 img/s, data wait 1%
+[19:44:10] [train] C_CvT_DepthAttn ep5: loss 2.657 | DA-val AP50:95 0.6329 AP50 0.9774 | AP-10K val AP50:95 0.4614 | 12.5 img/s peak 7614 MB skipped 0
+[19:45:21] [train] C_CvT_DepthAttn ep6 step 4600/9000 loss 2.562 gn 14.29 scale 2048.0 | 11.7 img/s, data wait 4%
+[19:46:23] [train] C_CvT_DepthAttn ep6 step 4700/9000 loss 1.821 gn 15.06 scale 2048.0 | 12.3 img/s, data wait 2%
+[19:47:27] [train] C_CvT_DepthAttn ep6 step 4800/9000 loss 2.050 gn 5.05 scale 2048.0 | 12.4 img/s, data wait 2%
+[19:48:29] [train] C_CvT_DepthAttn ep6 step 4900/9000 loss 2.361 gn 5.90 scale 2048.0 | 12.5 img/s, data wait 1%
+[19:49:31] [train] C_CvT_DepthAttn ep6 step 5000/9000 loss 2.381 gn 31.42 scale 2048.0 | 12.6 img/s, data wait 1%
+[19:50:33] [train] C_CvT_DepthAttn ep6 step 5100/9000 loss 3.604 gn 9.82 scale 2048.0 | 12.6 img/s, data wait 1%
+[19:51:35] [train] C_CvT_DepthAttn ep6 step 5200/9000 loss 1.746 gn 10.61 scale 4096.0 | 12.7 img/s, data wait 1%
+[19:52:45] [train] C_CvT_DepthAttn ep6: loss 2.461 | DA-val AP50:95 0.6476 AP50 0.9733 | AP-10K val AP50:95 0.4660 | 12.7 img/s peak 7614 MB skipped 0
+[19:53:26] [train] C_CvT_DepthAttn ep7 step 5300/9000 loss 4.372 gn 16.59 scale 4096.0 | 10.4 img/s, data wait 11%
+[19:54:28] [train] C_CvT_DepthAttn ep7 step 5400/9000 loss 2.596 gn 6.72 scale 4096.0 | 12.0 img/s, data wait 4%
+[19:55:29] [train] C_CvT_DepthAttn ep7 step 5500/9000 loss 2.724 gn 15.39 scale 4096.0 | 12.3 img/s, data wait 3%
+[19:56:31] [train] C_CvT_DepthAttn ep7 step 5600/9000 loss 2.219 gn 6.65 scale 4096.0 | 12.5 img/s, data wait 2%
+[19:57:33] [train] C_CvT_DepthAttn ep7 step 5700/9000 loss 1.956 gn 7.83 scale 4096.0 | 12.6 img/s, data wait 1%
+[20:40:46] process start pid=1 argv=[] cwd=/workspace
+[20:40:48] === RhinoViT V3-CvT-D --mode all | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128 | original V3 code sha256 618c68029ba8
+[20:40:48] [verify] done earlier -> skipped
+[20:40:48] [smoke] passed earlier -> skipped
+[20:42:25] [estimate] {"Baseline": 1.67, "A_CvT": 1.87, "B_CvT_DepthInput": 1.98, "C_CvT_DepthAttn": 2.12} h train; total ~8.5 h, ~3.2 GB
+[20:43:53] [train] Baseline: finished earlier -> skipped
+[20:43:53] [train] A_CvT: finished earlier -> skipped
+[20:43:53] [train] B_CvT_DepthInput: finished earlier -> skipped
+[20:44:00] [train] C_CvT_DepthAttn: resuming at epoch 7
+[20:45:18] [train] C_CvT_DepthAttn ep7 step 5300/9000 loss 4.381 gn 16.60 scale 4096.0 | 5.1 img/s, data wait 9%
+[20:46:27] [train] C_CvT_DepthAttn ep7 step 5400/9000 loss 2.598 gn 7.54 scale 4096.0 | 8.2 img/s, data wait 5%
+[20:47:38] [train] C_CvT_DepthAttn ep7 step 5500/9000 loss 2.802 gn 18.79 scale 4096.0 | 9.2 img/s, data wait 3%
+[20:48:48] [train] C_CvT_DepthAttn ep7 step 5600/9000 loss 2.193 gn 5.97 scale 4096.0 | 9.7 img/s, data wait 3%
+[20:49:58] [train] C_CvT_DepthAttn ep7 step 5700/9000 loss 1.890 gn 8.25 scale 4096.0 | 10.1 img/s, data wait 2%
+[20:51:07] [train] C_CvT_DepthAttn ep7 step 5800/9000 loss 2.011 gn 6.11 scale 4096.0 | 10.3 img/s, data wait 2%
+[20:52:17] [train] C_CvT_DepthAttn ep7 step 5900/9000 loss 1.722 gn 4.10 scale 4096.0 | 10.5 img/s, data wait 1%
+[20:53:25] [train] C_CvT_DepthAttn ep7 step 6000/9000 loss 2.753 gn 8.17 scale 4096.0 | 10.6 img/s, data wait 1%
+[20:54:18] [train] C_CvT_DepthAttn ep7: loss 2.352 | DA-val AP50:95 0.6575 AP50 0.9734 | AP-10K val AP50:95 0.4628 | 10.6 img/s peak 7615 MB skipped 0
+[20:55:36] [train] C_CvT_DepthAttn ep8 step 6100/9000 loss 2.304 gn 7.13 scale 2048.0 | 10.6 img/s, data wait 5%
+[20:56:46] [train] C_CvT_DepthAttn ep8 step 6200/9000 loss 1.834 gn 4.97 scale 2048.0 | 11.0 img/s, data wait 3%
+[20:57:55] [train] C_CvT_DepthAttn ep8 step 6300/9000 loss 1.882 gn 5.90 scale 2048.0 | 11.2 img/s, data wait 2%
+[20:59:05] [train] C_CvT_DepthAttn ep8 step 6400/9000 loss 2.646 gn 6.18 scale 2048.0 | 11.3 img/s, data wait 1%
+[21:00:12] [train] C_CvT_DepthAttn ep8 step 6500/9000 loss 2.937 gn 8.42 scale 2048.0 | 11.4 img/s, data wait 1%
+[21:01:20] [train] C_CvT_DepthAttn ep8 step 6600/9000 loss 1.882 gn 8.11 scale 2048.0 | 11.4 img/s, data wait 1%
+[21:02:28] [train] C_CvT_DepthAttn ep8 step 6700/9000 loss 2.028 gn 16.15 scale 2048.0 | 11.5 img/s, data wait 1%
+[21:03:41] [train] C_CvT_DepthAttn ep8: loss 2.236 | DA-val AP50:95 0.6571 AP50 0.9833 | AP-10K val AP50:95 0.4932 | 11.5 img/s peak 7615 MB skipped 1
+[21:04:22] [train] C_CvT_DepthAttn ep9 step 6800/9000 loss 1.572 gn 5.84 scale 2048.0 | 10.2 img/s, data wait 13%
+[21:05:24] [train] C_CvT_DepthAttn ep9 step 6900/9000 loss 1.671 gn 4.63 scale 2048.0 | 11.8 img/s, data wait 5%
+[21:06:26] [train] C_CvT_DepthAttn ep9 step 7000/9000 loss 2.228 gn 7.02 scale 2048.0 | 12.2 img/s, data wait 3%
+[21:07:28] [train] C_CvT_DepthAttn ep9 step 7100/9000 loss 1.874 gn 7.01 scale 2048.0 | 12.4 img/s, data wait 2%
+[21:08:31] [train] C_CvT_DepthAttn ep9 step 7200/9000 loss 1.689 gn 6.37 scale 2048.0 | 12.5 img/s, data wait 2%
+[21:09:33] [train] C_CvT_DepthAttn ep9 step 7300/9000 loss 3.244 gn 6.08 scale 2048.0 | 12.6 img/s, data wait 1%
+[21:10:35] [train] C_CvT_DepthAttn ep9 step 7400/9000 loss 1.444 gn 3.89 scale 2048.0 | 12.6 img/s, data wait 1%
+[21:11:35] [train] C_CvT_DepthAttn ep9 step 7500/9000 loss 2.755 gn 10.30 scale 2048.0 | 12.7 img/s, data wait 1%
+[21:12:16] [train] C_CvT_DepthAttn ep9: loss 2.199 | DA-val AP50:95 0.6708 AP50 0.9812 | AP-10K val AP50:95 0.4953 | 12.7 img/s peak 7611 MB skipped 0
+[21:13:27] [train] C_CvT_DepthAttn ep10 step 7600/9000 loss 2.938 gn 12.86 scale 2048.0 | 11.7 img/s, data wait 6%
+[21:14:28] [train] C_CvT_DepthAttn ep10 step 7700/9000 loss 2.107 gn 8.44 scale 2048.0 | 12.3 img/s, data wait 3%
+[21:15:30] [train] C_CvT_DepthAttn ep10 step 7800/9000 loss 2.039 gn 6.53 scale 2048.0 | 12.5 img/s, data wait 2%
+[21:16:34] [train] C_CvT_DepthAttn ep10 step 7900/9000 loss 2.650 gn 22.57 scale 2048.0 | 12.5 img/s, data wait 2%
+[21:17:37] [train] C_CvT_DepthAttn ep10 step 8000/9000 loss 2.071 gn 9.84 scale 2048.0 | 12.6 img/s, data wait 1%
+[21:18:39] [train] C_CvT_DepthAttn ep10 step 8100/9000 loss 2.224 gn 8.16 scale 4096.0 | 12.6 img/s, data wait 1%
+[21:19:40] [train] C_CvT_DepthAttn ep10 step 8200/9000 loss 2.551 gn 14.58 scale 4096.0 | 12.7 img/s, data wait 1%
+[21:20:49] [train] C_CvT_DepthAttn ep10: loss 2.113 | DA-val AP50:95 0.6713 AP50 0.9849 | AP-10K val AP50:95 0.5097 | 12.7 img/s peak 7611 MB skipped 0
+[21:21:29] [train] C_CvT_DepthAttn ep11 step 8300/9000 loss 1.864 gn 11.22 scale 4096.0 | 10.7 img/s, data wait 8%
+[21:22:31] [train] C_CvT_DepthAttn ep11 step 8400/9000 loss 1.654 gn 19.87 scale 2048.0 | 12.1 img/s, data wait 3%
+[21:23:33] [train] C_CvT_DepthAttn ep11 step 8500/9000 loss 1.896 gn 4.95 scale 2048.0 | 12.4 img/s, data wait 2%
+[21:24:36] [train] C_CvT_DepthAttn ep11 step 8600/9000 loss 1.541 gn 9.22 scale 2048.0 | 12.5 img/s, data wait 1%
+[21:25:38] [train] C_CvT_DepthAttn ep11 step 8700/9000 loss 2.126 gn 9.31 scale 2048.0 | 12.6 img/s, data wait 1%
+[21:26:41] [train] C_CvT_DepthAttn ep11 step 8800/9000 loss 3.398 gn 13.21 scale 2048.0 | 12.6 img/s, data wait 1%
+[21:27:43] [train] C_CvT_DepthAttn ep11 step 8900/9000 loss 2.396 gn 23.15 scale 2048.0 | 12.6 img/s, data wait 1%
+[21:28:43] [train] C_CvT_DepthAttn ep11 step 9000/9000 loss 1.508 gn 8.38 scale 2048.0 | 12.7 img/s, data wait 1%
+[21:29:23] [train] C_CvT_DepthAttn ep11: loss 2.115 | DA-val AP50:95 0.6678 AP50 0.9845 | AP-10K val AP50:95 0.5098 | 12.7 img/s peak 7611 MB skipped 1
+[21:30:06] [train] C_CvT_DepthAttn DONE best ep10 DA-val AP50:95 0.6713 thr 0.425/0.350 tau 0.765
+[21:31:45] [eval] C_CvT_DepthAttn wb_test: AP50:95 0.5023 AP50 0.8581 R 0.7578 P 0.8921
+[21:32:47] [eval] C_CvT_DepthAttn ap_test: AP50:95 0.4949 AP50 0.9007 R 0.8033 P 0.9224
+[21:34:06] [ablate] B_CvT_DepthInput|none: DA-val AP50:95 0.6655 | DA-test AP50:95 0.4962 R 0.7195
+[21:35:18] [ablate] B_CvT_DepthInput|zero: DA-val AP50:95 0.6698 | DA-test AP50:95 0.4957 R 0.7223
+[21:36:28] [ablate] B_CvT_DepthInput|const: DA-val AP50:95 0.6689 | DA-test AP50:95 0.4916 R 0.7237
+[21:37:41] [ablate] B_CvT_DepthInput|shuffle: DA-val AP50:95 0.6657 | DA-test AP50:95 0.4957 R 0.7190
+[21:39:02] [ablate] C_CvT_DepthAttn|none: DA-val AP50:95 0.6713 | DA-test AP50:95 0.5023 R 0.7578
+[21:40:23] [ablate] C_CvT_DepthAttn|zero: DA-val AP50:95 0.6715 | DA-test AP50:95 0.5016 R 0.7571
+[21:41:43] [ablate] C_CvT_DepthAttn|const: DA-val AP50:95 0.6716 | DA-test AP50:95 0.5017 R 0.7567
+[21:43:04] [ablate] C_CvT_DepthAttn|shuffle: DA-val AP50:95 0.6710 | DA-test AP50:95 0.5023 R 0.7584
+[21:43:31] [bench] Baseline: model 22.7 ms (p99 30.2), end-to-end 117.9 ms = 8.48 FPS, 221 GFLOPs
+[21:43:56] [bench] A_CvT: model 32.7 ms (p99 40.0), end-to-end 124.8 ms = 8.01 FPS, 250 GFLOPs
+[21:44:27] [bench] B_CvT_DepthInput: model 29.7 ms (p99 38.5), end-to-end 166.4 ms = 6.01 FPS, 251 GFLOPs
+[21:44:57] [bench] C_CvT_DepthAttn: model 40.2 ms (p99 44.0), end-to-end 175.7 ms = 5.69 FPS, 291 GFLOPs
+[21:45:50] [bench] V0: 423.8 ms = 2.36 FPS (OWLv2 318.8 ms)
+[21:46:24] [analyse] experiments/v3_cvt_depth_comparison/reports/V3_CVT_D_COMPARISON_REPORT.md
+[21:46:24] [all] finished

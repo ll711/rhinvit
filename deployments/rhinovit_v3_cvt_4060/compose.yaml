@@ -1,0 +1,39 @@
+
+services:
+  vit:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: rhino-vit:cu128
+    container_name: rhino-vit-cvt
+
+    working_dir: /workspace
+
+    volumes:
+      - ./:/workspace
+      - hf_cache:/root/.cache/huggingface
+      - torch_cache:/root/.cache/torch
+
+    environment:
+      PYTHONUNBUFFERED: "1"
+      TOKENIZERS_PARALLELISM: "false"
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+    shm_size: "8gb"
+
+    stdin_open: true
+    tty: true
+
+    command: sleep infinity
+
+volumes:
+  hf_cache:
+  torch_cache:

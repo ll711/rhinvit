@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "trial_ms": [],
+  "warmup_per_repeat": 50,
+  "repeats": 3,
+  "measurements_per_repeat": 300,
+  "allocated_mib": 130.7470703125,
+  "reserved_mib": 256.0,
+  "process_rss_mib": 2991.1171875,
+  "model": "C",
+  "mode": "image_detection",
+  "height": 224,
+  "width": 384,
+  "precision": "fp32",
+  "batch": 1,
+  "params": 10296094,
+  "encoder_params": 162986,
+  "trainable_params": 10296094,
+  "start_unix": 1796478757.813521,
+  "spatial_tokens": 21504,
+  "end_unix": 1796478875.1955218,
+  "checkpoint_sha256": "528de8566870d337aefdfcec358336452db882684c428148c5976327b3cf4c7a"
+}

@@ -1,0 +1,482 @@
+{
+ "model": "r2_E_s123",
+ "unknown_threshold": 0.6167818307876587,
+ "frames": 192,
+ "every_nth_annotated_frame": 400,
+ "n_gt_boxes": 700,
+ "protocol": "identical to scripts/crossview/drone_pipeline.py --part detect (WildBox GT, detections >=0.05 up to 100 per frame, species score = detector score x class probability); only the precision of each module changes",
+ "configs": {
+  "C0_all_fp32": {
+   "detector": "fp32",
+   "depth": "fp32",
+   "rhinovit": "fp32",
+   "class_agnostic": {
+    "mAP50_95": 0.7108349457867673,
+    "mAP50": 0.933129555394011,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   },
+   "species_aware_AP": {
+    "Rhinoceros": {
+     "mAP50_95": 0.835191627891446,
+     "mAP50": 0.9854966938415938,
+     "n_gt": 253
+    },
+    "Elephant": {
+     "mAP50_95": 0.6515179697400164,
+     "mAP50": 0.8666532229948991,
+     "n_gt": 156
+    },
+    "Giraffe": {
+     "mAP50_95": 0.7765821929937354,
+     "mAP50": 0.9857880524894593,
+     "n_gt": 20
+    },
+    "Zebra": {
+     "mAP50_95": 0.6761059908725809,
+     "mAP50": 0.9568460124983824,
+     "n_gt": 187
+    },
+    "Antelope": {
+     "mAP50_95": 0.7239733566695007,
+     "mAP50": 0.9511416495413555,
+     "n_gt": 84
+    }
+   },
+   "mean_species_AP50": 0.949185126273138,
+   "mean_species_AP50_95": 0.7326742276334559
+  },
+  "C1_rhinovit_amp_fp16": {
+   "detector": "fp32",
+   "depth": "fp32",
+   "rhinovit": "amp_fp16",
+   "class_agnostic": {
+    "mAP50_95": 0.7108349457867673,
+    "mAP50": 0.933129555394011,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   },
+   "species_aware_AP": {
+    "Rhinoceros": {
+     "mAP50_95": 0.8350980174270629,
+     "mAP50": 0.9853033887220969,
+     "n_gt": 253
+    },
+    "Elephant": {
+     "mAP50_95": 0.6514926157076548,
+     "mAP50": 0.8666649781036156,
+     "n_gt": 156
+    },
+    "Giraffe": {
+     "mAP50_95": 0.7765821929937354,
+     "mAP50": 0.9857880524894593,
+     "n_gt": 20
+    },
+    "Zebra": {
+     "mAP50_95": 0.6761045138497914,
+     "mAP50": 0.9568460124983824,
+     "n_gt": 187
+    },
+    "Antelope": {
+     "mAP50_95": 0.723860862475274,
+     "mAP50": 0.9509688288746769,
+     "n_gt": 84
+    }
+   },
+   "mean_species_AP50": 0.9491142521376462,
+   "mean_species_AP50_95": 0.7326276404907037
+  },
+  "C2_detector_amp_fp16": {
+   "detector": "amp_fp16",
+   "depth": "fp32",
+   "rhinovit": "fp32",
+   "class_agnostic": {
+    "mAP50_95": 0.7116801739990916,
+    "mAP50": 0.9337969143062178,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   },
+   "species_aware_AP": {
+    "Rhinoceros": {
+     "mAP50_95": 0.8355673045982714,
+     "mAP50": 0.9862648941976992,
+     "n_gt": 253
+    },
+    "Elephant": {
+     "mAP50_95": 0.6552300565258213,
+     "mAP50": 0.8715501453684584,
+     "n_gt": 156
+    },
+    "Giraffe": {
+     "mAP50_95": 0.7706344929605742,
+     "mAP50": 0.9857880524894593,
+     "n_gt": 20
+    },
+    "Zebra": {
+     "mAP50_95": 0.6788699337955298,
+     "mAP50": 0.9563441555769692,
+     "n_gt": 187
+    },
+    "Antelope": {
+     "mAP50_95": 0.723225411760197,
+     "mAP50": 0.952869871568489,
+     "n_gt": 84
+    }
+   },
+   "mean_species_AP50": 0.950563423840215,
+   "mean_species_AP50_95": 0.7327054399280788
+  },
+  "C3_depth_amp_fp16": {
+   "detector": "fp32",
+   "depth": "amp_fp16",
+   "rhinovit": "fp32",
+   "class_agnostic": {
+    "mAP50_95": 0.7108349457867673,
+    "mAP50": 0.933129555394011,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   },
+   "species_aware_AP": {
+    "Rhinoceros": {
+     "mAP50_95": 0.8353140974249486,
+     "mAP50": 0.9856565506323862,
+     "n_gt": 253
+    },
+    "Elephant": {
+     "mAP50_95": 0.6515199641411834,
+     "mAP50": 0.8667194899046953,
+     "n_gt": 156
+    },
+    "Giraffe": {
+     "mAP50_95": 0.7765821929937354,
+     "mAP50": 0.9857880524894593,
+     "n_gt": 20
+    },
+    "Zebra": {
+     "mAP50_95": 0.6760246884553451,
+     "mAP50": 0.957095612720079,
+     "n_gt": 187
+    },
+    "Antelope": {
+     "mAP50_95": 0.7238950266788932,
+     "mAP50": 0.9510050053630563,
+     "n_gt": 84
+    }
+   },
+   "mean_species_AP50": 0.9492529422219352,
+   "mean_species_AP50_95": 0.7326671939388211
+  },
+  "C4_full_mixed_fp16": {
+   "detector": "amp_fp16",
+   "depth": "amp_fp16",
+   "rhinovit": "amp_fp16",
+   "class_agnostic": {
+    "mAP50_95": 0.7116801739990916,
+    "mAP50": 0.9337969143062178,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   },
+   "species_aware_AP": {
+    "Rhinoceros": {
+     "mAP50_95": 0.8354689527085974,
+     "mAP50": 0.9861622224663382,
+     "n_gt": 253
+    },
+    "Elephant": {
+     "mAP50_95": 0.6552156643985371,
+     "mAP50": 0.8718093726550624,
+     "n_gt": 156
+    },
+    "Giraffe": {
+     "mAP50_95": 0.7706344929605742,
+     "mAP50": 0.9857880524894593,
+     "n_gt": 20
+    },
+    "Zebra": {
+     "mAP50_95": 0.6787863056897188,
+     "mAP50": 0.9562745519598778,
+     "n_gt": 187
+    },
+    "Antelope": {
+     "mAP50_95": 0.723317616513181,
+     "mAP50": 0.952922740090377,
+     "n_gt": 84
+    }
+   },
+   "mean_species_AP50": 0.9505913879322229,
+   "mean_species_AP50_95": 0.7326846064541217
+  },
+  "C5_round2_reference": {
+   "detector": "amp_fp16",
+   "depth": "fp16_weights",
+   "rhinovit": "amp_bf16",
+   "class_agnostic": {
+    "mAP50_95": 0.7116801739990916,
+    "mAP50": 0.9337969143062178,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   },
+   "species_aware_AP": {
+    "Rhinoceros": {
+     "mAP50_95": 0.8353856286167418,
+     "mAP50": 0.9863119503699932,
+     "n_gt": 253
+    },
+    "Elephant": {
+     "mAP50_95": 0.6549946758800973,
+     "mAP50": 0.8713098152704642,
+     "n_gt": 156
+    },
+    "Giraffe": {
+     "mAP50_95": 0.7706344929605742,
+     "mAP50": 0.9857880524894593,
+     "n_gt": 20
+    },
+    "Zebra": {
+     "mAP50_95": 0.678724640111098,
+     "mAP50": 0.9563303417561809,
+     "n_gt": 187
+    },
+    "Antelope": {
+     "mAP50_95": 0.7225575626253515,
+     "mAP50": 0.9522204797147057,
+     "n_gt": 84
+    }
+   },
+   "mean_species_AP50": 0.9503921279201608,
+   "mean_species_AP50_95": 0.7324594000387726
+  },
+  "C6_fp16_deployment": {
+   "detector": "amp_fp16",
+   "depth": "fp16_weights",
+   "rhinovit": "fp16_deploy",
+   "class_agnostic": {
+    "mAP50_95": 0.7116801739990916,
+    "mAP50": 0.9337969143062178,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   },
+   "species_aware_AP": {
+    "Rhinoceros": {
+     "mAP50_95": 0.8354374743742906,
+     "mAP50": 0.9861657962575827,
+     "n_gt": 253
+    },
+    "Elephant": {
+     "mAP50_95": 0.6552316654549204,
+     "mAP50": 0.8716216971261727,
+     "n_gt": 156
+    },
+    "Giraffe": {
+     "mAP50_95": 0.7706344929605742,
+     "mAP50": 0.9857880524894593,
+     "n_gt": 20
+    },
+    "Zebra": {
+     "mAP50_95": 0.6787822164005501,
+     "mAP50": 0.9562343008243616,
+     "n_gt": 187
+    },
+    "Antelope": {
+     "mAP50_95": 0.7232293768030738,
+     "mAP50": 0.952616566975123,
+     "n_gt": 84
+    }
+   },
+   "mean_species_AP50": 0.9504852827345399,
+   "mean_species_AP50_95": 0.7326630451986818
+  }
+ },
+ "detector": {
+  "fp32": {
+   "class_agnostic": {
+    "mAP50_95": 0.7108349457867673,
+    "mAP50": 0.933129555394011,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   }
+  },
+  "amp_fp16": {
+   "class_agnostic": {
+    "mAP50_95": 0.7116801739990916,
+    "mAP50": 0.9337969143062178,
+    "n_gt": 700
+   },
+   "at_operating_threshold": {
+    "precision": 0.9244663382594417,
+    "recall": 0.8042857142857143,
+    "tp": 563,
+    "fp": 46,
+    "fn": 137,
+    "score_threshold": 0.2
+   }
+  }
+ },
+ "component_latency": {
+  "owl_preprocess_cpu[fp32]": {
+   "mean_ms": 150.41833758332976,
+   "median_ms": 147.096756499991,
+   "p95_ms": 178.1472802999417,
+   "n": 192
+  },
+  "owl_forward_gpu[fp32]": {
+   "mean_ms": 158.93100630728736,
+   "median_ms": 137.52955050000537,
+   "p95_ms": 143.85324714999115,
+   "n": 192
+  },
+  "owl_postprocess[fp32]": {
+   "mean_ms": 2.7711889166687578,
+   "median_ms": 1.0282710000524276,
+   "p95_ms": 1.299003199966364,
+   "n": 192
+  },
+  "owl_preprocess_cpu[amp_fp16]": {
+   "mean_ms": 149.49068167708646,
+   "median_ms": 147.66280399999232,
+   "p95_ms": 154.155955150037,
+   "n": 192
+  },
+  "owl_forward_gpu[amp_fp16]": {
+   "mean_ms": 102.36074019791157,
+   "median_ms": 101.70571899999459,
+   "p95_ms": 109.15835515000936,
+   "n": 192
+  },
+  "owl_postprocess[amp_fp16]": {
+   "mean_ms": 1.0721560937435963,
+   "median_ms": 0.982375999967644,
+   "p95_ms": 1.341587249993381,
+   "n": 192
+  },
+  "depth[fp32]": {
+   "mean_ms": 117.83105414583339,
+   "median_ms": 113.34797649999473,
+   "p95_ms": 121.38363789998719,
+   "n": 192
+  },
+  "depth[amp_fp16]": {
+   "mean_ms": 31.02946246875386,
+   "median_ms": 29.484229999980016,
+   "p95_ms": 35.96224320000374,
+   "n": 192
+  },
+  "depth[fp16_weights]": {
+   "mean_ms": 27.794686479166348,
+   "median_ms": 27.2926844999688,
+   "p95_ms": 33.24481920002426,
+   "n": 192
+  },
+  "crop_preparation_per_box_set": {
+   "mean_ms": 37.958991942709254,
+   "median_ms": 24.60779000000457,
+   "p95_ms": 104.83241270007964,
+   "n": 960
+  },
+  "rhinovit[fp32]": {
+   "mean_ms": 10.673333654510644,
+   "median_ms": 8.196576000045752,
+   "p95_ms": 20.61607399997456,
+   "n": 576
+  },
+  "rhinovit[amp_fp16]": {
+   "mean_ms": 7.419447989584604,
+   "median_ms": 7.078858499994567,
+   "p95_ms": 11.556390049946682,
+   "n": 384
+  },
+  "rhinovit[amp_bf16]": {
+   "mean_ms": 9.18507092187563,
+   "median_ms": 8.969578500057196,
+   "p95_ms": 12.773089199959028,
+   "n": 192
+  },
+  "rhinovit[fp16_deploy]": {
+   "mean_ms": 3.973929817708684,
+   "median_ms": 3.4407009999881666,
+   "p95_ms": 6.208453049987382,
+   "n": 192
+  }
+ },
+ "depth_vs_fp32": {
+  "amp_fp16": {
+   "mean_abs_diff": 0.0002344582561969825,
+   "p99_abs_diff_mean": 0.0007527051105474433,
+   "max_abs_diff": 0.014205589890480042,
+   "units": "normalised relative inverse depth [0,1]"
+  },
+  "fp16_weights": {
+   "mean_abs_diff": 0.00023546547053380587,
+   "p99_abs_diff_mean": 0.0007814517399917046,
+   "max_abs_diff": 0.014439105987548828,
+   "units": "normalised relative inverse depth [0,1]"
+  }
+ },
+ "owl_amp_fp16_vs_fp32_at_operating_threshold": {
+  "matched_iou>=0.5": 609,
+  "only_fp32": 0,
+  "only_amp_fp16": 0,
+  "iou_mean": 0.9919578330832102,
+  "iou_min": 0.9023232876694532,
+  "score_absdiff_mean": 0.002666521468773264,
+  "score_absdiff_max": 0.010274410247802734
+ },
+ "wall_time_s_inference_pass": 196.5949993133545,
+ "raw_detections_file": "results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/pipeline/pipeline_accuracy_raw_every400.pkl"
+}

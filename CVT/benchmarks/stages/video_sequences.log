@@ -1,0 +1,92 @@
+Video D complete_pipeline nestler_2_close repeat 1 sustained
+Sustained: 2000 frames in 54.4s
+Sustained: 4000 frames in 107.9s
+Sustained: 6000 frames in 163.8s
+Sustained: 8000 frames in 219.3s
+Sustained: 10000 frames in 275.2s
+Sustained: 12000 frames in 330.5s
+Sustained: 14000 frames in 385.8s
+Sustained: 16000 frames in 440.8s
+Sustained: 18000 frames in 495.2s
+Sustained: 20000 frames in 549.8s
+Sustained: 22000 frames in 604.6s
+Video sustained_D_complete_pipeline_nestler_2_close_rep1: 36.39 FPS, 22200 frames, 18789 with pose
+Video D detection_only nestler_1 repeat 1
+Video D detection_only nestler_1 repeat 1
+Video sequence_D_detection_only_nestler_1_rep1: 48.65 FPS, 300 frames, 0 with pose
+Video D detection_only nestler_1 repeat 2
+Video sequence_D_detection_only_nestler_1_rep2: 52.32 FPS, 300 frames, 0 with pose
+Video D detection_only nestler_1 repeat 3
+Video sequence_D_detection_only_nestler_1_rep3: 48.67 FPS, 300 frames, 0 with pose
+Video D detection_species nestler_1 repeat 1
+Video sequence_D_detection_species_nestler_1_rep1: 47.17 FPS, 300 frames, 0 with pose
+Video D detection_species nestler_1 repeat 2
+Video sequence_D_detection_species_nestler_1_rep2: 47.85 FPS, 300 frames, 0 with pose
+Video D detection_species nestler_1 repeat 3
+Video sequence_D_detection_species_nestler_1_rep3: 48.05 FPS, 300 frames, 0 with pose
+Video D detection_species_semantics nestler_1 repeat 1
+Video sequence_D_detection_species_semantics_nestler_1_rep1: 46.24 FPS, 300 frames, 0 with pose
+Video D detection_species_semantics nestler_1 repeat 2
+Video sequence_D_detection_species_semantics_nestler_1_rep2: 36.14 FPS, 300 frames, 0 with pose
+Video D detection_species_semantics nestler_1 repeat 3
+Video sequence_D_detection_species_semantics_nestler_1_rep3: 45.79 FPS, 300 frames, 0 with pose
+Video D detection_species_pose nestler_1 repeat 1
+Video sequence_D_detection_species_pose_nestler_1_rep1: 23.63 FPS, 300 frames, 285 with pose
+Video D detection_species_pose nestler_1 repeat 2
+Video sequence_D_detection_species_pose_nestler_1_rep2: 22.82 FPS, 300 frames, 285 with pose
+Video D detection_species_pose nestler_1 repeat 3
+Video sequence_D_detection_species_pose_nestler_1_rep3: 25.40 FPS, 300 frames, 285 with pose
+Video D complete_pipeline nestler_1 repeat 1
+Video sequence_D_complete_pipeline_nestler_1_rep1: 22.37 FPS, 300 frames, 285 with pose
+Video D complete_pipeline nestler_1 repeat 2
+Video sequence_D_complete_pipeline_nestler_1_rep2: 23.24 FPS, 300 frames, 285 with pose
+Video D complete_pipeline nestler_1 repeat 3
+Video sequence_D_complete_pipeline_nestler_1_rep3: 25.11 FPS, 300 frames, 285 with pose
+Video D complete_with_visualisation nestler_1 repeat 1
+Video sequence_D_complete_with_visualisation_nestler_1_rep1: 24.38 FPS, 300 frames, 285 with pose
+Video D complete_with_visualisation nestler_1 repeat 2
+Video sequence_D_complete_with_visualisation_nestler_1_rep2: 25.27 FPS, 300 frames, 285 with pose
+Video D complete_with_visualisation nestler_1 repeat 3
+Video sequence_D_complete_with_visualisation_nestler_1_rep3: 24.77 FPS, 300 frames, 285 with pose
+Video D detection_only nestler_2 repeat 1
+Video sequence_D_detection_only_nestler_2_rep1: 46.36 FPS, 300 frames, 0 with pose
+Video D detection_only nestler_2 repeat 2
+Video sequence_D_detection_only_nestler_2_rep2: 46.85 FPS, 300 frames, 0 with pose
+Video D detection_only nestler_2 repeat 3
+Video sequence_D_detection_only_nestler_2_rep3: 47.74 FPS, 300 frames, 0 with pose
+Video D detection_species nestler_2 repeat 1
+Video sequence_D_detection_species_nestler_2_rep1: 44.59 FPS, 300 frames, 0 with pose
+Video D detection_species nestler_2 repeat 2
+Video sequence_D_detection_species_nestler_2_rep2: 46.64 FPS, 300 frames, 0 with pose
+Video D detection_species nestler_2 repeat 3
+Video sequence_D_detection_species_nestler_2_rep3: 44.92 FPS, 300 frames, 0 with pose
+Video D detection_species_semantics nestler_2 repeat 1
+Video sequence_D_detection_species_semantics_nestler_2_rep1: 46.59 FPS, 300 frames, 0 with pose
+Video D detection_species_semantics nestler_2 repeat 2
+Video sequence_D_detection_species_semantics_nestler_2_rep2: 46.77 FPS, 300 frames, 0 with pose
+Video D detection_species_semantics nestler_2 repeat 3
+Video sequence_D_detection_species_semantics_nestler_2_rep3: 41.70 FPS, 300 frames, 0 with pose
+Video D detection_species_pose nestler_2 repeat 1
+Video sequence_D_detection_species_pose_nestler_2_rep1: 37.58 FPS, 300 frames, 235 with pose
+Video D detection_species_pose nestler_2 repeat 2
+Video sequence_D_detection_species_pose_nestler_2_rep2: 37.85 FPS, 300 frames, 235 with pose
+Video D detection_species_pose nestler_2 repeat 3
+Video sequence_D_detection_species_pose_nestler_2_rep3: 37.16 FPS, 300 frames, 235 with pose
+Video D complete_pipeline nestler_2 repeat 1
+Video sequence_D_complete_pipeline_nestler_2_rep1: 36.84 FPS, 300 frames, 235 with pose
+Video D complete_pipeline nestler_2 repeat 2
+Video sequence_D_complete_pipeline_nestler_2_rep2: 36.37 FPS, 300 frames, 235 with pose
+Video D complete_pipeline nestler_2 repeat 3
+Video sequence_D_complete_pipeline_nestler_2_rep3: 36.50 FPS, 300 frames, 235 with pose
+Video D complete_with_visualisation nestler_2 repeat 1
+Video sequence_D_complete_with_visualisation_nestler_2_rep1: 33.51 FPS, 300 frames, 235 with pose
+Video D complete_with_visualisation nestler_2 repeat 2
+Video sequence_D_complete_with_visualisation_nestler_2_rep2: 35.48 FPS, 300 frames, 235 with pose
+Video D complete_with_visualisation nestler_2 repeat 3
+Video sequence_D_complete_with_visualisation_nestler_2_rep3: 36.25 FPS, 300 frames, 235 with pose
+Video D complete_pipeline wildbox_annotated repeat 1
+Video sequence_D_complete_pipeline_wildbox_annotated_rep1: 26.96 FPS, 300 frames, 283 with pose
+Video D complete_pipeline wildbox_annotated repeat 2
+Video sequence_D_complete_pipeline_wildbox_annotated_rep2: 27.71 FPS, 300 frames, 283 with pose
+Video D complete_pipeline wildbox_annotated repeat 3
+Video sequence_D_complete_pipeline_wildbox_annotated_rep3: 26.95 FPS, 300 frames, 283 with pose

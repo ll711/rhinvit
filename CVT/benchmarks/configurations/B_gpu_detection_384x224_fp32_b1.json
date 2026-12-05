@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "trial_ms": [],
+  "warmup_per_repeat": 50,
+  "repeats": 3,
+  "measurements_per_repeat": 300,
+  "allocated_mib": 130.71484375,
+  "reserved_mib": 256.0,
+  "process_rss_mib": 2995.9921875,
+  "model": "B",
+  "mode": "gpu_detection",
+  "height": 224,
+  "width": 384,
+  "precision": "fp32",
+  "batch": 1,
+  "params": 10288861,
+  "encoder_params": 155753,
+  "trainable_params": 10288861,
+  "start_unix": 1796477868.8338337,
+  "spatial_tokens": 21504,
+  "end_unix": 1796477950.3002596,
+  "checkpoint_sha256": "576d81a9c5304364d6e5e98e6d55af05bf45966858a22af5370c736ccdac8fdb"
+}

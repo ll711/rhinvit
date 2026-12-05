@@ -1,0 +1,9 @@
+{
+  "status": "pending_pause",
+  "requested_utc": "2026-12-05T03:45:18.7016369+00:00",
+  "reason": "user requested a checkpoint pause",
+  "after": "610-second AP-validation-cutoff video run committed",
+  "active_worker_pid": 1393,
+  "parked_coordinator_pid": 474,
+  "required_receipt": "benchmarks/video/sustained_D_complete_pipeline_nestler_2_close_rep1.json"
+}

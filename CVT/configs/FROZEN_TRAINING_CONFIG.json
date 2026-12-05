@@ -1,0 +1,76 @@
+{
+  "config": {
+    "seed": 123,
+    "feature_definition": "continuous_head_drop_from_ap10k",
+    "train_order": [
+      "D",
+      "E",
+      "A",
+      "B",
+      "C"
+    ],
+    "variants": {
+      "A": {
+        "directory": "A_baseline",
+        "features": false,
+        "supervise": false,
+        "fusion": false,
+        "joint": false
+      },
+      "B": {
+        "directory": "B_semantic_supervision",
+        "features": true,
+        "supervise": true,
+        "fusion": false,
+        "joint": false
+      },
+      "C": {
+        "directory": "C_explicit_fusion",
+        "features": true,
+        "supervise": false,
+        "fusion": true,
+        "joint": false
+      },
+      "D": {
+        "directory": "D_full_model",
+        "features": true,
+        "supervise": true,
+        "fusion": true,
+        "joint": true
+      },
+      "E": {
+        "directory": "E_fusion_without_joint_tokens",
+        "features": true,
+        "supervise": true,
+        "fusion": true,
+        "joint": false
+      }
+    },
+    "train": {
+      "epochs": 2,
+      "draws": {
+        "wb": 1152,
+        "ap": 384
+      },
+      "batch": 8,
+      "micro": 4,
+      "pose_batch": 4,
+      "workers": 8,
+      "lr_encoder": 0.00015,
+      "lr_heads": 0.0001,
+      "lr_features": 0.0005,
+      "weight_decay": 0.05,
+      "semantic_weight": 0.5,
+      "grad_clip": 1.0,
+      "bf16": true
+    }
+  },
+  "input_hw": [
+    224,
+    384
+  ],
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "initial_checkpoint_sha256": "aee2b7db58605f02f3196539ec4a1ed2fac4d5ff32c3d2b1dc162efa29a96e94"
+}

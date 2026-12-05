@@ -1,0 +1,41 @@
+{
+ "exp_id": "smoke_da_D",
+ "init": "r2_D_s42",
+ "cfg": {
+  "depth": true,
+  "pose": true,
+  "aug": "base"
+ },
+ "args": {
+  "init": "r2_D_s42",
+  "seed": 42,
+  "exp_id": "smoke_da_D",
+  "epochs": 1,
+  "samples_per_epoch": 256,
+  "bs": 64,
+  "k_blocks": 4,
+  "lr_backbone": 2e-05,
+  "lr_heads": 0.0002,
+  "drone_frac": 0.5,
+  "lambda_pose": 100.0
+ },
+ "n_da_train": 6619,
+ "n_close_replay": 11831,
+ "n_da_val": 1221,
+ "da_train_counts": {
+  "Rhinoceros": 3116,
+  "Elephant": 479,
+  "Hippopotamus": 0,
+  "Buffalo": 0,
+  "Zebra": 1202,
+  "Giraffe": 243,
+  "Antelope": 0,
+  "Horse": 0,
+  "Cattle": 0,
+  "Other Animal": 0,
+  "Background": 1579
+ },
+ "da_split_sha16": "005804cfc3cf3c01",
+ "code_sha16": "527e510f3cf40628",
+ "command": "scripts/crossview/domain_adapt.py --init r2_D_s42 --seed 42 --exp-id smoke_da_D --epochs 1 --samples-per-epoch 256"
+}

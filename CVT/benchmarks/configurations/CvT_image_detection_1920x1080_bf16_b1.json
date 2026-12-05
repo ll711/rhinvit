@@ -1,0 +1,16 @@
+{
+  "status": "incompatible",
+  "error": "CvT stage-3 grid 8160 != (67, 120)",
+  "model": "CvT",
+  "mode": "image_detection",
+  "height": 1080,
+  "width": 1920,
+  "precision": "bf16",
+  "batch": 1,
+  "params": 27117987,
+  "encoder_params": 19611712,
+  "trainable_params": 27117987,
+  "start_unix": 1796480278.0397794,
+  "end_unix": 1796480278.1579456,
+  "checkpoint_sha256": "f525f06e0586d1fc97724f80722e55aafaaa349554e14ee6e79961d21057213e"
+}

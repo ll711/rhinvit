@@ -1,0 +1,46 @@
+{
+ "animal_speed_BL_per_s_quantiles_by_window_s": {
+  "0.1": {
+   "0.1": 0.091,
+   "0.25": 0.165,
+   "0.5": 0.31,
+   "0.75": 0.555,
+   "0.9": 0.912,
+   "0.99": 2.85
+  },
+  "1.0": {
+   "0.1": 0.018,
+   "0.25": 0.039,
+   "0.5": 0.105,
+   "0.75": 0.255,
+   "0.9": 0.385,
+   "0.99": 0.73
+  },
+  "5.0": {
+   "0.1": 0.008,
+   "0.25": 0.021,
+   "0.5": 0.075,
+   "0.75": 0.217,
+   "0.9": 0.337,
+   "0.99": 0.543
+  }
+ },
+ "share_of_1s_windows_below_0.05_BL_s": 0.3127880184331797,
+ "share_of_5s_windows_below_0.05_BL_s": 0.42973977695167287,
+ "camera_speed_units_s_median": 0.01409646752705148,
+ "camera_net_disp_units_median": 0.07176525702111669,
+ "segments_camera_net_disp_lt_0.05": 47,
+ "n_segments": 100,
+ "storage_bytes": {
+  "zips_original": 7236709039,
+  ".extracted_ok": 73,
+  ".json": 50471424,
+  ".jpg": 7212366706,
+  ".txt": 10979102,
+  "json_top_level(all species)": 335016775,
+  "extracted_total": 7273817305
+ },
+ "sampled_image_shapes": {
+  "(1080, 1920, 3)": 11
+ }
+}

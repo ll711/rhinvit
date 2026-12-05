@@ -1,0 +1,79 @@
+{
+ "frozen_at": "2026-11-24T02:35:40",
+ "experiments": [
+  "A_s123",
+  "A_s2026",
+  "A_s42",
+  "B_s123",
+  "B_s2026",
+  "B_s42",
+  "C_s123",
+  "C_s2026",
+  "C_s42",
+  "D_s123",
+  "D_s2026",
+  "D_s42",
+  "E_s123",
+  "E_s2026",
+  "E_s42"
+ ],
+ "val_fine_macroF1_mean": {
+  "A": 0.9496777333904101,
+  "B": 0.9509796795792581,
+  "C": 0.9468762576764639,
+  "D": 0.9456370804695998,
+  "E": 0.9054143985020371
+ },
+ "main_model": "B",
+ "main_model_run": "B_s123",
+ "representatives": {
+  "A": "A_s123",
+  "B": "B_s123",
+  "C": "C_s123",
+  "D": "D_s123",
+  "E": "E_s123"
+ },
+ "rule": "main = argmax mean VAL fine macro-F1; representative = best VAL seed",
+ "kselect": {
+  "0": 0.8326848013714333,
+  "12": 0.9375785769581303,
+  "4": 0.948230606413988
+ },
+ "code_sha256": {
+  "scripts/crossview/analysis.py": "0062d27c1624c429d54b99f9c11c1fc94318025c60fe086375cec80a1bc91afb",
+  "scripts/crossview/benchmark.py": "bbacd692dd9abc5c428b1decdec2bbee12a644384f131ecd9a057639a867c662",
+  "scripts/crossview/check_model_py.py": "abca428e901a726eaf028d6cc66bd5714fe895cb1e9e3abb413f9aef61cba195",
+  "scripts/crossview/drone_pipeline.py": "ff7258e48164fd64a378063a8b0f1d45c8ed9073864daa609506f82d66648771",
+  "scripts/crossview/evaluate.py": "2bc295ab407a4640c2acaba846d0e39369b552f6d2d8aecf8420357b6e7084ea",
+  "scripts/crossview/fetch_data.py": "591d24dca9952f331d767c5e0091e414bcca6d0a77e46878fc772f731814bf8e",
+  "scripts/crossview/freeze_and_tables.py": "41910dce8621dc521c487d543d1412d86ecc08bfbf21b19472b124477285d78d",
+  "scripts/crossview/pose_eval.py": "f0866c9f4a980206500d7d986c9de1183a6310dd0290758e96644b9693792ba9",
+  "scripts/crossview/prepare.py": "ebfabdd209b27e8e5ac47688df9730c95d03367d7de0d8f41480a165b48fa817",
+  "scripts/crossview/report_extras.py": "49e2d1e4969c1eb7c8d78ca27ec1da2229cab4f141b53df352f63ff029e58d3e",
+  "scripts/crossview/selftest_post.py": "138e05d30e35bcc1aef2526f0b2a8ad832b4c797664a3067c468774da2e192fc",
+  "scripts/crossview/train_species.py": "fb3af932aeed19b624d3e863f0806ead8d77d7bed4914f710ba928130e18d2df",
+  "src/crossview/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/crossview/data.py": "f81754b8209ef8758a240547c465ee006cf5b690648911d653d7c7976775233b",
+  "src/crossview/labels.py": "c2ff41b0cb4f12e764874e54a4194b59166859745d4c949fa852bfab8d81ac2a",
+  "src/crossview/model.py": "069037176a9fc0465e621c20d8a9d43e73643e1bcc13fdc03f6cd3f19eec2008",
+  "src/crossview/wb_meta.py": "47cd92bd2cf8d67f5b81f577f0aff98dc0b811d9b6f3c04918787c185309c1dc"
+ },
+ "manifest_sha256": "3588c63afe3f118488e16ff61192c6ef9e565889650d470850290fd1cab86acd",
+ "checkpoints": {
+  "A_s42": "058006155e326704cd4930f3a0e7276654009c669503aadcd91bddcd25824f12",
+  "A_s123": "b5d4f75ba0980008d2cfbaf4976c1b19363dfcbcca0c82e4fc015abd9fad1f14",
+  "A_s2026": "b4dc89fc77fa93957324d3a80b57cdf7f131744de5011f13a6da019e9ae04a56",
+  "B_s42": "26ea2e8b4bd1eefa1b953c6b4039a65b991f444f9e3b9d99ff8589b253c3a117",
+  "B_s123": "050ef6945f82896dbfcfa73881bed9e8bdb2138fbb7eeed47ef5f13d9e014a01",
+  "B_s2026": "c3b5d45131bb6044def1b71940c8ef1f71b8598874258093d5abd04840a7b163",
+  "C_s42": "f9fb6d84f9d26f84869dd6efe5aa01fb13fd95576bb46b8000d90d9b305b5b88",
+  "C_s123": "5d48bd8b26f5318dab57a87465a2ccbb446a19e511cf144e4520d542b04fa504",
+  "C_s2026": "f43d0c34b4459298a40a78833bef031ef2022bc34407e2db7dd41200d17408d9",
+  "D_s42": "b93bcede07f440ee9d36898af5600021a164305f46593fbe0d649d5aff37f20d",
+  "D_s123": "0a14c79ff012efb7beaa33c287daab44dff62e66167e022995b9882c376c5343",
+  "D_s2026": "309701b2bddc99502910858a330d6402ec84360f30380a8ff0961d26e5045f2f",
+  "E_s42": "3607c3ff690ec4cf75554b1d41b14ad901afeb76b6a03c08cf49a0164866fb6b",
+  "E_s123": "cccf77aa7b5a8056fa7e710ae32a63a1d6e6323eea09dc6750ef904029b2b84e",
+  "E_s2026": "4b42244f8cb715778701edcbcf39de7401d878452e30d6aba50a5cf04fb504a7"
+ }
+}

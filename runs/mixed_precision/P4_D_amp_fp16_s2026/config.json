@@ -1,0 +1,71 @@
+{
+ "run_id": "P4_D_amp_fp16_s2026",
+ "experiment": "P4",
+ "model": "D",
+ "precision": "amp_fp16",
+ "precision_policy": "FP32 master weights, torch.autocast(float16), GradScaler (training)",
+ "seed": 2026,
+ "protocol": "Round 2 (scripts/crossview/train_species.py --protocol r2)",
+ "protocol_hyperparameters": {
+  "k_blocks": 4,
+  "epochs_frozen": 2,
+  "epochs": 10,
+  "samples_per_epoch": 8000,
+  "batch_size": 64,
+  "lambda_pose": 100.0,
+  "patience": 4,
+  "label_smoothing": 0.1,
+  "lr_head_frozen": 0.001,
+  "lr_head_unfrozen": 0.0005,
+  "lr_backbone": 5e-05,
+  "weight_decay": 0.05,
+  "clip_grad_norm": 1.0
+ },
+ "batch_size": 64,
+ "epochs_unfrozen": 10,
+ "max_steps": 0,
+ "protocol_identical_to_round2": true,
+ "validation_precision": "amp_fp16",
+ "tf32": false,
+ "gradscaler": true,
+ "gradscaler_defaults": {
+  "init_scale": 65536.0,
+  "growth_factor": 2.0,
+  "backoff_factor": 0.5,
+  "growth_interval": 2000
+ },
+ "data": {
+  "train": "cache/crossview/close_train.pkl",
+  "val": "cache/crossview/close_val.pkl",
+  "drone": "not used"
+ },
+ "dataset_manifest": "results/mixed_precision/dataset_manifest.json",
+ "weight_transfer": {
+  "source_checkpoint": "/workspace/checkpoints/baseline/seed2026/best.pth",
+  "source": "RhinoViT V1 Standard-ViT baseline (DINO ViT-S/16, 2D PE)",
+  "v1_seed": 2026,
+  "v1_epoch": 66,
+  "v1_val_AP": 0.7338445050064154,
+  "loaded_tensors": 150,
+  "loaded_params": 21665664,
+  "total_params": 22878505,
+  "transfer_ratio": 0.9469877511664333,
+  "mismatched": [],
+  "unused_source_tensors": [],
+  "newly_initialised_modules": [
+   "f2c",
+   "spatial.depth_encoder",
+   "spatial.pose_head",
+   "species_head.attn",
+   "species_head.fc"
+  ],
+  "newly_initialised_params": 1212841,
+  "not_transferred_from_v1": "V1 heatmap head (256-ch deconv + BatchNorm) is architecturally different from model.py PatchHeatmapHead (128-ch + GroupNorm)",
+  "v1_training_data": "AP-10K split-1 rhino TRAIN (pose), selected on AP-10K rhino VAL; AP-10K test used once for the V1 final evaluation",
+  "model_py_experiment": "S1"
+ },
+ "command": "/workspace/run_mixed_precision.py",
+ "started": "2026-11-24T16:29:13",
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "torch": "2.11.0+cu128"
+}

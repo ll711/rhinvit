@@ -1,0 +1,205 @@
+{
+ "protocol_disjointness_checked": true,
+ "geometry": {
+  "max_up_dev_deg_within_segment": 7.294645231227028e-06,
+  "dims_constant_per_track": 249,
+  "n_tracks": 259,
+  "box_tilt_deg_quantiles": [
+   0.0,
+   0.017,
+   0.019,
+   0.032
+  ],
+  "frame_to_frame_yaw_jumps_gt90deg": 4316
+ },
+ "viewing_geometry": {
+  "elevation_deg_q": [
+   8.6,
+   11.7,
+   14.9,
+   19.2,
+   31.5
+  ],
+  "range_BL_q": [
+   8.0,
+   13.8,
+   18.5,
+   27.9,
+   43.5
+  ],
+  "camera_height_above_animal_BL_q": [
+   2.2,
+   3.9,
+   5.1,
+   7.0,
+   10.2
+  ]
+ },
+ "noise": {
+  "pos_sigma_BL_per_axis_median": 0.014098506551438336,
+  "pos_sigma_BL_p90": 0.031412331088203724,
+  "yaw_sigma_deg_median": 1.1011118887198128,
+  "range_sigma_pct_median": 0.1207405485016507,
+  "speed_noise_BL_s_by_window": {
+   "0.1": 0.2819701310287667,
+   "0.7": 0.04028144728982382,
+   "1.0": 0.028197013102876676,
+   "1.4": 0.02014072364491191,
+   "1.5": 0.01879800873525112,
+   "3.0": 0.00939900436762556,
+   "3.1": 0.009095810678347315
+  },
+  "yaw_rate_noise_deg_s_by_window": {
+   "0.7": 1.2843629890837116,
+   "1.0": 0.899054092358598,
+   "1.5": 0.599369394905732,
+   "3.1": 0.2900174491479348
+  },
+  "note": "endpoint-difference noise: speed sigma = sqrt(2)*sigma_2D/W, sigma_2D = sqrt(2)*sigma_axis; yaw uses 3-frame medians"
+ },
+ "heading_semantics": {
+  "n_moving_3s_windows": 2154,
+  "frac_move_within_45deg_of_axis": 0.8630454967502321,
+  "frac_move_within_45deg_of_reverse_axis": 0.0,
+  "frac_sideways_45_135": 0.13695450324976788
+ },
+ "compensation": [
+  {
+   "cfg": "L16_s1",
+   "span_s": 1.5,
+   "n_clips": 2740,
+   "spearman_raw_vs_ground_speed": 0.5908,
+   "spearman_homog_vs_ground_speed": 0.6065,
+   "spearman_full3d_vs_ground_speed": 0.9127,
+   "homog_residual_over_cam_motion_median": 0.633,
+   "homog_residual_px_median": 4.6242,
+   "cam_motion_px_median": 25.0242
+  },
+  {
+   "cfg": "L32_s1",
+   "span_s": 3.1,
+   "n_clips": 1351,
+   "spearman_raw_vs_ground_speed": 0.5805,
+   "spearman_homog_vs_ground_speed": 0.6228,
+   "spearman_full3d_vs_ground_speed": 0.9331,
+   "homog_residual_over_cam_motion_median": 0.6359,
+   "homog_residual_px_median": 8.1412,
+   "cam_motion_px_median": 54.8497
+  },
+  {
+   "cfg": "L8_s1",
+   "span_s": 0.7,
+   "n_clips": 5713,
+   "spearman_raw_vs_ground_speed": 0.5874,
+   "spearman_homog_vs_ground_speed": 0.5798,
+   "spearman_full3d_vs_ground_speed": 0.8665,
+   "homog_residual_over_cam_motion_median": 0.6944,
+   "homog_residual_px_median": 3.4476,
+   "cam_motion_px_median": 10.5515
+  },
+  {
+   "cfg": "L8_s2",
+   "span_s": 1.4,
+   "n_clips": 2746,
+   "spearman_raw_vs_ground_speed": 0.5877,
+   "spearman_homog_vs_ground_speed": 0.5978,
+   "spearman_full3d_vs_ground_speed": 0.9115,
+   "homog_residual_over_cam_motion_median": 0.6135,
+   "homog_residual_px_median": 4.4218,
+   "cam_motion_px_median": 23.3414
+  }
+ ],
+ "motion_state_labels": [
+  {
+   "cfg": "L16_s1",
+   "span_s": 1.5,
+   "speed_noise_BL_s": 0.0188,
+   "tau_static_used": 0.0564,
+   "n_stationary": 1085,
+   "n_moving": 856,
+   "n_slow": 799,
+   "frac_ambiguous": 0.1912,
+   "tracks_with_any_moving": 165,
+   "sessions_with_moving": 11,
+   "sessions_with_stationary": 12
+  },
+  {
+   "cfg": "L32_s1",
+   "span_s": 3.1,
+   "speed_noise_BL_s": 0.0091,
+   "tau_static_used": 0.05,
+   "n_stationary": 562,
+   "n_moving": 392,
+   "n_slow": 397,
+   "frac_ambiguous": 0.2043,
+   "tracks_with_any_moving": 129,
+   "sessions_with_moving": 11,
+   "sessions_with_stationary": 11
+  },
+  {
+   "cfg": "L8_s1",
+   "span_s": 0.7,
+   "speed_noise_BL_s": 0.0403,
+   "tau_static_used": 0.1208,
+   "n_stationary": 2976,
+   "n_moving": 1905,
+   "n_slow": 832,
+   "frac_ambiguous": 0.2337,
+   "tracks_with_any_moving": 196,
+   "sessions_with_moving": 11,
+   "sessions_with_stationary": 12
+  },
+  {
+   "cfg": "L8_s2",
+   "span_s": 1.4,
+   "speed_noise_BL_s": 0.0201,
+   "tau_static_used": 0.0604,
+   "n_stationary": 1125,
+   "n_moving": 853,
+   "n_slow": 768,
+   "frac_ambiguous": 0.2025,
+   "tracks_with_any_moving": 168,
+   "sessions_with_moving": 11,
+   "sessions_with_stationary": 12
+  }
+ ],
+ "other_targets_L16": {
+  "yaw_rate_deg_s_q": [
+   0.71,
+   1.9,
+   4.96,
+   11.72
+  ],
+  "range_rate_pct_s_q": [
+   -1.136,
+   -0.111,
+   0.116,
+   0.617,
+   1.892
+  ],
+  "zoom_rate_pct_s_q": [
+   -0.971,
+   0.019,
+   1.234
+  ],
+  "frac_clips_with_zoom_gt_1pct_s": 0.12372262773722628,
+  "cam_speed_BL_s_q": [
+   0.005,
+   0.022,
+   0.313,
+   1.306
+  ],
+  "move_vs_drone_deg_for_moving_clips_q": [
+   104.3,
+   140.2,
+   157.2
+  ]
+ },
+ "herd_nn_distance_BL_q": [
+  0.58,
+  0.85,
+  1.22,
+  1.74,
+  2.53
+ ]
+}

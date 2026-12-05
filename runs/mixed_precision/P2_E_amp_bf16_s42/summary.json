@@ -1,0 +1,60 @@
+{
+ "run_id": "P2_E_amp_bf16_s42",
+ "experiment": "P2",
+ "model": "E",
+ "precision": "amp_bf16",
+ "seed": 42,
+ "protocol_identical_to_round2": true,
+ "best_epoch": 9,
+ "best_phase": "unfrozen",
+ "best_val_fine_macroF1": 0.9183595531189863,
+ "val_at_best": {
+  "fine_macroF1": 0.9183595531189863,
+  "fine_acc": 0.9639816633922724,
+  "coarse_balanced_acc": 0.988825489092623,
+  "coarse_macroF1": 0.9863700827575864,
+  "rhino_recall": 1.0,
+  "rhino_precision": 0.9629629629629629,
+  "unknown_threshold": 0.6049970388412476,
+  "unknown_threshold_source": "close_val, amp_bf16, 5th percentile of correct max-probability",
+  "val_unknown_rate": 0.07465618860510806,
+  "val_cls_loss": 0.1970573365688324,
+  "val_pose_loss": 0.0027831167263801205,
+  "best_val_fine_macroF1": 0.9183595531189863
+ },
+ "unknown_threshold": 0.6049970388412476,
+ "epochs_run": 12,
+ "steps": 1500,
+ "skipped_steps": 0,
+ "skipped_fraction": 0.0,
+ "nonfinite_loss_steps": 0,
+ "nonfinite_loss_not_skipped": 0,
+ "loss_scale_min": null,
+ "loss_scale_final": null,
+ "wall_time_s": 244.12247705459595,
+ "train_loop_time_s": 166.85661038699936,
+ "samples_per_s_mean": 609.8237388659378,
+ "samples_per_s_unfrozen_mean": 621.141154833362,
+ "gpu_peak_alloc_MB_max": 2370.46533203125,
+ "gpu_peak_reserved_MB_max": 2966.0,
+ "cpu_rss_main_MB_max": 8695.83203125,
+ "cpu_rss_incl_workers_MB_max": 40405.8984375,
+ "gpu_power_mean_W": 81.6753690314386,
+ "gpu_energy_kJ_train_loop": 13.158015945973009,
+ "best_weights_finite": true,
+ "files": {
+  "best.pth": {
+   "bytes": 91581787,
+   "sha256": "36a614fedfcd17a17e499f1a2785ec6638479d133bfddf39715fd8bfc8ea2ab9"
+  },
+  "last.pth": {
+   "bytes": 158150921,
+   "sha256": "b703b142f0ecbeaf3f4bc9ecc6ebf3af06451ca1509aba3fac55988541caea8f"
+  }
+ },
+ "file_contents": {
+  "best.pth": "FP32 master weights + metadata (no optimizer)",
+  "last.pth": "FP32 master weights + AdamW state + LR scheduler + GradScaler state + RNG states"
+ },
+ "finished": "2026-11-24T15:53:26"
+}

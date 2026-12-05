@@ -1,0 +1,85 @@
+{
+ "input": "/tmp/rhinovit_package_selftest/datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1",
+ "frames": 12,
+ "warmup_frames_excluded_from_timing": 3,
+ "stride": 1,
+ "profile": "deploy",
+ "profile_note": "OWLv2 FP16 AMP + Depth Anything V2 FP16 weights (the setting the training depth cache was built with) + RhinoViT FP32 deployment weights (the FP16 weights did not pass the pre-registered gate)",
+ "precisions": {
+  "owlv2": "amp_fp16",
+  "depth": "fp16_weights",
+  "rhinovit": "fp32"
+ },
+ "weights": "deployments/rhinovit_amp/rhinovit_fp32.pth",
+ "weights_sha256": "92d7262682ec6b20c18486fd1a22f33957eb9d81c070f4df498fad57e978402b",
+ "unknown_threshold": 0.6256768107414246,
+ "detector_threshold": 0.2,
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "stage_ms": {
+  "owl_preprocess_cpu": {
+   "mean_ms": 147.74062466667854,
+   "median_ms": 147.26799900006426,
+   "p95_ms": 152.86679860003005,
+   "n": 9
+  },
+  "owl_forward_gpu": {
+   "mean_ms": 100.90690788890949,
+   "median_ms": 102.03690799994547,
+   "p95_ms": 103.85592640002415,
+   "n": 9
+  },
+  "owl_postprocess": {
+   "mean_ms": 1.4173583333053505,
+   "median_ms": 0.9690629999568046,
+   "p95_ms": 3.571977599972341,
+   "n": 9
+  },
+  "owl_total": {
+   "mean_ms": 250.1319573333376,
+   "median_ms": 249.93054900005518,
+   "p95_ms": 255.6181587999845,
+   "n": 9
+  },
+  "depth": {
+   "mean_ms": 27.51854511108023,
+   "median_ms": 27.573537999955988,
+   "p95_ms": 29.625780199921792,
+   "n": 9
+  },
+  "crop_preparation": {
+   "mean_ms": 25.1215993333618,
+   "median_ms": 24.384056000030796,
+   "p95_ms": 28.76637920003304,
+   "n": 9
+  },
+  "rhinovit": {
+   "mean_ms": 9.345227000014548,
+   "median_ms": 8.331008999903133,
+   "p95_ms": 13.074576799976965,
+   "n": 9
+  },
+  "total": {
+   "mean_ms": 312.11732877779417,
+   "median_ms": 310.6176310000137,
+   "p95_ms": 319.06279639999866,
+   "n": 9
+  }
+ },
+ "fps_median": 3.2193922694618577,
+ "fps_mean": 3.203923357654808,
+ "render_ms_median": 10.32739500004709,
+ "gpu_peak_alloc_MB": 2320.19580078125,
+ "gpu_peak_reserved_MB": 2354.0,
+ "detections": 61,
+ "labels": {
+  "Rhinoceros": 56,
+  "Unknown": 5
+ },
+ "outputs": {
+  "video": "results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/demo_video/annotated.mp4",
+  "json": "results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/demo_video/predictions.json",
+  "csv": "results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/demo_video/predictions.csv"
+ },
+ "behaviour": "not predicted - no human-reviewed behaviour labels exist",
+ "keypoints": "drone keypoints have no ground truth (visual only)"
+}

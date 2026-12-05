@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "trial_ms": [],
+  "warmup_per_repeat": 50,
+  "repeats": 3,
+  "measurements_per_repeat": 300,
+  "allocated_mib": 127.49658203125,
+  "reserved_mib": 156.0,
+  "process_rss_mib": 3175.10546875,
+  "model": "CvT",
+  "mode": "image_detection",
+  "height": 224,
+  "width": 384,
+  "precision": "bf16",
+  "batch": 1,
+  "params": 27117987,
+  "encoder_params": 19611712,
+  "trainable_params": 27117987,
+  "start_unix": 1796479938.671229,
+  "end_unix": 1796480003.7205427,
+  "checkpoint_sha256": "f525f06e0586d1fc97724f80722e55aafaaa349554e14ee6e79961d21057213e"
+}

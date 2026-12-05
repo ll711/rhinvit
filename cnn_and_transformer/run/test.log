@@ -1,0 +1,18 @@
+Evaluating validation thresholds and all held-out rows from epoch 3
+Running wb test on 2766 images
+wb test box AP 0.06636
+Running ap test on 1997 images
+ap test box AP 0.13918
+AP-10K rhino OKS AP 0.12696; writing analysis
+Traceback (most recent call last):
+  File "/workspace/cnn_and_transformer/infer.py", line 256, in <module>
+    main()
+  File "/workspace/cnn_and_transformer/infer.py", line 252, in main
+    evaluate()
+  File "/workspace/cnn_and_transformer/infer.py", line 216, in evaluate
+    metrics["diagnostics"] = visualise_test(model, cfg, tests, predictions, pose_dataset, cal, dest)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cnn_and_transformer/plots.py", line 263, in visualise_test
+    ax.text(x, y, f"{mat[y, x]:.2f}", ha="center", va="center", fontsize=8,
+                     ~~~^^^^^^
+TypeError: list indices must be integers or slices, not tuple

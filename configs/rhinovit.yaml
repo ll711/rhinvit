@@ -1,0 +1,3 @@
+_base_: base.yaml
+name: D_rhinovit             # Model D (RhinoViT V1): Z = E_patch + E_2D + alpha_learnable * E_depth
+model: {pe_mode: hybrid, alpha_learnable: true, alpha_init: 0.0}

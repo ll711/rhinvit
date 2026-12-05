@@ -1,0 +1,3 @@
+_base_: base.yaml
+name: A_baseline_2d          # Model A: Z = E_patch + E_2D
+model: {pe_mode: 2d}

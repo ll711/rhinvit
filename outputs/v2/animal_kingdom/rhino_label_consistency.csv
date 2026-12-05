@@ -1,0 +1,35 @@
+video_id,split,labels_col,pairs_all_species,consistent
+APELAEUL,train,['Walking'],['Walking'],True
+AZJXOXDO,train,['Attacking'],['Attacking'],True
+BPAODXDO,train,"['Attending', 'Chasing', 'Fleeing', 'Startled', 'Walking']","['Attending', 'Chasing', 'Fleeing', 'Startled', 'Walking']",True
+EGVPDXDO,train,"['Attending', 'Chasing', 'Fleeing']","['Attending', 'Chasing', 'Fleeing']",True
+FAARDXDO,train,"['Startled', 'Walking']","['Startled', 'Walking']",True
+HAUODXDO,train,"['Attending', 'Chasing', 'Fleeing']","['Attending', 'Chasing', 'Fleeing']",True
+JKGQQTEK,train,['Walking'],['Walking'],True
+JWAKZXDO,train,['Running'],['Running'],True
+KRYXNXDO,train,"['Attending', 'Chasing', 'Fleeing', 'Startled', 'Walking']","['Attending', 'Chasing', 'Fleeing', 'Startled', 'Walking']",True
+MCCXMXDO,train,"['Attacking', 'Startled', 'Walking']","['Attacking', 'Startled', 'Walking']",True
+OUMKQTEK,train,['Sleeping'],['Sleeping'],True
+RDVLXXDO,train,"['Attending', 'Chasing', 'Fleeing']","['Attending', 'Chasing', 'Fleeing']",True
+SMSOGXDO,train,"['Attending', 'Fleeing', 'Walking']","['Attending', 'Fleeing', 'Walking']",True
+VSVLYXDO,train,"['Attacking', 'Attending', 'Fleeing', 'Startled', 'Walking']","['Attacking', 'Attending', 'Fleeing', 'Startled', 'Walking']",True
+YOHBCTEK,train,['Walking'],['Walking'],True
+CNYCFXDO,test,['Walking'],['Walking'],True
+DRINZXDO,test,"['Moving', 'Walking']","['Moving', 'Walking']",True
+EVOVAXDO,test,"['Attending', 'Resting', 'Walking']","['Attending', 'Resting', 'Walking']",True
+FETWZXDO,test,['Eating'],['Eating'],True
+GEZBVXDO,test,"['Attacking', 'Chasing', 'Fleeing', 'Retreating', 'Unmounting']","['Attacking', 'Chasing', 'Fleeing', 'Retreating', 'Unmounting']",True
+GMKHYXDO,test,"['Attending', 'Fleeing']","['Attending', 'Fleeing']",True
+HCVFHXDO,test,"['Moving', 'Walking']","['Moving', 'Walking']",True
+JJJQAXDO,test,"['Standing', 'Walking']","['Standing', 'Walking']",True
+JRFFAXDO,test,"['Attending', 'Walking']","['Attending', 'Walking']",True
+LCYINAMC,test,['Walking'],['Walking'],True
+LEOZTXDO,test,"['Attacking', 'Fleeing']","['Attacking', 'Fleeing']",True
+MHQJEXDO,test,"['Standing', 'Walking']","['Standing', 'Walking']",True
+NJMDNXDO,test,"['Attacking', 'Attending', 'Fleeing', 'Startled', 'Walking']","['Attacking', 'Attending', 'Fleeing', 'Startled', 'Walking']",True
+PSJRSXDO,test,"['Chasing', 'Fleeing']","['Chasing', 'Fleeing']",True
+RPJVYXDO,test,"['Attacking', 'Retreating', 'Unmounting']","['Attacking', 'Retreating', 'Unmounting']",True
+RRYEMXDO,test,"['Resting', 'Walking']","['Resting', 'Walking']",True
+UQKHJXDO,test,"['Moving', 'Walking']","['Moving', 'Walking']",True
+WTDWUXDO,test,['Running'],['Running'],True
+YAWDPXDO,test,"['Attending', 'Fleeing', 'Walking']","['Attending', 'Fleeing', 'Walking']",True

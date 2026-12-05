@@ -1,0 +1,8 @@
+{
+  "status": "resumed",
+  "utc": "2026-12-05T12:15:08.6260590+00:00",
+  "next_stage": "video_sequences",
+  "verified_training_weights": 10,
+  "verified_sustained_trace": true,
+  "original_mount": "read only"
+}

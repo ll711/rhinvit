@@ -1,0 +1,4 @@
+{
+ "unknown_threshold": 0.23501819372177124,
+ "source": "close_val, amp_bf16, 5th percentile of correct max-probability"
+}

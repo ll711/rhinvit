@@ -1,0 +1,364 @@
+[18:04:27] process start pid=1 argv=[] cwd=/workspace/rhinovit_v3
+[18:04:29] === rhinovit_v3.py (no arguments -> --mode all) | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[18:04:29] [setup] pycocotools missing in this container -> pip install 'pycocotools>=2.0.8,<3' (declared in the project requirements.txt)
+[18:07:32] [audit] {"wb_train": {"n_images": 15760, "n_boxes": 50295}, "wb_val": {"n_images": 693, "n_boxes": 1748}, "wb_test": {"n_images": 2766, "n_boxes": 11802}, "ap_train": {"n_images": 7023, "n_boxes": 9122}, "ap_val": {"n_images": 995, "n_boxes": 1272}, "ap_test": {"n_images": 1997, "n_boxes": 2634}}
+[18:07:37] [depth] Depth Anything V2 Small for 2 images -> rhinovit_v3/data/depth_cache
+[18:08:17] [depth] 0/2 (34s)
+[18:09:03] [train] V1 ep0: loss 3.058 | DA-val AP50:95 0.0165 AP50 0.0718 | AP-10K val AP50:95 0.1262 | 6.8 img/s peak 3398 MB skipped 3
+[18:09:13] [train] V1 ep1: loss 1.794 | DA-val AP50:95 0.0561 AP50 0.1557 | AP-10K val AP50:95 0.0734 | 33.8 img/s peak 3398 MB skipped 0
+[18:09:51] [train] V1 ep2: loss 1.617 | DA-val AP50:95 0.1167 AP50 0.4329 | AP-10K val AP50:95 0.2800 | 7.0 img/s peak 3398 MB skipped 0
+[18:09:59] [train] V1 ep3 step 100/400 loss 1.338 gn 5.13 scale 8192.0
+[18:10:10] [train] V1 ep3: loss 1.403 | DA-val AP50:95 0.2154 AP50 0.5450 | AP-10K val AP50:95 0.3950 | 33.1 img/s peak 3398 MB skipped 0
+[18:11:02] [train] V1 ep4: loss 1.304 | DA-val AP50:95 0.3634 AP50 0.8969 | AP-10K val AP50:95 0.5076 | 8.8 img/s peak 3398 MB skipped 0
+[18:11:12] [train] V1 ep5: loss 1.297 | DA-val AP50:95 0.4476 AP50 0.8787 | AP-10K val AP50:95 0.4110 | 32.9 img/s peak 3398 MB skipped 0
+[18:11:43] [train] V1 ep6: loss 1.186 | DA-val AP50:95 0.4897 AP50 0.9094 | AP-10K val AP50:95 0.6059 | 11.7 img/s peak 3398 MB skipped 0
+[18:12:23] [train] V1 ep7 step 200/400 loss 1.176 gn 9.58 scale 8192.0
+[18:12:35] [train] V1 ep7: loss 1.098 | DA-val AP50:95 0.5296 AP50 0.9146 | AP-10K val AP50:95 0.5884 | 8.5 img/s peak 3398 MB skipped 0
+[18:13:18] [train] V1 ep8: loss 1.009 | DA-val AP50:95 0.4810 AP50 0.9752 | AP-10K val AP50:95 0.6442 | 10.3 img/s peak 3398 MB skipped 0
+[18:13:27] [train] V1 ep9: loss 0.967 | DA-val AP50:95 0.5673 AP50 0.9535 | AP-10K val AP50:95 0.6314 | 35.3 img/s peak 3398 MB skipped 0
+[18:13:59] [train] V1 ep10: loss 0.987 | DA-val AP50:95 0.6516 AP50 0.9833 | AP-10K val AP50:95 0.6561 | 10.5 img/s peak 3398 MB skipped 0
+[18:14:43] [train] V1 ep11 step 300/400 loss 0.921 gn 6.72 scale 8192.0
+[18:14:51] [train] V1 ep11: loss 0.927 | DA-val AP50:95 0.6941 AP50 0.9790 | AP-10K val AP50:95 0.7908 | 7.1 img/s peak 3398 MB skipped 0
+[18:15:33] [train] V1 ep12: loss 0.873 | DA-val AP50:95 0.6947 AP50 1.0000 | AP-10K val AP50:95 0.8260 | 10.3 img/s peak 3398 MB skipped 0
+[18:15:43] [train] V1 ep13: loss 0.823 | DA-val AP50:95 0.7499 AP50 0.9833 | AP-10K val AP50:95 0.8342 | 34.2 img/s peak 3398 MB skipped 0
+[18:16:17] [train] V1 ep14: loss 0.812 | DA-val AP50:95 0.7768 AP50 0.9876 | AP-10K val AP50:95 0.8566 | 9.2 img/s peak 3398 MB skipped 0
+[18:16:25] [train] V1 ep15 step 400/400 loss 0.785 gn 3.76 scale 8192.0
+[18:16:27] [train] V1 ep15: loss 0.793 | DA-val AP50:95 0.7895 AP50 0.9876 | AP-10K val AP50:95 0.8679 | 34.0 img/s peak 3398 MB skipped 0
+[18:16:55] [train] V1 DONE best ep15 DA-val AP50:95 0.7895 thr 0.525/0.550 tau 0.892
+[18:17:15] [train] V3 ep0: loss 14.055 | DA-val AP50:95 0.0069 AP50 0.0389 | AP-10K val AP50:95 0.0179 | 13.3 img/s peak 5220 MB skipped 3
+[18:17:30] [train] V3 ep1: loss 8.275 | DA-val AP50:95 0.1286 AP50 0.4504 | AP-10K val AP50:95 0.1065 | 19.0 img/s peak 5218 MB skipped 0
+[18:17:44] [train] V3 ep2: loss 6.828 | DA-val AP50:95 0.2450 AP50 0.7166 | AP-10K val AP50:95 0.2629 | 19.8 img/s peak 5220 MB skipped 0
+[18:17:56] [train] V3 ep3 step 100/400 loss 5.683 gn 42.45 scale 8192.0
+[18:17:58] [train] V3 ep3: loss 6.215 | DA-val AP50:95 0.2149 AP50 0.6311 | AP-10K val AP50:95 0.2708 | 19.7 img/s peak 5217 MB skipped 0
+[18:18:12] [train] V3 ep4: loss 5.466 | DA-val AP50:95 0.2763 AP50 0.7029 | AP-10K val AP50:95 0.4099 | 19.6 img/s peak 5217 MB skipped 0
+[18:18:26] [train] V3 ep5: loss 5.058 | DA-val AP50:95 0.3639 AP50 0.8164 | AP-10K val AP50:95 0.4795 | 19.5 img/s peak 5220 MB skipped 0
+[18:18:41] [train] V3 ep6: loss 4.724 | DA-val AP50:95 0.4173 AP50 0.8909 | AP-10K val AP50:95 0.5494 | 19.4 img/s peak 5220 MB skipped 0
+[18:18:54] [train] V3 ep7 step 200/400 loss 4.569 gn 25.42 scale 8192.0
+[18:18:56] [train] V3 ep7: loss 4.286 | DA-val AP50:95 0.4194 AP50 0.9219 | AP-10K val AP50:95 0.4961 | 19.5 img/s peak 5219 MB skipped 0
+[18:19:10] [train] V3 ep8: loss 4.050 | DA-val AP50:95 0.5242 AP50 1.0000 | AP-10K val AP50:95 0.5706 | 19.7 img/s peak 5218 MB skipped 0
+[18:19:30] [train] V3 ep9: loss 3.671 | DA-val AP50:95 0.5339 AP50 0.9769 | AP-10K val AP50:95 0.6345 | 19.2 img/s peak 5218 MB skipped 0
+[18:19:54] [train] V3 ep10: loss 3.536 | DA-val AP50:95 0.6389 AP50 0.9884 | AP-10K val AP50:95 0.6928 | 19.0 img/s peak 5218 MB skipped 0
+[18:20:07] [train] V3 ep11 step 300/400 loss 3.009 gn 14.30 scale 8192.0
+[18:20:09] [train] V3 ep11: loss 3.083 | DA-val AP50:95 0.5693 AP50 1.0000 | AP-10K val AP50:95 0.7104 | 19.3 img/s peak 5218 MB skipped 0
+[18:20:23] [train] V3 ep12: loss 2.901 | DA-val AP50:95 0.6442 AP50 1.0000 | AP-10K val AP50:95 0.7376 | 19.6 img/s peak 5218 MB skipped 0
+[18:20:37] [train] V3 ep13: loss 2.701 | DA-val AP50:95 0.6762 AP50 1.0000 | AP-10K val AP50:95 0.7887 | 19.4 img/s peak 5218 MB skipped 0
+[18:20:52] [train] V3 ep14: loss 2.609 | DA-val AP50:95 0.6604 AP50 1.0000 | AP-10K val AP50:95 0.7738 | 19.5 img/s peak 5218 MB skipped 0
+[18:21:04] [train] V3 ep15 step 400/400 loss 2.498 gn 13.22 scale 8192.0
+[18:21:06] [train] V3 ep15: loss 2.496 | DA-val AP50:95 0.6976 AP50 1.0000 | AP-10K val AP50:95 0.7846 | 19.2 img/s peak 5218 MB skipped 0
+[18:21:13] [train] V3 DONE best ep15 DA-val AP50:95 0.6976 thr 0.100/0.325 tau 0.878
+[18:21:16] [smoke] FAIL -> rhinovit_v3/results/smoke/smoke_report.json
+[18:26:46] process start pid=1 argv=[] cwd=/workspace/rhinovit_v3
+[18:26:52] === rhinovit_v3.py (no arguments -> --mode all) | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[18:26:52] [audit] done earlier -> skipped
+[18:26:52] [smoke] previous failed report kept as smoke_report_attempt1.json
+[18:27:56] [smoke] over-fit check passed in the previous attempt (training code unchanged since) -> result reused
+[18:27:56] [smoke] PASS -> rhinovit_v3/results/smoke/smoke_report.json
+[18:28:45] [train] V5 ep0 step 100/9000 loss 7.372 gn 37.58 scale 8192.0
+[19:21:19] process start pid=1 argv=[] cwd=/workspace/rhinovit_v3
+[19:21:25] === rhinovit_v3.py (no arguments -> --mode all) | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[19:21:26] [audit] done earlier -> skipped
+[19:21:26] [smoke] passed earlier -> skipped
+[19:23:36] [train] V5 ep0 step 100/9000 loss 7.323 gn 36.66 scale 8192.0
+[19:24:53] [train] V5 ep0 step 200/9000 loss 4.872 gn 48.94 scale 8192.0
+[19:26:18] [train] V5 ep0 step 300/9000 loss 5.875 gn 26.91 scale 8192.0
+[19:27:32] [train] V5 ep0 step 400/9000 loss 6.611 gn 56.53 scale 8192.0
+[19:28:45] [train] V5 ep0 step 500/9000 loss 5.734 gn 34.47 scale 8192.0
+[19:29:56] [train] V5 ep0 step 600/9000 loss 6.582 gn 39.37 scale 8192.0
+[19:31:34] process start pid=1 argv=[] cwd=/workspace/rhinovit_v3
+[19:31:36] === rhinovit_v3.py (no arguments -> --mode all) | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[19:31:36] [audit] done earlier -> skipped
+[19:31:36] [smoke] passed earlier -> skipped
+[19:33:19] [train] V5 ep0 step 100/9000 loss 7.404 gn 30.34 scale 16384.0 | 8.0 img/s, data wait 4%
+[19:34:39] [train] V5 ep0 step 200/9000 loss 5.010 gn 30.07 scale 8192.0 | 8.9 img/s, data wait 2%
+[19:35:46] [train] V5 ep0 step 300/9000 loss 5.621 gn 30.10 scale 8192.0 | 9.7 img/s, data wait 2%
+[19:36:36] [train] V5 ep0 step 400/9000 loss 5.575 gn 51.47 scale 8192.0 | 10.8 img/s, data wait 2%
+[19:37:34] [train] V5 ep0 step 500/9000 loss 5.564 gn 44.96 scale 8192.0 | 11.2 img/s, data wait 1%
+[19:38:44] [train] V5 ep0 step 600/9000 loss 6.224 gn 32.48 scale 8192.0 | 11.3 img/s, data wait 1%
+[19:39:43] [train] V5 ep0 step 700/9000 loss 5.315 gn 30.18 scale 8192.0 | 11.6 img/s, data wait 1%
+[19:40:51] [train] V5 ep0: loss 6.649 | DA-val AP50:95 0.2408 AP50 0.7086 | AP-10K val AP50:95 0.1442 | 11.7 img/s peak 5212 MB skipped 4
+[19:41:34] [train] V5 ep1 step 800/9000 loss 5.739 gn 72.48 scale 4096.0 | 9.9 img/s, data wait 9%
+[19:42:30] [train] V5 ep1 step 900/9000 loss 4.522 gn 32.80 scale 4096.0 | 12.5 img/s, data wait 4%
+[19:43:23] [train] V5 ep1 step 1000/9000 loss 4.221 gn 15.13 scale 4096.0 | 13.4 img/s, data wait 2%
+[19:44:13] [train] V5 ep1 step 1100/9000 loss 5.234 gn 32.58 scale 4096.0 | 14.1 img/s, data wait 2%
+[19:45:10] [train] V5 ep1 step 1200/9000 loss 4.600 gn 38.13 scale 4096.0 | 14.1 img/s, data wait 1%
+[19:46:17] process start pid=1 argv=[] cwd=/workspace/rhinovit_v3
+[19:46:18] === rhinovit_v3.py (no arguments -> --mode all) | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[19:46:18] [audit] done earlier -> skipped
+[19:46:18] [smoke] passed earlier -> skipped
+[19:46:23] [train] V5: resuming at epoch 1
+[19:47:33] [train] V5 ep1 step 800/9000 loss 5.074 gn 25.53 scale 4096.0 | 5.7 img/s, data wait 9%
+[19:48:26] [train] V5 ep1 step 900/9000 loss 3.996 gn 18.22 scale 4096.0 | 9.8 img/s, data wait 5%
+[19:49:18] [train] V5 ep1 step 1000/9000 loss 4.696 gn 19.32 scale 4096.0 | 11.4 img/s, data wait 4%
+[19:50:11] [train] V5 ep1 step 1100/9000 loss 4.666 gn 23.16 scale 4096.0 | 12.3 img/s, data wait 3%
+[19:51:03] [train] V5 ep1 step 1200/9000 loss 4.400 gn 29.03 scale 4096.0 | 12.8 img/s, data wait 2%
+[19:51:55] [train] V5 ep1 step 1300/9000 loss 3.683 gn 24.92 scale 4096.0 | 13.2 img/s, data wait 2%
+[19:52:48] [train] V5 ep1 step 1400/9000 loss 3.799 gn 20.93 scale 4096.0 | 13.5 img/s, data wait 2%
+[19:53:39] [train] V5 ep1 step 1500/9000 loss 5.119 gn 40.06 scale 4096.0 | 13.7 img/s, data wait 1%
+[19:54:18] [train] V5 ep1: loss 4.502 | DA-val AP50:95 0.3273 AP50 0.8010 | AP-10K val AP50:95 0.2432 | 13.7 img/s peak 5205 MB skipped 0
+[19:55:18] [train] V5 ep2 step 1600/9000 loss 4.559 gn 31.32 scale 4096.0 | 13.8 img/s, data wait 5%
+[19:56:07] [train] V5 ep2 step 1700/9000 loss 3.999 gn 24.61 scale 4096.0 | 15.1 img/s, data wait 3%
+[19:56:56] [train] V5 ep2 step 1800/9000 loss 5.650 gn 41.41 scale 4096.0 | 15.4 img/s, data wait 2%
+[19:57:44] [train] V5 ep2 step 1900/9000 loss 3.460 gn 34.02 scale 4096.0 | 15.7 img/s, data wait 1%
+[19:58:33] [train] V5 ep2 step 2000/9000 loss 3.585 gn 19.57 scale 4096.0 | 15.8 img/s, data wait 1%
+[19:59:23] [train] V5 ep2 step 2100/9000 loss 4.761 gn 33.20 scale 4096.0 | 15.9 img/s, data wait 1%
+[20:00:11] [train] V5 ep2 step 2200/9000 loss 3.219 gn 39.09 scale 4096.0 | 16.0 img/s, data wait 1%
+[20:01:05] [train] V5 ep2: loss 3.894 | DA-val AP50:95 0.3749 AP50 0.8585 | AP-10K val AP50:95 0.3011 | 16.1 img/s peak 5209 MB skipped 0
+[20:01:39] [train] V5 ep3 step 2300/9000 loss 4.697 gn 31.49 scale 4096.0 | 12.7 img/s, data wait 8%
+[20:02:32] [train] V5 ep3 step 2400/9000 loss 3.303 gn 19.11 scale 4096.0 | 14.2 img/s, data wait 3%
+[20:03:25] [train] V5 ep3 step 2500/9000 loss 3.622 gn 14.96 scale 4096.0 | 14.6 img/s, data wait 2%
+[20:04:17] [train] V5 ep3 step 2600/9000 loss 4.333 gn 28.87 scale 4096.0 | 14.7 img/s, data wait 1%
+[20:05:10] [train] V5 ep3 step 2700/9000 loss 2.669 gn 7.95 scale 4096.0 | 14.8 img/s, data wait 1%
+[20:06:10] [train] V5 ep3 step 2800/9000 loss 2.932 gn 19.21 scale 8192.0 | 14.5 img/s, data wait 1%
+[20:07:14] [train] V5 ep3 step 2900/9000 loss 4.700 gn 36.09 scale 2048.0 | 14.2 img/s, data wait 1%
+[20:08:12] [train] V5 ep3 step 3000/9000 loss 2.677 gn 12.27 scale 2048.0 | 14.1 img/s, data wait 1%
+[20:08:54] [train] V5 ep3: loss 3.561 | DA-val AP50:95 0.4211 AP50 0.8703 | AP-10K val AP50:95 0.2861 | 14.1 img/s peak 5206 MB skipped 2
+[20:09:59] [train] V5 ep4 step 3100/9000 loss 4.498 gn 40.66 scale 2048.0 | 12.8 img/s, data wait 5%
+[20:11:00] [train] V5 ep4 step 3200/9000 loss 3.421 gn 30.28 scale 2048.0 | 12.9 img/s, data wait 3%
+[20:11:59] [train] V5 ep4 step 3300/9000 loss 2.911 gn 19.59 scale 2048.0 | 13.1 img/s, data wait 2%
+[20:13:00] [train] V5 ep4 step 3400/9000 loss 2.814 gn 12.17 scale 2048.0 | 13.1 img/s, data wait 1%
+[20:14:00] [train] V5 ep4 step 3500/9000 loss 5.477 gn 33.10 scale 2048.0 | 13.1 img/s, data wait 1%
+[20:15:00] [train] V5 ep4 step 3600/9000 loss 2.690 gn 21.60 scale 2048.0 | 13.2 img/s, data wait 1%
+[20:15:59] [train] V5 ep4 step 3700/9000 loss 2.775 gn 16.40 scale 2048.0 | 13.2 img/s, data wait 1%
+[20:17:01] [train] V5 ep4: loss 3.296 | DA-val AP50:95 0.4630 AP50 0.9034 | AP-10K val AP50:95 0.3494 | 13.2 img/s peak 5206 MB skipped 0
+[20:17:43] [train] V5 ep5 step 3800/9000 loss 2.471 gn 11.35 scale 2048.0 | 10.1 img/s, data wait 9%
+[20:18:45] [train] V5 ep5 step 3900/9000 loss 2.376 gn 15.98 scale 2048.0 | 11.9 img/s, data wait 3%
+[20:19:46] [train] V5 ep5 step 4000/9000 loss 2.751 gn 15.77 scale 2048.0 | 12.3 img/s, data wait 2%
+[20:20:48] [train] V5 ep5 step 4100/9000 loss 3.158 gn 36.08 scale 2048.0 | 12.5 img/s, data wait 2%
+[20:21:52] [train] V5 ep5 step 4200/9000 loss 3.386 gn 18.38 scale 2048.0 | 12.5 img/s, data wait 1%
+[20:22:58] [train] V5 ep5 step 4300/9000 loss 2.687 gn 13.15 scale 2048.0 | 12.4 img/s, data wait 1%
+[20:24:01] [train] V5 ep5 step 4400/9000 loss 3.814 gn 21.14 scale 2048.0 | 12.4 img/s, data wait 1%
+[20:25:02] [train] V5 ep5 step 4500/9000 loss 3.578 gn 39.13 scale 2048.0 | 12.5 img/s, data wait 1%
+[20:25:43] [train] V5 ep5: loss 3.089 | DA-val AP50:95 0.4922 AP50 0.9192 | AP-10K val AP50:95 0.3654 | 12.5 img/s peak 5206 MB skipped 0
+[20:26:49] [train] V5 ep6 step 4600/9000 loss 4.059 gn 75.86 scale 2048.0 | 12.6 img/s, data wait 5%
+[20:27:52] [train] V5 ep6 step 4700/9000 loss 2.232 gn 15.07 scale 2048.0 | 12.7 img/s, data wait 3%
+[20:28:55] [train] V5 ep6 step 4800/9000 loss 2.969 gn 55.79 scale 2048.0 | 12.7 img/s, data wait 2%
+[20:30:03] [train] V5 ep6 step 4900/9000 loss 2.558 gn 10.69 scale 4096.0 | 12.4 img/s, data wait 1%
+[20:31:07] [train] V5 ep6 step 5000/9000 loss 2.760 gn 22.40 scale 4096.0 | 12.5 img/s, data wait 1%
+[20:32:08] [train] V5 ep6 step 5100/9000 loss 3.260 gn 90.20 scale 4096.0 | 12.6 img/s, data wait 1%
+[20:33:12] [train] V5 ep6 step 5200/9000 loss 2.270 gn 11.08 scale 4096.0 | 12.5 img/s, data wait 1%
+[20:34:22] [train] V5 ep6: loss 2.848 | DA-val AP50:95 0.4708 AP50 0.8992 | AP-10K val AP50:95 0.3473 | 12.5 img/s peak 5206 MB skipped 0
+[20:35:08] [train] V5 ep7 step 5300/9000 loss 4.151 gn 19.20 scale 4096.0 | 10.5 img/s, data wait 12%
+[20:36:15] [train] V5 ep7 step 5400/9000 loss 3.119 gn 14.50 scale 4096.0 | 11.4 img/s, data wait 5%
+[20:37:18] [train] V5 ep7 step 5500/9000 loss 2.621 gn 17.34 scale 4096.0 | 11.9 img/s, data wait 3%
+[20:38:22] [train] V5 ep7 step 5600/9000 loss 2.353 gn 11.92 scale 4096.0 | 12.1 img/s, data wait 2%
+[20:39:23] [train] V5 ep7 step 5700/9000 loss 2.124 gn 30.01 scale 4096.0 | 12.3 img/s, data wait 2%
+[20:40:30] [train] V5 ep7 step 5800/9000 loss 2.088 gn 9.16 scale 4096.0 | 12.2 img/s, data wait 1%
+[20:41:32] [train] V5 ep7 step 5900/9000 loss 1.945 gn 11.82 scale 4096.0 | 12.3 img/s, data wait 1%
+[20:42:34] [train] V5 ep7 step 6000/9000 loss 3.174 gn 18.20 scale 4096.0 | 12.4 img/s, data wait 1%
+[20:43:16] [train] V5 ep7: loss 2.651 | DA-val AP50:95 0.5111 AP50 0.9320 | AP-10K val AP50:95 0.4272 | 12.4 img/s peak 5206 MB skipped 0
+[20:44:25] [train] V5 ep8 step 6100/9000 loss 2.389 gn 40.54 scale 4096.0 | 12.0 img/s, data wait 5%
+[20:45:25] [train] V5 ep8 step 6200/9000 loss 2.128 gn 6.66 scale 4096.0 | 12.6 img/s, data wait 3%
+[20:46:30] [train] V5 ep8 step 6300/9000 loss 2.337 gn 20.30 scale 4096.0 | 12.6 img/s, data wait 2%
+[20:47:36] [train] V5 ep8 step 6400/9000 loss 3.402 gn 19.48 scale 4096.0 | 12.4 img/s, data wait 1%
+[20:48:36] [train] V5 ep8 step 6500/9000 loss 3.992 gn 30.36 scale 4096.0 | 12.6 img/s, data wait 1%
+[20:49:38] [train] V5 ep8 step 6600/9000 loss 1.930 gn 11.87 scale 4096.0 | 12.7 img/s, data wait 1%
+[20:50:38] [train] V5 ep8 step 6700/9000 loss 2.193 gn 12.94 scale 4096.0 | 12.7 img/s, data wait 1%
+[20:51:35] [train] V5 ep8: loss 2.439 | DA-val AP50:95 0.5186 AP50 0.9462 | AP-10K val AP50:95 0.4555 | 12.8 img/s peak 5206 MB skipped 0
+[20:52:19] [train] V5 ep9 step 6800/9000 loss 1.778 gn 8.50 scale 4096.0 | 9.7 img/s, data wait 9%
+[20:53:22] [train] V5 ep9 step 6900/9000 loss 1.701 gn 7.06 scale 8192.0 | 11.6 img/s, data wait 4%
+[20:54:24] [train] V5 ep9 step 7000/9000 loss 2.256 gn 15.79 scale 4096.0 | 12.1 img/s, data wait 2%
+[20:55:27] [train] V5 ep9 step 7100/9000 loss 2.095 gn 7.26 scale 4096.0 | 12.3 img/s, data wait 2%
+[20:56:26] [train] V5 ep9 step 7200/9000 loss 1.938 gn 9.21 scale 4096.0 | 12.5 img/s, data wait 1%
+[20:57:26] [train] V5 ep9 step 7300/9000 loss 3.605 gn 21.47 scale 4096.0 | 12.7 img/s, data wait 1%
+[20:58:28] [train] V5 ep9 step 7400/9000 loss 1.822 gn 27.47 scale 4096.0 | 12.7 img/s, data wait 1%
+[20:59:27] [train] V5 ep9 step 7500/9000 loss 3.623 gn 41.85 scale 4096.0 | 12.8 img/s, data wait 1%
+[21:00:07] [train] V5 ep9: loss 2.336 | DA-val AP50:95 0.5326 AP50 0.9496 | AP-10K val AP50:95 0.4776 | 12.8 img/s peak 5206 MB skipped 1
+[21:01:17] [train] V5 ep10 step 7600/9000 loss 3.377 gn 25.20 scale 4096.0 | 11.9 img/s, data wait 5%
+[21:02:22] [train] V5 ep10 step 7700/9000 loss 2.007 gn 9.73 scale 4096.0 | 12.1 img/s, data wait 3%
+[21:03:28] [train] V5 ep10 step 7800/9000 loss 1.981 gn 7.52 scale 4096.0 | 12.1 img/s, data wait 2%
+[21:04:30] [train] V5 ep10 step 7900/9000 loss 2.352 gn 35.88 scale 4096.0 | 12.3 img/s, data wait 1%
+[21:05:41] [train] V5 ep10 step 8000/9000 loss 2.112 gn 119.61 scale 4096.0 | 12.1 img/s, data wait 1%
+[21:06:43] [train] V5 ep10 step 8100/9000 loss 2.449 gn 39.30 scale 4096.0 | 12.2 img/s, data wait 1%
+[21:07:44] [train] V5 ep10 step 8200/9000 loss 2.616 gn 15.44 scale 4096.0 | 12.3 img/s, data wait 1%
+[21:08:57] [train] V5 ep10: loss 2.222 | DA-val AP50:95 0.5460 AP50 0.9540 | AP-10K val AP50:95 0.4860 | 12.2 img/s peak 5206 MB skipped 0
+[21:09:42] [train] V5 ep11 step 8300/9000 loss 2.007 gn 9.44 scale 4096.0 | 10.3 img/s, data wait 16%
+[21:10:44] [train] V5 ep11 step 8400/9000 loss 1.730 gn 12.53 scale 4096.0 | 11.9 img/s, data wait 6%
+[21:11:47] [train] V5 ep11 step 8500/9000 loss 1.971 gn 15.08 scale 4096.0 | 12.2 img/s, data wait 4%
+[21:12:54] [train] V5 ep11 step 8600/9000 loss 1.467 gn 9.53 scale 4096.0 | 12.1 img/s, data wait 3%
+[21:13:58] [train] V5 ep11 step 8700/9000 loss 1.905 gn 12.69 scale 4096.0 | 12.2 img/s, data wait 2%
+[21:14:55] [train] V5 ep11 step 8800/9000 loss 3.029 gn 42.74 scale 4096.0 | 12.5 img/s, data wait 2%
+[21:15:56] [train] V5 ep11 step 8900/9000 loss 2.417 gn 44.97 scale 4096.0 | 12.6 img/s, data wait 2%
+[21:16:58] [train] V5 ep11 step 9000/9000 loss 1.429 gn 4.48 scale 8192.0 | 12.6 img/s, data wait 1%
+[21:17:39] [train] V5 ep11: loss 2.201 | DA-val AP50:95 0.5428 AP50 0.9557 | AP-10K val AP50:95 0.4935 | 12.6 img/s peak 5206 MB skipped 0
+[21:18:32] [train] V5 DONE best ep10 DA-val AP50:95 0.5460 thr 0.375/0.325 tau 0.588
+[21:20:16] [eval] V5 wb_test: AP50:95 0.3335 AP50 0.6584 R 0.5267 P 0.7495
+[21:21:17] [eval] V5 ap_test: AP50:95 0.4799 AP50 0.8511 R 0.7771 P 0.8861
+[21:23:26] [train] V5_r1280 ep0 step 100/9000 loss 7.739 gn 29.82 scale 16384.0 | 6.3 img/s, data wait 10%
+[21:25:06] [train] V5_r1280 ep0 step 200/9000 loss 5.395 gn 55.33 scale 4096.0 | 7.0 img/s, data wait 6%
+[21:26:49] [train] V5_r1280 ep0 step 300/9000 loss 5.576 gn 28.31 scale 4096.0 | 7.3 img/s, data wait 4%
+[21:28:21] [train] V5_r1280 ep0 step 400/9000 loss 5.453 gn 30.93 scale 4096.0 | 7.6 img/s, data wait 3%
+[21:30:01] [train] V5_r1280 ep0 step 500/9000 loss 5.774 gn 26.95 scale 4096.0 | 7.7 img/s, data wait 3%
+[21:31:37] [train] V5_r1280 ep0 step 600/9000 loss 6.253 gn 37.77 scale 4096.0 | 7.8 img/s, data wait 2%
+[21:33:15] [train] V5_r1280 ep0 step 700/9000 loss 6.273 gn 78.31 scale 4096.0 | 7.8 img/s, data wait 2%
+[21:35:00] [train] V5_r1280 ep0: loss 6.781 | DA-val AP50:95 0.2898 AP50 0.7207 | AP-10K val AP50:95 0.1700 | 7.9 img/s peak 8721 MB skipped 4
+[21:36:06] [train] V5_r1280 ep1 step 800/9000 loss 6.268 gn 103.40 scale 4096.0 | 6.3 img/s, data wait 8%
+[21:37:45] [train] V5_r1280 ep1 step 900/9000 loss 4.247 gn 18.16 scale 4096.0 | 7.4 img/s, data wait 3%
+[21:39:19] [train] V5_r1280 ep1 step 1000/9000 loss 4.091 gn 16.01 scale 4096.0 | 7.8 img/s, data wait 2%
+[21:41:01] [train] V5_r1280 ep1 step 1100/9000 loss 4.811 gn 22.86 scale 4096.0 | 7.8 img/s, data wait 2%
+[21:42:42] [train] V5_r1280 ep1 step 1200/9000 loss 4.532 gn 22.99 scale 4096.0 | 7.8 img/s, data wait 1%
+[21:44:26] [train] V5_r1280 ep1 step 1300/9000 loss 3.579 gn 24.65 scale 4096.0 | 7.8 img/s, data wait 1%
+[21:46:02] [train] V5_r1280 ep1 step 1400/9000 loss 3.013 gn 23.38 scale 4096.0 | 7.9 img/s, data wait 1%
+[21:47:33] [train] V5_r1280 ep1 step 1500/9000 loss 7.429 gn 37.46 scale 4096.0 | 8.0 img/s, data wait 1%
+[21:48:25] [train] V5_r1280 ep1: loss 4.513 | DA-val AP50:95 0.3041 AP50 0.7746 | AP-10K val AP50:95 0.1851 | 8.0 img/s peak 8725 MB skipped 0
+[21:50:18] [train] V5_r1280 ep2 step 1600/9000 loss 3.795 gn 19.00 scale 4096.0 | 7.3 img/s, data wait 5%
+[21:51:57] [train] V5_r1280 ep2 step 1700/9000 loss 3.607 gn 22.11 scale 4096.0 | 7.6 img/s, data wait 3%
+[21:53:30] [train] V5_r1280 ep2 step 1800/9000 loss 5.803 gn 42.94 scale 4096.0 | 7.9 img/s, data wait 2%
+[21:55:12] [train] V5_r1280 ep2 step 1900/9000 loss 3.191 gn 38.51 scale 4096.0 | 7.9 img/s, data wait 1%
+[21:56:50] [train] V5_r1280 ep2 step 2000/9000 loss 3.831 gn 15.12 scale 4096.0 | 8.0 img/s, data wait 1%
+[21:58:34] [train] V5_r1280 ep2 step 2100/9000 loss 4.475 gn 32.48 scale 4096.0 | 7.9 img/s, data wait 1%
+[22:00:17] [train] V5_r1280 ep2 step 2200/9000 loss 4.139 gn 15.93 scale 8192.0 | 7.9 img/s, data wait 1%
+[22:01:53] [train] V5_r1280 ep2: loss 3.998 | DA-val AP50:95 0.3805 AP50 0.8078 | AP-10K val AP50:95 0.2337 | 7.9 img/s peak 8722 MB skipped 0
+[22:02:58] [train] V5_r1280 ep3 step 2300/9000 loss 4.879 gn 20.82 scale 8192.0 | 6.3 img/s, data wait 7%
+[22:04:39] [train] V5_r1280 ep3 step 2400/9000 loss 4.077 gn 24.23 scale 4096.0 | 7.3 img/s, data wait 3%
+[22:06:26] [train] V5_r1280 ep3 step 2500/9000 loss 3.601 gn 27.24 scale 4096.0 | 7.4 img/s, data wait 2%
+[22:08:03] [train] V5_r1280 ep3 step 2600/9000 loss 4.815 gn 40.93 scale 4096.0 | 7.6 img/s, data wait 1%
+[22:09:50] [train] V5_r1280 ep3 step 2700/9000 loss 2.830 gn 12.02 scale 4096.0 | 7.6 img/s, data wait 1%
+[22:11:28] [train] V5_r1280 ep3 step 2800/9000 loss 3.310 gn 17.42 scale 4096.0 | 7.7 img/s, data wait 1%
+[22:13:16] [train] V5_r1280 ep3 step 2900/9000 loss 5.662 gn 23.49 scale 4096.0 | 7.6 img/s, data wait 1%
+[22:14:54] [train] V5_r1280 ep3 step 3000/9000 loss 2.303 gn 11.17 scale 4096.0 | 7.7 img/s, data wait 1%
+[22:15:51] [train] V5_r1280 ep3: loss 3.689 | DA-val AP50:95 0.4777 AP50 0.8965 | AP-10K val AP50:95 0.2653 | 7.7 img/s peak 8722 MB skipped 1
+[22:17:41] [train] V5_r1280 ep4 step 3100/9000 loss 3.910 gn 18.71 scale 4096.0 | 7.4 img/s, data wait 6%
+[22:19:20] [train] V5_r1280 ep4 step 3200/9000 loss 3.243 gn 16.78 scale 4096.0 | 7.7 img/s, data wait 3%
+[22:21:00] [train] V5_r1280 ep4 step 3300/9000 loss 3.048 gn 30.63 scale 4096.0 | 7.8 img/s, data wait 2%
+[22:22:40] [train] V5_r1280 ep4 step 3400/9000 loss 2.874 gn 17.33 scale 4096.0 | 7.9 img/s, data wait 2%
+[22:24:13] [train] V5_r1280 ep4 step 3500/9000 loss 6.270 gn 36.41 scale 4096.0 | 8.0 img/s, data wait 1%
+[22:25:53] [train] V5_r1280 ep4 step 3600/9000 loss 2.589 gn 18.75 scale 4096.0 | 8.0 img/s, data wait 1%
+[22:27:29] [train] V5_r1280 ep4 step 3700/9000 loss 2.604 gn 19.62 scale 4096.0 | 8.1 img/s, data wait 1%
+[22:29:06] [train] V5_r1280 ep4: loss 3.357 | DA-val AP50:95 0.5080 AP50 0.8912 | AP-10K val AP50:95 0.2765 | 8.1 img/s peak 8722 MB skipped 0
+[22:30:09] [train] V5_r1280 ep5 step 3800/9000 loss 2.588 gn 15.00 scale 4096.0 | 6.6 img/s, data wait 7%
+[22:31:50] [train] V5_r1280 ep5 step 3900/9000 loss 2.202 gn 11.44 scale 4096.0 | 7.4 img/s, data wait 3%
+[22:33:33] [train] V5_r1280 ep5 step 4000/9000 loss 2.447 gn 10.12 scale 4096.0 | 7.6 img/s, data wait 2%
+[22:35:16] [train] V5_r1280 ep5 step 4100/9000 loss 2.935 gn 25.26 scale 4096.0 | 7.6 img/s, data wait 1%
+[22:36:56] [train] V5_r1280 ep5 step 4200/9000 loss 3.342 gn 15.80 scale 4096.0 | 7.7 img/s, data wait 1%
+[22:38:36] [train] V5_r1280 ep5 step 4300/9000 loss 2.903 gn 17.70 scale 4096.0 | 7.8 img/s, data wait 1%
+[22:40:05] [train] V5_r1280 ep5 step 4400/9000 loss 4.567 gn 27.69 scale 4096.0 | 7.9 img/s, data wait 1%
+[22:41:34] [train] V5_r1280 ep5 step 4500/9000 loss 3.422 gn 29.82 scale 4096.0 | 8.1 img/s, data wait 1%
+[22:42:31] [train] V5_r1280 ep5: loss 3.161 | DA-val AP50:95 0.5351 AP50 0.9367 | AP-10K val AP50:95 0.3673 | 8.0 img/s peak 8722 MB skipped 1
+[22:44:20] [train] V5_r1280 ep6 step 4600/9000 loss 3.738 gn 74.36 scale 4096.0 | 7.5 img/s, data wait 6%
+[22:45:51] [train] V5_r1280 ep6 step 4700/9000 loss 2.043 gn 18.66 scale 4096.0 | 8.1 img/s, data wait 3%
+[22:47:21] [train] V5_r1280 ep6 step 4800/9000 loss 2.673 gn 44.15 scale 4096.0 | 8.3 img/s, data wait 2%
+[22:48:58] [train] V5_r1280 ep6 step 4900/9000 loss 2.907 gn 13.65 scale 4096.0 | 8.3 img/s, data wait 2%
+[22:50:35] [train] V5_r1280 ep6 step 5000/9000 loss 2.469 gn 14.92 scale 4096.0 | 8.3 img/s, data wait 1%
+[22:52:08] [train] V5_r1280 ep6 step 5100/9000 loss 3.762 gn 32.54 scale 4096.0 | 8.4 img/s, data wait 1%
+[22:53:43] [train] V5_r1280 ep6 step 5200/9000 loss 2.176 gn 15.53 scale 4096.0 | 8.4 img/s, data wait 1%
+[22:55:21] [train] V5_r1280 ep6: loss 2.888 | DA-val AP50:95 0.5359 AP50 0.9428 | AP-10K val AP50:95 0.3706 | 8.4 img/s peak 8722 MB skipped 0
+[22:56:26] [train] V5_r1280 ep7 step 5300/9000 loss 3.614 gn 26.19 scale 4096.0 | 6.4 img/s, data wait 15%
+[22:58:04] [train] V5_r1280 ep7 step 5400/9000 loss 3.365 gn 18.67 scale 4096.0 | 7.5 img/s, data wait 6%
+[22:59:40] [train] V5_r1280 ep7 step 5500/9000 loss 2.196 gn 20.17 scale 4096.0 | 7.8 img/s, data wait 4%
+[23:01:20] [train] V5_r1280 ep7 step 5600/9000 loss 2.841 gn 32.56 scale 4096.0 | 7.8 img/s, data wait 3%
+[23:02:53] [train] V5_r1280 ep7 step 5700/9000 loss 2.443 gn 37.29 scale 4096.0 | 8.0 img/s, data wait 2%
+[23:04:30] [train] V5_r1280 ep7 step 5800/9000 loss 2.375 gn 15.58 scale 4096.0 | 8.1 img/s, data wait 2%
+[23:06:06] [train] V5_r1280 ep7 step 5900/9000 loss 2.321 gn 19.03 scale 4096.0 | 8.1 img/s, data wait 1%
+[23:07:41] [train] V5_r1280 ep7 step 6000/9000 loss 3.368 gn 18.07 scale 4096.0 | 8.1 img/s, data wait 1%
+[23:08:44] [train] V5_r1280 ep7: loss 2.703 | DA-val AP50:95 0.5605 AP50 0.9280 | AP-10K val AP50:95 0.4156 | 8.1 img/s peak 8722 MB skipped 0
+[23:10:32] [train] V5_r1280 ep8 step 6100/9000 loss 2.340 gn 18.70 scale 4096.0 | 7.6 img/s, data wait 4%
+[23:12:09] [train] V5_r1280 ep8 step 6200/9000 loss 2.326 gn 10.70 scale 4096.0 | 7.9 img/s, data wait 2%
+[23:13:41] [train] V5_r1280 ep8 step 6300/9000 loss 2.552 gn 9.23 scale 4096.0 | 8.2 img/s, data wait 1%
+[23:15:19] [train] V5_r1280 ep8 step 6400/9000 loss 3.146 gn 12.80 scale 8192.0 | 8.1 img/s, data wait 1%
+[23:16:59] [train] V5_r1280 ep8 step 6500/9000 loss 4.139 gn 22.30 scale 4096.0 | 8.1 img/s, data wait 1%
+[23:18:36] [train] V5_r1280 ep8 step 6600/9000 loss 2.104 gn 10.18 scale 4096.0 | 8.1 img/s, data wait 1%
+[23:20:19] [train] V5_r1280 ep8 step 6700/9000 loss 2.150 gn 19.04 scale 4096.0 | 8.1 img/s, data wait 1%
+[23:21:52] [train] V5_r1280 ep8: loss 2.491 | DA-val AP50:95 0.5604 AP50 0.9399 | AP-10K val AP50:95 0.4185 | 8.1 img/s peak 8722 MB skipped 1
+[23:22:55] [train] V5_r1280 ep9 step 6800/9000 loss 1.959 gn 9.49 scale 4096.0 | 6.5 img/s, data wait 9%
+[23:24:36] [train] V5_r1280 ep9 step 6900/9000 loss 1.831 gn 6.57 scale 4096.0 | 7.4 img/s, data wait 3%
+[23:26:15] [train] V5_r1280 ep9 step 7000/9000 loss 2.387 gn 10.20 scale 4096.0 | 7.6 img/s, data wait 2%
+[23:27:53] [train] V5_r1280 ep9 step 7100/9000 loss 1.869 gn 29.78 scale 4096.0 | 7.8 img/s, data wait 2%
+[23:29:25] [train] V5_r1280 ep9 step 7200/9000 loss 2.055 gn 28.72 scale 4096.0 | 8.0 img/s, data wait 1%
+[23:31:01] [train] V5_r1280 ep9 step 7300/9000 loss 4.002 gn 19.85 scale 4096.0 | 8.0 img/s, data wait 1%
+[23:32:43] [train] V5_r1280 ep9 step 7400/9000 loss 1.714 gn 14.33 scale 4096.0 | 8.0 img/s, data wait 1%
+[23:34:18] [train] V5_r1280 ep9 step 7500/9000 loss 2.933 gn 105.38 scale 4096.0 | 8.1 img/s, data wait 1%
+[23:35:15] [train] V5_r1280 ep9: loss 2.370 | DA-val AP50:95 0.5815 AP50 0.9531 | AP-10K val AP50:95 0.4460 | 8.0 img/s peak 8722 MB skipped 0
+[23:37:07] [train] V5_r1280 ep10 step 7600/9000 loss 3.313 gn 37.13 scale 4096.0 | 7.3 img/s, data wait 5%
+[23:38:45] [train] V5_r1280 ep10 step 7700/9000 loss 2.054 gn 72.34 scale 4096.0 | 7.7 img/s, data wait 3%
+[23:40:16] [train] V5_r1280 ep10 step 7800/9000 loss 2.144 gn 13.17 scale 4096.0 | 8.1 img/s, data wait 2%
+[23:41:55] [train] V5_r1280 ep10 step 7900/9000 loss 2.270 gn 27.31 scale 4096.0 | 8.1 img/s, data wait 1%
+[23:43:36] [train] V5_r1280 ep10 step 8000/9000 loss 2.384 gn 103.01 scale 4096.0 | 8.0 img/s, data wait 1%
+[23:45:14] [train] V5_r1280 ep10 step 8100/9000 loss 2.219 gn 8.60 scale 4096.0 | 8.0 img/s, data wait 1%
+[23:46:46] [train] V5_r1280 ep10 step 8200/9000 loss 2.845 gn 17.02 scale 4096.0 | 8.1 img/s, data wait 1%
+[23:48:25] [train] V5_r1280 ep10: loss 2.238 | DA-val AP50:95 0.5926 AP50 0.9587 | AP-10K val AP50:95 0.4609 | 8.2 img/s peak 8722 MB skipped 0
+[23:49:27] [train] V5_r1280 ep11 step 8300/9000 loss 1.978 gn 7.42 scale 4096.0 | 6.8 img/s, data wait 7%
+[23:51:05] [train] V5_r1280 ep11 step 8400/9000 loss 1.529 gn 11.44 scale 4096.0 | 7.6 img/s, data wait 3%
+[23:52:41] [train] V5_r1280 ep11 step 8500/9000 loss 2.079 gn 24.80 scale 8192.0 | 7.9 img/s, data wait 2%
+[23:54:25] [train] V5_r1280 ep11 step 8600/9000 loss 1.463 gn 11.41 scale 8192.0 | 7.8 img/s, data wait 1%
+[23:56:01] [train] V5_r1280 ep11 step 8700/9000 loss 1.937 gn 8.01 scale 8192.0 | 7.9 img/s, data wait 1%
+[23:57:35] [train] V5_r1280 ep11 step 8800/9000 loss 3.424 gn 16.03 scale 8192.0 | 8.0 img/s, data wait 1%
+[23:59:05] [train] V5_r1280 ep11 step 8900/9000 loss 2.351 gn 24.51 scale 8192.0 | 8.2 img/s, data wait 1%
+[00:00:35] [train] V5_r1280 ep11 step 9000/9000 loss 1.584 gn 7.27 scale 4096.0 | 8.3 img/s, data wait 1%
+[00:01:21] [train] V5_r1280 ep11: loss 2.221 | DA-val AP50:95 0.5958 AP50 0.9574 | AP-10K val AP50:95 0.4625 | 8.2 img/s peak 8722 MB skipped 1
+[00:02:20] [train] V5_r1280 DONE best ep11 DA-val AP50:95 0.5958 thr 0.450/0.375 tau 0.728
+[00:04:23] [eval] V5_r1280 wb_test: AP50:95 0.3132 AP50 0.6336 R 0.4582 P 0.7878
+[00:05:52] [eval] V5_r1280 ap_test: AP50:95 0.4640 AP50 0.8518 R 0.7475 P 0.9167
+[00:06:05] [V0] wb_val 0/693 (7s)
+[00:09:51] [V0] wb_val 500/693 (233s)
+[00:11:24] [V0] wb_test 0/2766 (0s)
+[00:16:46] [V0] wb_test 500/2766 (323s)
+[00:20:55] [V0] wb_test 1000/2766 (571s)
+[00:24:38] [V0] wb_test 1500/2766 (794s)
+[00:28:13] [V0] wb_test 2000/2766 (1009s)
+[00:32:25] [V0] wb_test 2500/2766 (1262s)
+[00:34:43] [V0] ap_val 0/995 (6s)
+[00:41:41] [V0] ap_val 500/995 (424s)
+[00:45:00] [V0] ap_test 0/1997 (0s)
+[00:48:48] [V0] ap_test 500/1997 (228s)
+[00:52:07] [V0] ap_test 1000/1997 (428s)
+[00:55:34] [V0] ap_test 1500/1997 (634s)
+[00:58:53] [V0] V0a_zero_shot wb_test: AP50:95 0.6955 AP50 0.8996 R@val-thr 0.8927 R@0.2 0.7264
+[00:59:03] [V0] V0a_zero_shot ap_test: AP50:95 0.3950 AP50 0.6334 R@val-thr 0.6708 R@0.2 0.5672
+[00:59:17] [V0] V0b_domain_adapted wb_test: AP50:95 0.6955 AP50 0.8996 R@val-thr 0.8927 R@0.2 0.7264
+[00:59:23] [V0] V0b_domain_adapted ap_test: AP50:95 0.3950 AP50 0.6334 R@val-thr 0.6708 R@0.2 0.5672
+[01:00:05] [bench] V5: model 43.3 ms (p99 92.5), end-to-end 130.6 ms = 7.66 FPS, 221 GFLOPs
+[01:00:36] [bench] V5_r1280: model 41.5 ms (p99 47.6), end-to-end 137.2 ms = 7.29 FPS, 492 GFLOPs
+[01:01:39] [bench] V0: 435.7 ms = 2.30 FPS (OWLv2 326.1 ms)
+[01:01:39] process start pid=4675 argv=[] cwd=/workspace/rhinovit_v3
+[01:06:14] UNCAUGHT EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/rhinovit_v3/rhinovit_v3.py", line 1582, in <module>
+    main()
+  File "/workspace/rhinovit_v3/rhinovit_v3.py", line 1560, in main
+    return mode_all(a)
+           ^^^^^^^^^^^
+  File "/workspace/rhinovit_v3/rhinovit_v3.py", line 1550, in mode_all
+    figures(); report(); log("[all] finished")
+    ^^^^^^^^^
+  File "/workspace/rhinovit_v3/rhinovit_v3.py", line 1420, in figures
+    made += case_figures(); return made
+            ^^^^^^^^^^^^^^
+  File "/workspace/rhinovit_v3/rhinovit_v3.py", line 1457, in case_figures
+    it = manifest("wb_test"); pv = load_preds(f); p0 = load_preds(RES / "V0" / "pred_V0a_zero_shot_wb_test.npz"); thr = done[best]["thresholds"]["wb"]
+                                   ^^^^^^^^^^^^^
+  File "/workspace/rhinovit_v3/rhinovit_v3.py", line 831, in load_preds
+    out.append({"boxes": z["boxes"][o:o + n], "scores": z["scores"][o:o + n], "probs": z["probs"][o:o + n]}); o += n
+                                                                                       ~^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 254, in __getitem__
+    return format.read_array(bytes,
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/format.py", line 851, in read_array
+    data = _read_bytes(fp, read_size, "array data")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/format.py", line 986, in _read_bytes
+    r = fp.read(size - len(data))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/zipfile/__init__.py", line 1005, in read
+    data = self._read1(n)
+           ^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/zipfile/__init__.py", line 1073, in _read1
+    data += self._read2(n - len(data))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/zipfile/__init__.py", line 1105, in _read2
+    data = self._fileobj.read(n)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/zipfile/__init__.py", line 824, in read
+    data = self._file.read(n)
+           ^^^^^^^^^^^^^^^^^^
+OSError: [Errno 12] Cannot allocate memory
+[13:31:59] process start pid=1 argv=[] cwd=/workspace/rhinovit_v3
+[13:32:00] === rhinovit_v3.py (no arguments -> --mode all) | NVIDIA GeForce RTX 5080 Laptop GPU | torch 2.11.0+cu128
+[13:32:00] [setup] pycocotools missing in this container -> pip install 'pycocotools>=2.0.8,<3' (declared in the project requirements.txt)
+[13:32:01] [audit] done earlier -> skipped
+[13:32:01] [smoke] passed earlier -> skipped
+[13:32:01] [train] V5: finished earlier -> skipped
+[13:32:01] [train] V5_r1280: finished earlier -> skipped
+[13:32:01] [V0] done earlier -> skipped
+[13:32:01] [bench] done earlier -> skipped
+[13:32:11] [report] rhinovit_v3/reports/RHINOVIT_V3_TECHNICAL_REPORT.md
+[13:32:11] [all] finished

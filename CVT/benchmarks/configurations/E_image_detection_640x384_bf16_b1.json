@@ -1,0 +1,27 @@
+{
+  "status": "ok",
+  "trial_ms": [
+    121.9750459995339,
+    120.5010969997602,
+    107.01169200001459
+  ],
+  "warmup_per_repeat": 50,
+  "repeats": 1,
+  "measurements_per_repeat": 300,
+  "allocated_mib": 181.46630859375,
+  "reserved_mib": 234.0,
+  "process_rss_mib": 2989.1328125,
+  "model": "E",
+  "mode": "image_detection",
+  "height": 384,
+  "width": 640,
+  "precision": "bf16",
+  "batch": 1,
+  "params": 10296094,
+  "encoder_params": 162986,
+  "trainable_params": 10296094,
+  "start_unix": 1796477128.0731828,
+  "spatial_tokens": 61440,
+  "end_unix": 1796477166.9199858,
+  "checkpoint_sha256": "55701eb53656731158cf8b2976393db9807eb6c7fcc3555a32817286556124f6"
+}

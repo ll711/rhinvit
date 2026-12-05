@@ -1,0 +1,141 @@
+{
+ "R_col_with_longest_corner_extent": {
+  "0": 3000
+ },
+ "dims_index_matching_cols(0,1,2)": {
+  "(2, 1, 0)": 3000
+ },
+ "yaw_step_deg_with_col": {
+  "col": 0,
+  "n_steps": 45754,
+  "q50_q90_q99": [
+   1.15,
+   35.07,
+   179.64
+  ],
+  "n_gt_90": 4316,
+  "n_gt_150": 4053,
+  "n_30_150": 563
+ },
+ "homography_by_camera_translation_tercile": [
+  {
+   "pt": "centroid",
+   "tr_bin": "low",
+   "n": 984.0,
+   "cam_px_med": 1.861,
+   "rot_resid_frac_med": 0.412,
+   "plane_resid_frac_med": 0.022,
+   "plane_resid_px_med": 0.05,
+   "rot_resid_px_med": 0.927
+  },
+  {
+   "pt": "centroid",
+   "tr_bin": "mid",
+   "n": 983.0,
+   "cam_px_med": 33.799,
+   "rot_resid_frac_med": 0.203,
+   "plane_resid_frac_med": 0.011,
+   "plane_resid_px_med": 0.242,
+   "rot_resid_px_med": 4.349
+  },
+  {
+   "pt": "centroid",
+   "tr_bin": "high",
+   "n": 984.0,
+   "cam_px_med": 86.742,
+   "rot_resid_frac_med": 3.302,
+   "plane_resid_frac_med": 0.131,
+   "plane_resid_px_med": 11.139,
+   "rot_resid_px_med": 278.749
+  },
+  {
+   "pt": "ground_contact",
+   "tr_bin": "low",
+   "n": 984.0,
+   "cam_px_med": 1.863,
+   "rot_resid_frac_med": 0.406,
+   "plane_resid_frac_med": 0.0,
+   "plane_resid_px_med": 0.0,
+   "rot_resid_px_med": 0.922
+  },
+  {
+   "pt": "ground_contact",
+   "tr_bin": "mid",
+   "n": 983.0,
+   "cam_px_med": 33.83,
+   "rot_resid_frac_med": 0.203,
+   "plane_resid_frac_med": 0.0,
+   "plane_resid_px_med": 0.0,
+   "rot_resid_px_med": 4.357
+  },
+  {
+   "pt": "ground_contact",
+   "tr_bin": "high",
+   "n": 984.0,
+   "cam_px_med": 87.066,
+   "rot_resid_frac_med": 3.274,
+   "plane_resid_frac_med": 0.0,
+   "plane_resid_px_med": 0.0,
+   "rot_resid_px_med": 277.966
+  }
+ ],
+ "move_vs_drone_moving_L16_by_session": [
+  {
+   "session": 0,
+   "count": 6,
+   "median": 65.9
+  },
+  {
+   "session": 1,
+   "count": 9,
+   "median": 86.2
+  },
+  {
+   "session": 2,
+   "count": 68,
+   "median": 156.2
+  },
+  {
+   "session": 3,
+   "count": 483,
+   "median": 144.1
+  },
+  {
+   "session": 4,
+   "count": 27,
+   "median": 161.9
+  },
+  {
+   "session": 5,
+   "count": 72,
+   "median": 90.6
+  },
+  {
+   "session": 6,
+   "count": 24,
+   "median": 113.5
+  },
+  {
+   "session": 7,
+   "count": 18,
+   "median": 67.9
+  },
+  {
+   "session": 9,
+   "count": 99,
+   "median": 96.3
+  },
+  {
+   "session": 10,
+   "count": 37,
+   "median": 123.0
+  },
+  {
+   "session": 11,
+   "count": 13,
+   "median": 101.7
+  }
+ ],
+ "move_vs_drone_frac_away_gt120": 0.6810747663551402,
+ "move_vs_drone_frac_toward_lt60": 0.09462616822429906
+}

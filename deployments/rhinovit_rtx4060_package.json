@@ -1,0 +1,128 @@
+{
+ "created": "2026-11-24T20:49:08",
+ "reference_gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+ "deployment_source_run": "P0_E_fp32_s123",
+ "n_files": 1907,
+ "bytes": 2778911809,
+ "n_wildbox_frames": 1734,
+ "hf_snapshots": {
+  "hf_cache/hub/models--depth-anything--Depth-Anything-V2-Small-hf/refs/main": "5426e4f0f36572d16453bbda7a8389317b1bef99",
+  "hf_cache/hub/models--google--owlv2-base-patch16-ensemble/refs/main": "cfd3195ba4ea9592eec887ded089f4c08eff231d"
+ },
+ "zip": "deployments/rhinovit_rtx4060_package.zip",
+ "zip_bytes": 2492400308,
+ "zip_sha256": "72cc986bc0746f96bddf60d729fb2802da91693b5e08849c0786f16720772733",
+ "build_s": 218.83722829818726,
+ "selftest": {
+  "zip_crc_ok": true,
+  "exit_code": 0,
+  "seconds": 448.60773253440857,
+  "stdout_tail": " 2041.2727272727273 MHz\n[20:51:35] [bench] E fp32_tf32    bs= 1 median    2.25 ms  p95    2.72      444 img/s  cv 0.00  peak 202 MB  89.68181818181819 W  2479.5454545454545 MHz\n[20:51:39] [bench] E fp32_tf32    bs=64 median   38.81 ms  p95   40.51     1649 img/s  cv 0.00  peak 480 MB  112.31454545454544 W  1986.3636363636363 MHz\n[20:52:09] [bench] D round 1/1 done\n[20:52:12] [bench] D fp32         bs= 1 median    3.18 ms  p95    3.39      314 img/s  cv 0.00  peak 200 MB  107.91636363636363 W  2568.181818181818 MHz\n[20:52:16] [bench] D fp32         bs=64 median   68.92 ms  p95   73.49      929 img/s  cv 0.00  peak 436 MB  114.48916666666666 W  1744.1666666666667 MHz\n[20:52:19] [bench] D amp_fp16     bs= 1 median    3.64 ms  p95    4.93      275 img/s  cv 0.00  peak 200 MB  80.23636363636363 W  2560.6363636363635 MHz\n[20:52:22] [bench] D amp_fp16     bs=64 median   21.47 ms  p95   23.95     2980 img/s  cv 0.00  peak 469 MB  106.37090909090908 W  1961.3636363636363 MHz\n[20:52:25] [bench] D amp_bf16     bs= 1 median    3.45 ms  p95    5.29      290 img/s  cv 0.00  peak 200 MB  74.02454545454547 W  2513.6363636363635 MHz\n[20:52:28] [bench] D amp_bf16     bs=64 median   21.53 ms  p95   22.77     2972 img/s  cv 0.00  peak 469 MB  107.63545454545452 W  2084.090909090909 MHz\n[20:52:31] [bench] D fp16_deploy  bs= 1 median    2.45 ms  p95    3.08      408 img/s  cv 0.00  peak 199 MB  82.72272727272728 W  2536.909090909091 MHz\n[20:52:35] [bench] D fp16_deploy  bs=64 median   19.81 ms  p95   22.95     3231 img/s  cv 0.00  peak 357 MB  107.01818181818182 W  2137.909090909091 MHz\n[20:52:38] [bench] D fp32_tf32    bs= 1 median    2.28 ms  p95    2.61      438 img/s  cv 0.00  peak 201 MB  95.68454545454546 W  2542.909090909091 MHz\n[20:52:41] [bench] D fp32_tf32    bs=64 median   39.22 ms  p95   41.26     1632 img/s  cv 0.00  peak 479 MB  114.32636363636362 W  2111.909090909091 MHz\n[20:52:59] [pipeline] accuracy pass 0/192 frames (7s)\n[20:54:37] [pipeline] accuracy pass 100/192 frames (105s)\n[20:56:22] [pipeline] C0_all_fp32: 2.33 FPS (excl. decode), OWL share 66%, peak 4579 MB\n[20:56:34] [pipeline] C1_rhinovit_amp_fp16: 2.35 FPS (excl. decode), OWL share 66%, peak 4580 MB\n[20:56:45] [pipeline] C2_detector_amp_fp16: 2.55 FPS (excl. decode), OWL share 64%, peak 4580 MB\n[20:56:55] [pipeline] C3_depth_amp_fp16: 2.84 FPS (excl. decode), OWL share 82%, peak 2646 MB\n[20:57:04] [pipeline] C4_full_mixed_fp16: 3.17 FPS (excl. decode), OWL share 79%, peak 2345 MB\n[20:57:13] [pipeline] C5_round2_reference: 3.19 FPS (excl. decode), OWL share 80%, peak 2320 MB\n[20:57:22] [pipeline] C6_fp16_deployment: 3.19 FPS (excl. decode), OWL share 81%, peak 2274 MB\n[20:57:24] [infer] frame 0: 5 detections, 330 ms\n[20:57:27] [infer] 12 frames, 61 detections, 3.22 FPS (median, excl. render), peak 2320 MB -> results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/demo_video\n[20:57:27] [hw] report -> results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/report.md\n[20:57:27] [hw] finished\n",
+  "stderr_tail": "es/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n/opt/venv/lib/python3.12/site-packages/transformers/models/owlv2/processing_owlv2.py:201: FutureWarning: `post_process_object_detection` method is deprecated for OwlVitProcessor and will be removed in v5. Use `post_process_grounded_object_detection` instead.\n  warnings.warn(\n",
+  "hw_summary": {
+   "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+   "reference_gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+   "quick": true,
+   "started": "2026-11-24T20:50:05",
+   "package_integrity": {
+    "package": true,
+    "n_files": 1907,
+    "missing": [],
+    "sha256_mismatch": [],
+    "pass": true
+   },
+   "deploy_selftest": {
+    "pass": true,
+    "output": "fp32: max|dp| vs export-time reference = 0.00e+00, top-1 identical = True -> PASS\nSELFTEST PASS\n"
+   },
+   "parity_pass": true,
+   "demo_video": {
+    "input": "/tmp/rhinovit_package_selftest/datasets/wildbox/rhin2/DJI_20250218175311_0031_D/seg1",
+    "frames": 12,
+    "warmup_frames_excluded_from_timing": 3,
+    "stride": 1,
+    "profile": "deploy",
+    "profile_note": "OWLv2 FP16 AMP + Depth Anything V2 FP16 weights (the setting the training depth cache was built with) + RhinoViT FP32 deployment weights (the FP16 weights did not pass the pre-registered gate)",
+    "precisions": {
+     "owlv2": "amp_fp16",
+     "depth": "fp16_weights",
+     "rhinovit": "fp32"
+    },
+    "weights": "deployments/rhinovit_amp/rhinovit_fp32.pth",
+    "weights_sha256": "92d7262682ec6b20c18486fd1a22f33957eb9d81c070f4df498fad57e978402b",
+    "unknown_threshold": 0.6256768107414246,
+    "detector_threshold": 0.2,
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "stage_ms": {
+     "owl_preprocess_cpu": {
+      "mean_ms": 147.74062466667854,
+      "median_ms": 147.26799900006426,
+      "p95_ms": 152.86679860003005,
+      "n": 9
+     },
+     "owl_forward_gpu": {
+      "mean_ms": 100.90690788890949,
+      "median_ms": 102.03690799994547,
+      "p95_ms": 103.85592640002415,
+      "n": 9
+     },
+     "owl_postprocess": {
+      "mean_ms": 1.4173583333053505,
+      "median_ms": 0.9690629999568046,
+      "p95_ms": 3.571977599972341,
+      "n": 9
+     },
+     "owl_total": {
+      "mean_ms": 250.1319573333376,
+      "median_ms": 249.93054900005518,
+      "p95_ms": 255.6181587999845,
+      "n": 9
+     },
+     "depth": {
+      "mean_ms": 27.51854511108023,
+      "median_ms": 27.573537999955988,
+      "p95_ms": 29.625780199921792,
+      "n": 9
+     },
+     "crop_preparation": {
+      "mean_ms": 25.1215993333618,
+      "median_ms": 24.384056000030796,
+      "p95_ms": 28.76637920003304,
+      "n": 9
+     },
+     "rhinovit": {
+      "mean_ms": 9.345227000014548,
+      "median_ms": 8.331008999903133,
+      "p95_ms": 13.074576799976965,
+      "n": 9
+     },
+     "total": {
+      "mean_ms": 312.11732877779417,
+      "median_ms": 310.6176310000137,
+      "p95_ms": 319.06279639999866,
+      "n": 9
+     }
+    },
+    "fps_median": 3.2193922694618577,
+    "fps_mean": 3.203923357654808,
+    "render_ms_median": 10.32739500004709,
+    "gpu_peak_alloc_MB": 2320.19580078125,
+    "gpu_peak_reserved_MB": 2354.0,
+    "detections": 61,
+    "labels": {
+     "Rhinoceros": 56,
+     "Unknown": 5
+    },
+    "outputs": {
+     "video": "results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/demo_video/annotated.mp4",
+     "json": "results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/demo_video/predictions.json",
+     "csv": "results/mixed_precision/hw_quicktest/rtx_5080_laptop_gpu/demo_video/predictions.csv"
+    },
+    "behaviour": "not predicted - no human-reviewed behaviour labels exist",
+    "keypoints": "drone keypoints have no ground truth (visual only)"
+   },
+   "finished": "2026-11-24T20:57:27"
+  },
+  "pass": true
+ }
+}

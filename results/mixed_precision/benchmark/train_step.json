@@ -1,0 +1,91 @@
+{
+ "protocol": "GPU-only training-step cost (forward + backward + unscale/clip + AdamW step) on a fixed GPU-resident batch,\n    i.e. without the data-loader; unfrozen-stage parameter set (last 4 blocks + heads), as in the Round-2 protocol. Three rounds (precision order shuffled per round, model rebuilt each time); no sampling thread while timing; power / energy from a separate 3 s pass; memory peak from round 1.",
+ "batch_size": 64,
+ "iterations_per_round": 60,
+ "warmup": 15,
+ "rounds": 3,
+ "models": {
+  "E": {
+   "amp_fp16": {
+    "step_ms_mean": 86.62774848937988,
+    "step_ms_median": 64.47476577758789,
+    "step_ms_p95": 186.0741592407224,
+    "samples_per_s": 992.6364094252681,
+    "steps_timed": 180,
+    "gpu_peak_alloc_MB": 2383.21533203125,
+    "gpu_peak_reserved_MB": 2620.0,
+    "gpu_power_mean_W": 74.30333333333333,
+    "sm_clock_MHz_mean": 535.0,
+    "energy_per_sample_mJ": 162.30642570524176,
+    "energy_source": "mean_power_x_time"
+   },
+   "fp32": {
+    "step_ms_mean": 177.14139845106337,
+    "step_ms_median": 176.46578979492188,
+    "step_ms_p95": 185.81903305053712,
+    "samples_per_s": 362.67652826293994,
+    "steps_timed": 180,
+    "gpu_peak_alloc_MB": 3586.32763671875,
+    "gpu_peak_reserved_MB": 3790.0,
+    "gpu_power_mean_W": 114.20454545454545,
+    "sm_clock_MHz_mean": 1833.090909090909,
+    "energy_per_sample_mJ": 312.610212445326,
+    "energy_source": "mean_power_x_time"
+   },
+   "amp_bf16": {
+    "step_ms_mean": 75.90141514672173,
+    "step_ms_median": 64.82654190063477,
+    "step_ms_p95": 128.06420974731444,
+    "samples_per_s": 987.2499461424045,
+    "steps_timed": 180,
+    "gpu_peak_alloc_MB": 2384.9404296875,
+    "gpu_peak_reserved_MB": 2684.0,
+    "gpu_power_mean_W": 114.01636363636364,
+    "sm_clock_MHz_mean": 2046.6363636363637,
+    "energy_per_sample_mJ": 106.19713357433835,
+    "energy_source": "mean_power_x_time"
+   }
+  },
+  "D": {
+   "amp_fp16": {
+    "step_ms_mean": 66.53721463945178,
+    "step_ms_median": 64.16619110107422,
+    "step_ms_p95": 87.77977218627929,
+    "samples_per_s": 997.4099896187942,
+    "steps_timed": 180,
+    "gpu_peak_alloc_MB": 2385.30712890625,
+    "gpu_peak_reserved_MB": 2678.0,
+    "gpu_power_mean_W": 112.79454545454546,
+    "sm_clock_MHz_mean": 1793.5454545454545,
+    "energy_per_sample_mJ": 109.20775577201289,
+    "energy_source": "mean_power_x_time"
+   },
+   "amp_bf16": {
+    "step_ms_mean": 60.68033657073975,
+    "step_ms_median": 60.4476318359375,
+    "step_ms_p95": 66.23547554016113,
+    "samples_per_s": 1058.7676978595964,
+    "steps_timed": 180,
+    "gpu_peak_alloc_MB": 2382.3525390625,
+    "gpu_peak_reserved_MB": 2684.0,
+    "gpu_power_mean_W": 113.41999999999999,
+    "sm_clock_MHz_mean": 1976.8181818181818,
+    "energy_per_sample_mJ": 106.12319164311779,
+    "energy_source": "mean_power_x_time"
+   },
+   "fp32": {
+    "step_ms_mean": 178.15879508124456,
+    "step_ms_median": 177.29476928710938,
+    "step_ms_p95": 186.04341964721678,
+    "samples_per_s": 360.9807568341683,
+    "steps_timed": 180,
+    "gpu_peak_alloc_MB": 3514.6748046875,
+    "gpu_peak_reserved_MB": 3732.0,
+    "gpu_power_mean_W": 114.67000000000002,
+    "sm_clock_MHz_mean": 1817.2727272727273,
+    "energy_per_sample_mJ": 315.1656054991705,
+    "energy_source": "mean_power_x_time"
+   }
+  }
+ }
+}

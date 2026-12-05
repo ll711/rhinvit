@@ -1,0 +1,1 @@
+selected K=4 (validation, model A seed 42)

@@ -1,0 +1,51 @@
+{
+ "created": "2026-11-24T14:52:49",
+ "cache": {
+  "close_train": {
+   "path": "cache/crossview/close_train.pkl",
+   "bytes": 373281871,
+   "sha256": "9c4a3094349e863bf3e76e56e6b31349107765cb5497b5090dc6c043ba6f5034",
+   "n": 11831
+  },
+  "close_val": {
+   "path": "cache/crossview/close_val.pkl",
+   "bytes": 49943198,
+   "sha256": "390ace961d4b7265587e7efb678506d6daef76e91e9a7911af9406f1614fe33f",
+   "n": 1527
+  },
+  "close_test": {
+   "path": "cache/crossview/close_test.pkl",
+   "bytes": 100120195,
+   "sha256": "af992312617af8d604a81975b48483338124fa1fc797b3668c359f624afceb9a",
+   "n": 3055
+  },
+  "drone_test": {
+   "path": "cache/crossview/drone_test.pkl",
+   "bytes": 325602257,
+   "sha256": "8673b3975c6d07c49e4f0ecb031a7764d40ca7825c19e09ae937778d41a55436",
+   "n": 12278
+  },
+  "da_train": {
+   "path": "cache/crossview/da_train.pkl",
+   "bytes": 184132318,
+   "sha256": "21439a1c5d2c3127873d0bd063578e3a50d03d82b1d7dd990e2f1b11982e7bcf"
+  },
+  "da_val": {
+   "path": "cache/crossview/da_val.pkl",
+   "bytes": 38067583,
+   "sha256": "c8984853084c780ceadf101f0c995d5649de79ace48ba1ed7a728615ed0980c6"
+  },
+  "da_test": {
+   "path": "cache/crossview/da_test.pkl",
+   "bytes": 206160521,
+   "sha256": "e9b9398861af2feae267cfe8dcc447401e930d0110ef7e179e8def3c1fcc0db2"
+  }
+ },
+ "protocol": "close-range train/val/test (AP-10K + NESTLER); WildBox drone_test = zero-shot test only",
+ "note": "identical files to the Round-2 experiments (cache/crossview/*.pkl); hashes below",
+ "manifests_crossview/MANIFEST_SHA256.json": "3588c63afe3f118488e16ff61192c6ef9e565889650d470850290fd1cab86acd",
+ "v1_initialisation_checkpoint": {
+  "path": "checkpoints/baseline/seed2026/best.pth",
+  "sha256": "305eadec59626b7fb227d6b5c4d65bceaf24d6ae1112870a651d70e8ecd253e1"
+ }
+}

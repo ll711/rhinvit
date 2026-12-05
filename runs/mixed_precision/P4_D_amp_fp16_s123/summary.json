@@ -1,0 +1,60 @@
+{
+ "run_id": "P4_D_amp_fp16_s123",
+ "experiment": "P4",
+ "model": "D",
+ "precision": "amp_fp16",
+ "seed": 123,
+ "protocol_identical_to_round2": true,
+ "best_epoch": 9,
+ "best_phase": "unfrozen",
+ "best_val_fine_macroF1": 0.9612503434288793,
+ "val_at_best": {
+  "fine_macroF1": 0.9612503434288793,
+  "fine_acc": 0.9849377865094957,
+  "coarse_balanced_acc": 0.9830953055473817,
+  "coarse_macroF1": 0.9880082062737957,
+  "rhino_recall": 0.9615384615384616,
+  "rhino_precision": 1.0,
+  "unknown_threshold": 0.8062371611595154,
+  "unknown_threshold_source": "close_val, amp_fp16, 5th percentile of correct max-probability",
+  "val_unknown_rate": 0.06024885396201703,
+  "val_cls_loss": 0.1570637822151184,
+  "val_pose_loss": 0.0024601374027179335,
+  "best_val_fine_macroF1": 0.9612503434288793
+ },
+ "unknown_threshold": 0.8062371611595154,
+ "epochs_run": 12,
+ "steps": 1500,
+ "skipped_steps": 4,
+ "skipped_fraction": 0.0026666666666666666,
+ "nonfinite_loss_steps": 0,
+ "nonfinite_loss_not_skipped": 0,
+ "loss_scale_min": 4096.0,
+ "loss_scale_final": 4096.0,
+ "wall_time_s": 239.9126102924347,
+ "train_loop_time_s": 183.80643078999856,
+ "samples_per_s_mean": 554.7434553927834,
+ "samples_per_s_unfrozen_mean": 587.9171658939899,
+ "gpu_peak_alloc_MB_max": 2367.55224609375,
+ "gpu_peak_reserved_MB_max": 2840.0,
+ "cpu_rss_main_MB_max": 8700.125,
+ "cpu_rss_incl_workers_MB_max": 40414.6015625,
+ "gpu_power_mean_W": 79.3146477289646,
+ "gpu_energy_kJ_train_loop": 13.868896852426248,
+ "best_weights_finite": true,
+ "files": {
+  "best.pth": {
+   "bytes": 91581787,
+   "sha256": "db9c17128bbeda22b02444fce683511a3e8ee59ab6bb7be356627d0f71e5577a"
+  },
+  "last.pth": {
+   "bytes": 158151049,
+   "sha256": "a72d4880a319a15d94f58ced768563b6fb2095b9ffeba9bcbbee4ec9c747b109"
+  }
+ },
+ "file_contents": {
+  "best.pth": "FP32 master weights + metadata (no optimizer)",
+  "last.pth": "FP32 master weights + AdamW state + LR scheduler + GradScaler state + RNG states"
+ },
+ "finished": "2026-11-24T15:33:47"
+}

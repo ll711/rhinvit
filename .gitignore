@@ -1,0 +1,14 @@
+# large / generated artefacts - never commit
+datasets/
+depth_cache/
+checkpoints/
+outputs/smoke/
+outputs/hparam_search/
+outputs/alpha_c_search/
+jobs/
+*.pth
+*.npy
+__pycache__/
+.pytest_cache/
+docker-build.log
+.idea/workspace.xml

@@ -1,0 +1,170 @@
+{
+ "created": "2026-11-27T13:32:33",
+ "original_v3_code": {
+  "rhinovit_v3.py": {
+   "path": "rhinovit_v3/rhinovit_v3.py",
+   "sha256": "618c68029ba8715ce74d27b3047d1a83c6af712c81fb844a7bc5768be7a5fb49"
+  },
+  "rhinovit_v1_model.py": {
+   "path": "rhinovit_v3/rhinovit_v1_model.py",
+   "sha256": "c4a0ec6a8cafba9a5c2560b42f6882972c4f0d3b1ec38c3491bab0ccd5f6d78c"
+  }
+ },
+ "manifests": {
+  "ap_test.json": {
+   "sha256_original": "bf4f0da89e0f0b6f6a028b3d0b3d79289f22ae598c3e291c79173fd0f17f92ec",
+   "sha256_copy": "bf4f0da89e0f0b6f6a028b3d0b3d79289f22ae598c3e291c79173fd0f17f92ec",
+   "identical": true
+  },
+  "ap_train.json": {
+   "sha256_original": "27baa7f4c5d28af5918fddf4010f6093c2e9a2d3f7b12da58716b4961447ba91",
+   "sha256_copy": "27baa7f4c5d28af5918fddf4010f6093c2e9a2d3f7b12da58716b4961447ba91",
+   "identical": true
+  },
+  "ap_val.json": {
+   "sha256_original": "74d56ca3ecb0f057d9c81dec9b35c9fe00cf93f21ae4cbe6412a83694814870b",
+   "sha256_copy": "74d56ca3ecb0f057d9c81dec9b35c9fe00cf93f21ae4cbe6412a83694814870b",
+   "identical": true
+  },
+  "index.json": {
+   "sha256_original": "502120f18a4d9b081346c303217433913fcbf6c975f69bba53fbeab22c818e67",
+   "sha256_copy": "502120f18a4d9b081346c303217433913fcbf6c975f69bba53fbeab22c818e67",
+   "identical": true
+  },
+  "wb_test.json": {
+   "sha256_original": "7d4995881b247b7e2f72c2e4df029e9e6816216e28dd3aca59e3f678eb8a5168",
+   "sha256_copy": "7d4995881b247b7e2f72c2e4df029e9e6816216e28dd3aca59e3f678eb8a5168",
+   "identical": true
+  },
+  "wb_train.json": {
+   "sha256_original": "9a5a9faae8300ecb3493f4de60b12d7fedfaff4e049cd988119865f37754c246",
+   "sha256_copy": "9a5a9faae8300ecb3493f4de60b12d7fedfaff4e049cd988119865f37754c246",
+   "identical": true
+  },
+  "wb_val.json": {
+   "sha256_original": "153eff6cdf0a0e32a35c9aed6b4b74acb88c8e5d533d1b790bfb63b4f7dade58",
+   "sha256_copy": "153eff6cdf0a0e32a35c9aed6b4b74acb88c8e5d533d1b790bfb63b4f7dade58",
+   "identical": true
+  }
+ },
+ "checks": {
+  "n_images": {
+   "wb_train": 15760,
+   "wb_val": 693,
+   "wb_test": 2766,
+   "ap_train": 7023,
+   "ap_val": 995,
+   "ap_test": 1997
+  },
+  "n_boxes": {
+   "wb_train": 50295,
+   "wb_val": 1748,
+   "wb_test": 11802,
+   "ap_train": 9122,
+   "ap_val": 1272,
+   "ap_test": 2634
+  },
+  "files_outside_wildbox_or_ap10k": 0,
+  "wildbox_videos_outside_DA_split": 0,
+  "file_overlap_between_splits": {
+   "wb_train&wb_val": 0,
+   "wb_test&wb_train": 0,
+   "wb_test&wb_val": 0,
+   "ap_train&ap_val": 0,
+   "ap_test&ap_train": 0,
+   "ap_test&ap_val": 0
+  },
+  "video_overlap": {
+   "wb_train&wb_val": [],
+   "wb_train&wb_test": [],
+   "wb_val&wb_test": []
+  },
+  "ap10k_image_id_overlap": {
+   "ap_train&ap_val": 0,
+   "ap_train&ap_test": 0,
+   "ap_val&ap_test": 0
+  }
+ },
+ "files": {
+  "sha256_list": "experiments/v3_cvt_depth_comparison/data/file_sha256.csv",
+  "sha256_list_sha256": "9f96afd99491f92112e6702a193fbecff7d951d0333299f4a3e2676962884f7e",
+  "n_files": 29234,
+  "missing": 0,
+  "bytes": 12190205117
+ },
+ "datasets_inventory": {
+  "LICENSE.txt": "NOT USED",
+  "_archives": "NOT USED",
+  "african-wildlife.yaml": "NOT USED",
+  "animal_kingdom": "NOT USED",
+  "ap10k": "split 1 only",
+  "images": "NOT USED",
+  "labels": "NOT USED",
+  "manifests_crossview": "da_split.json only (DA split definition; no images)",
+  "nestler": "NOT USED",
+  "wikimedia_rhino": "NOT USED",
+  "wildbox": "DA split videos only"
+ },
+ "rtx4060_blind_test_isolation": {
+  "paths_with_4060_or_unfamiliar_in_name": [
+   "rhinovit_rtx4060_package.zip",
+   "deployments/rhinovit_rtx4060_package.json",
+   "deployments/rhinovit_rtx4060_package.zip"
+  ],
+  "rule": "never opened by this script: every image read comes from the six copied V3 manifests; no path above is referenced in the code",
+  "note": "the 23 unfamiliar videos / 69 frames / 90 targets live on the RTX 4060 machine and are not on this machine"
+ },
+ "v3_protocol": {
+  "BASE": {
+   "canvas": [
+    544,
+    960
+   ],
+   "dim": 256,
+   "num_queries": 100,
+   "dec_layers": 3,
+   "heads": 8,
+   "epochs": 12,
+   "batch_size": 8,
+   "imgs_per_epoch": {
+    "wb": 4500,
+    "ap": 1500
+   },
+   "lr_backbone": 5e-05,
+   "lr": 0.0002,
+   "weight_decay": 0.05,
+   "warmup_iters": 500,
+   "clip": 1.0,
+   "seed": 123,
+   "precision": "amp_fp16",
+   "num_workers": 20,
+   "prefetch_factor": 4,
+   "loss_weights": {
+    "dense_obj": 1.0,
+    "dense_giou": 2.0,
+    "obj": 2.0,
+    "bbox_l1": 5.0,
+    "giou": 2.0,
+    "cls": 1.0,
+    "pose": 0.0
+   },
+   "match_cost": {
+    "obj": 2.0,
+    "bbox_l1": 5.0,
+    "giou": 2.0
+   },
+   "selection": "DA-val class-agnostic AP50:95 (COCO)",
+   "eval_frames": "every 5th annotated frame per WildBox segment (1 frame/s) for DA-val and DA-test; all AP-10K val/test images"
+  },
+  "V3_group": {
+   "decoder": true,
+   "multiscale": true,
+   "depth": false,
+   "init": "dino"
+  },
+  "preprocessing": "letterbox to 960x544 (pad RGB 124,116,104), ImageNet mean/std; train: scale jitter 0.75-1.25, random placement, h-flip, brightness/contrast/saturation jitter; boxes keeping <30% area dropped",
+  "depth": "Depth Anything V2 Small (FP16 weights, 518 px), 2-98 % normalisation per frame, cached as 8-bit PNG (max side 480), re-normalised per canvas",
+  "evaluation": "DA-val / DA-test every 5th annotated frame per segment; AP-10K val/test all images; thresholds on validation"
+ },
+ "pass": true
+}

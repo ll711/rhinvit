@@ -1,0 +1,47 @@
+{
+ "fine_classes": [
+  "Rhinoceros",
+  "Elephant",
+  "Hippopotamus",
+  "Buffalo",
+  "Zebra",
+  "Giraffe",
+  "Antelope",
+  "Horse",
+  "Cattle",
+  "Other Animal",
+  "Background"
+ ],
+ "coarse_classes": [
+  "Rhinoceros",
+  "Other Animal",
+  "Background"
+ ],
+ "fine_to_coarse": {
+  "Rhinoceros": "Rhinoceros",
+  "Elephant": "Other Animal",
+  "Hippopotamus": "Other Animal",
+  "Buffalo": "Other Animal",
+  "Zebra": "Other Animal",
+  "Giraffe": "Other Animal",
+  "Antelope": "Other Animal",
+  "Horse": "Other Animal",
+  "Cattle": "Other Animal",
+  "Other Animal": "Other Animal",
+  "Background": "Background"
+ },
+ "fine_to_coarse_index": [
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2
+ ],
+ "decision": "fine = argmax of 11-way softmax; coarse = argmax of fine probabilities summed per coarse class; 'Unknown' when max fine probability < model's Unknown threshold (VALIDATION 5th percentile of correct max-probability)"
+}

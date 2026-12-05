@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-11-23T21:30:47.939712",
+  "configs": {
+    "base.yaml": "bd01a6dbd0335227fabc0a0f34572ce2cbaea4bead7aae79f9556497684271fd",
+    "baseline.yaml": "fad34d53adf6255643b2993e699237b60e7d6b613b3981f812d86500e0be316e",
+    "ctrl_const_depth.yaml": "bc21c7b7f7eb3141601c41939f8042a7f9abdd35516c92729b7788b921c5fd2b",
+    "ctrl_shuffle_depth.yaml": "caff941c8ea91f207e38a021a5496e0018e181debceea37b928e492085429b3b",
+    "depth_only.yaml": "daddf664e1b7e805890b6b3100694b4bc81e48cc360f0dbe55b5d62a435655df",
+    "fixed_depth.yaml": "fc1891c0f1d600b4137ec941071e88e6b464e9664550c1f7827a5ed45147a2db",
+    "rhinovit.yaml": "61abb4cf8b70b96bf1d37fb8c0c39a470f95b8019668d353f97d575df988c9e0"
+  },
+  "checkpoints": {
+    "checkpoints/baseline/seed123/best.pth": 97233780,
+    "checkpoints/baseline/seed2026/best.pth": 97233780,
+    "checkpoints/baseline/seed42/best.pth": 97233780,
+    "checkpoints/ctrl_const_depth/seed123/best.pth": 97434272,
+    "checkpoints/ctrl_const_depth/seed2026/best.pth": 97434272,
+    "checkpoints/ctrl_const_depth/seed42/best.pth": 97434272,
+    "checkpoints/ctrl_shuffle_depth/seed123/best.pth": 97434272,
+    "checkpoints/ctrl_shuffle_depth/seed2026/best.pth": 97434272,
+    "checkpoints/ctrl_shuffle_depth/seed42/best.pth": 97434272,
+    "checkpoints/depth_only/seed123/best.pth": 97434272,
+    "checkpoints/depth_only/seed2026/best.pth": 97434272,
+    "checkpoints/depth_only/seed42/best.pth": 97434272,
+    "checkpoints/fixed_depth/seed123/best.pth": 97434272,
+    "checkpoints/fixed_depth/seed2026/best.pth": 97434272,
+    "checkpoints/fixed_depth/seed42/best.pth": 97434272,
+    "checkpoints/rhinovit/seed123/best.pth": 97434272,
+    "checkpoints/rhinovit/seed2026/best.pth": 97434272,
+    "checkpoints/rhinovit/seed42/best.pth": 97434272
+  },
+  "selection": "best.pth chosen per run by max validation OKS AP; HPs chosen on val (Model A); Model C alpha chosen on val; test split never used before this point"
+}
